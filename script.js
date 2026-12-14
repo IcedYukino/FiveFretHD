@@ -11,17 +11,47 @@ const DATA_SUBFOLDERS = [
 
 const SONGS_TXT_FILENAME = "songs.txt";
 const ALBUM_ART_DIR = "./assets/album";
+const FALLBACK_COVER_URL = "./assets/album/null.png";
 
-function resolveCoverUrl(entry, fallbackName = "") {
+function sanitizeArtworkPart(value) {
+    return (value || "")
+        .replace(/[\\/:*?"<>|]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+function resolveCoverUrl(entry, artist = "", album = "", title = "") {
     const rawCover = (entry.cover || entry.artwork || "").trim();
     if (rawCover) {
         return rawCover;
     }
-    const slug = fallbackName
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, "-")
-        .replace(/^-|-$/g, "");
-    return `${ALBUM_ART_DIR}/${slug || "album"}.png`;
+
+    const cleanArtist = sanitizeArtworkPart(artist);
+    const cleanAlbum = sanitizeArtworkPart(album);
+    const cleanTitle = sanitizeArtworkPart(title);
+
+    if (cleanArtist && cleanAlbum) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanAlbum}`)}.png`;
+    }
+    if (cleanArtist && cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanTitle}`)}.png`;
+    }
+    if (cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(cleanTitle)}.png`;
+    }
+    return FALLBACK_COVER_URL;
+}
+
+function applyCoverFallback(imgEl) {
+    if (!imgEl) return;
+    imgEl.onerror = () => {
+        if (imgEl.dataset.fallbackApplied) return;
+        imgEl.dataset.fallbackApplied = "true";
+        imgEl.src = FALLBACK_COVER_URL;
+    };
+    if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
+        delete imgEl.dataset.fallbackApplied;
+    }
 }
 
 window.addEventListener("DOMContentLoaded", async () => {
@@ -92,6 +122,9 @@ async function loadSongs(tab){
                     const title = entry.name || entry.title;
                     if (!title) continue;
 
+                    const artist = entry.artist || "Unknown Artist";
+                    const album = entry.album || "";
+
                     let rawRating = entry.rating;
                     let ratingCode = "NR";
                     if (rawRating == "1" || rawRating === 1) ratingCode = "FF";
@@ -100,8 +133,8 @@ async function loadSongs(tab){
 
                     const songObj = {
                         title,
-                        artist: entry.artist || "Unknown Artist",
-                        album: entry.album || "",
+                        artist,
+                        album,
                         year: entry.year || "",
                         release: entry.date_released || entry.release || "",
                         genre: entry.genre || "",
@@ -111,7 +144,7 @@ async function loadSongs(tab){
                         master: entry.master !== "false",
                         file: entry.file || "#",
                         harm: parseInt(entry.harm, 10) || 1,
-                        cover: resolveCoverUrl(entry, title),
+                        cover: resolveCoverUrl(entry, artist, album, title),
                         difficulty: {
                             guitar: parseOptionalInt(entry.diff_guitar),
                             bass: parseOptionalInt(entry.diff_bass),
@@ -182,7 +215,7 @@ function displaySongs(songList){
 
         card.innerHTML = `
 <div class="cover-container">
-<img src="${song.cover}" loading="lazy">
+<img class="song-cover" src="${song.cover}" loading="lazy">
 ${coverTag}
 </div>
 
@@ -254,6 +287,9 @@ ${createDifficulty(song.difficulty?.vocals)}
 </div>
 `;
 
+        const coverImg = card.querySelector(".song-cover");
+        applyCoverFallback(coverImg);
+
         grid.appendChild(card);
 
         const dropdown = card.querySelector(".difficulty-dropdown");
@@ -294,10 +330,13 @@ function openSongInfo(song){
     const overlay = document.getElementById("song-info-overlay");
     const rating = song.rating || "NR";
 
-    document.getElementById("info-cover").src = song.cover;
+    const infoCover = document.getElementById("info-cover");
+    delete infoCover.dataset.fallbackApplied;
+    applyCoverFallback(infoCover);
+    infoCover.src = song.cover;
 
     const bg = document.querySelector(".overlay-bg");
-    if(bg) bg.style.backgroundImage = `url(${song.cover})`;
+    if(bg) bg.style.backgroundImage = `url(${song.cover}), url(${FALLBACK_COVER_URL})`;
 
     document.getElementById("info-title").innerText = song.title || "";
     document.getElementById("info-artist").innerText = song.artist || "";
