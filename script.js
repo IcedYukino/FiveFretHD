@@ -2,6 +2,28 @@ let songs = [];
 let currentTab = "all";
 let sortDirection = 1;
 
+// Subfolders inside ./data/ that each contain a single text file (e.g., ./data/rb1/songs.txt)
+const DATA_SUBFOLDERS = [
+    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
+    "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
+    "rbb", "rb4", "rb4dlc", "rbr", "fnfestival"
+];
+
+const SONGS_TXT_FILENAME = "songs.txt";
+const ALBUM_ART_DIR = "./assets/album";
+
+function resolveCoverUrl(entry, fallbackName = "") {
+    const rawCover = (entry.cover || entry.artwork || "").trim();
+    if (rawCover) {
+        return rawCover;
+    }
+    const slug = fallbackName
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    return `${ALBUM_ART_DIR}/${slug || "album"}.png`;
+}
+
 window.addEventListener("DOMContentLoaded", async () => {
     await loadSongs("all");
     setupOverlayClose();
@@ -32,99 +54,97 @@ function formatReleaseDate(date){
     return month + " " + dayNum + suffix + ", " + year;
 }
 
+function parseSongEntries(text){
+    const blocks = text.split(/^\s*(?:---|===)\s*$/m);
+    const entries = [];
+
+    for (const block of blocks) {
+        const parsed = parseIni(block);
+        if (Object.keys(parsed).length > 0) {
+            entries.push(parsed);
+        }
+    }
+
+    return entries;
+}
+
+function parseOptionalInt(val){
+    if (val === undefined || val === null || val === "") return undefined;
+    const n = parseInt(val, 10);
+    return Number.isNaN(n) ? undefined : n;
+}
+
 async function loadSongs(tab){
     try{
-        const dataApiUrl = 'https://api.github.com/repos/IcedYukino/5-Fret/contents/data';
-        
-        const headers = {};
-        const localToken = localStorage.getItem("gh_token");
-        if(localToken){
-            headers['Authorization'] = `token ${localToken}`;
-        }
-
-        const dataRes = await fetch(dataApiUrl, { headers });
-        if(!dataRes.ok){
-            console.warn(`Failed to fetch game directories from GitHub API. Status: ${dataRes.status}`);
-            return;
-        }
-        const gameFolders = await dataRes.json();
         const loadedSongs = [];
 
-        for(const gameFolder of gameFolders){
-            if(gameFolder.type === "dir"){
-                const gameName = gameFolder.name;
-                const songsApiUrl = `https://api.github.com/repos/IcedYukino/5-Fret/contents/data/${encodeURIComponent(gameName)}`;
-                
-                const songsRes = await fetch(songsApiUrl, { headers });
-                if(!songsRes.ok) continue;
-                const songFolders = await songsRes.json();
+        for (const subfolder of DATA_SUBFOLDERS) {
+            const txtUrl = `./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`;
 
-                for(const folder of songFolders){
-                    if(folder.type === "dir"){
-                        const folderName = folder.name;
-                        const iniUrl = `./data/${encodeURIComponent(gameName)}/${encodeURIComponent(folderName)}/song.ini`;
-                        const coverUrl = `./data/${encodeURIComponent(gameName)}/${encodeURIComponent(folderName)}/album.png`;
+            try {
+                const res = await fetch(txtUrl);
+                if (!res.ok) continue;
 
-                        try {
-                            const iniRes = await fetch(iniUrl);
-                            if(iniRes.ok){
-                                const iniText = await iniRes.text();
-                                const ini = parseIni(iniText);
+                const rawText = await res.text();
+                const entries = parseSongEntries(rawText);
 
-                                let rawRating = ini.rating;
-                                let ratingCode = "NR";
-                                if(rawRating == "1" || rawRating === 1) ratingCode = "FF";
-                                else if(rawRating == "2" || rawRating === 2) ratingCode = "SR";
-                                else if(rawRating == "3" || rawRating === 3) ratingCode = "M";
-                                else ratingCode = "NR";
+                for (const entry of entries) {
+                    const title = entry.name || entry.title;
+                    if (!title) continue;
 
-                                const songObj = {
-                                    title: ini.name || folderName,
-                                    artist: ini.artist || "Unknown Artist",
-                                    album: ini.album || "",
-                                    year: ini.year || "",
-                                    release: ini.date_released || ini.release || "",
-                                    genre: ini.genre || "",
-                                    charter: ini.frets || ini.charter || "",
-                                    rating: ratingCode,
-                                    category: ini.icon || ini.category || "",
-                                    master: ini.master !== "false",
-                                    file: ini.file || "#",
-                                    harm: parseInt(ini.harm) || 1,
-                                    cover: coverUrl,
-                                    difficulty: {
-                                        guitar: ini.diff_guitar !== undefined ? parseInt(ini.diff_guitar) : undefined,
-                                        bass: ini.diff_bass !== undefined ? parseInt(ini.diff_bass) : undefined,
-                                        drums: ini.diff_drums !== undefined ? parseInt(ini.diff_drums) : undefined,
-                                        proguitar: ini.diff_guitar_real !== undefined ? parseInt(ini.diff_guitar_real) : undefined,
-                                        probass: ini.diff_bass_real !== undefined ? parseInt(ini.diff_bass_real) : undefined,
-                                        keys: ini.diff_keys !== undefined ? parseInt(ini.diff_keys) : undefined,
-                                        prokeys: ini.diff_keys_real !== undefined ? parseInt(ini.diff_keys_real) : undefined,
-                                        vocals: ini.diff_vocals !== undefined ? parseInt(ini.diff_vocals) : undefined
-                                    }
-                                };
-                                loadedSongs.push(songObj);
-                            }
-                        } catch(err) {
-                            console.warn(`Could not load song.ini for folder: ${folderName}`, err);
+                    let rawRating = entry.rating;
+                    let ratingCode = "NR";
+                    if (rawRating == "1" || rawRating === 1) ratingCode = "FF";
+                    else if (rawRating == "2" || rawRating === 2) ratingCode = "SR";
+                    else if (rawRating == "3" || rawRating === 3) ratingCode = "M";
+
+                    const songObj = {
+                        title,
+                        artist: entry.artist || "Unknown Artist",
+                        album: entry.album || "",
+                        year: entry.year || "",
+                        release: entry.date_released || entry.release || "",
+                        genre: entry.genre || "",
+                        charter: entry.charter || entry.frets || "",
+                        rating: ratingCode,
+                        category: entry.icon || entry.category || subfolder,
+                        master: entry.master !== "false",
+                        file: entry.file || "#",
+                        harm: parseInt(entry.harm, 10) || 1,
+                        cover: resolveCoverUrl(entry, title),
+                        difficulty: {
+                            guitar: parseOptionalInt(entry.diff_guitar),
+                            bass: parseOptionalInt(entry.diff_bass),
+                            drums: parseOptionalInt(entry.diff_drums),
+                            proguitar: parseOptionalInt(entry.diff_real_guitar ?? entry.diff_guitar_real),
+                            probass: parseOptionalInt(entry.diff_real_bass ?? entry.diff_bass_real),
+                            keys: parseOptionalInt(entry.diff_keys),
+                            prokeys: parseOptionalInt(entry.diff_real_keys ?? entry.diff_keys_real),
+                            vocals: parseOptionalInt(entry.diff_vocals)
                         }
-                    }
+                    };
+
+                    loadedSongs.push(songObj);
                 }
+            } catch (err) {
+                console.warn(`Could not load ${SONGS_TXT_FILENAME} for subfolder: ${subfolder}`, err);
             }
         }
-        
-        if(tab === "all"){
+
+        if (tab === "all") {
             songs = loadedSongs;
         } else {
-            songs = loadedSongs.filter(song => song.category && song.category.toLowerCase() === tab.toLowerCase());
+            songs = loadedSongs.filter(
+                song => song.category && song.category.toLowerCase() === tab.toLowerCase()
+            );
         }
 
-        songs.sort((a,b)=>a.title.localeCompare(b.title));
+        songs.sort((a, b) => a.title.localeCompare(b.title));
         displaySongs(songs);
         const counter = document.getElementById("song-count");
-        if(counter) counter.innerText = songs.length + " songs";
-    }catch(err){
-        console.warn(`Error loading songs from directory`, err);
+        if (counter) counter.innerText = songs.length + " songs";
+    } catch (err) {
+        console.warn("Error loading songs from text files", err);
     }
 }
 
@@ -137,7 +157,9 @@ function parseIni(text){
         if(eqIndex !== -1){
             const key = line.substring(0, eqIndex).trim().toLowerCase();
             const value = line.substring(eqIndex + 1).trim();
-            result[key] = value;
+            if (value !== "") {
+                result[key] = value;
+            }
         }
     });
     return result;
@@ -296,7 +318,7 @@ const sourceNames = {
     "rbn1": "Rock Band Network 1.0",
     "rb3": "Rock Band 3",
     "rb3dlc": "Rock Band 3 DLC",
-    "rb4": "Rock Band 4",    
+    "rb4": "Rock Band 4",
     "rb4dlc": "Rock Band 4 DLC",
     "fnfestival": "Fortnite Festival"
 };
@@ -315,7 +337,7 @@ document.getElementById("info-source").innerHTML = `
         "SR": "Supervision Recommended",
         "M": "Mature"
     };
-    
+
     const ratingText = ratingNames[rating] || rating;
 
     document.getElementById("info-rating").innerHTML = `
@@ -323,8 +345,8 @@ document.getElementById("info-source").innerHTML = `
 ${ratingText}
 </span>`;
 
-document.getElementById("info-charter").innerHTML = song.charter 
-    ? song.charter 
+document.getElementById("info-charter").innerHTML = song.charter
+    ? song.charter
     : `<span style="color:#0aa3ff">Harmonix</span>`;
 
     document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
