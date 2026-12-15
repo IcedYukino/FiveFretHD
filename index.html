@@ -217,6 +217,26 @@ onkeyup="searchSongs()"
 
 </div> <!-- END Overlay -->
 
+<!-- WELCOME POPUP OVERLAY -->
+<div id="welcome-overlay" class="welcome-overlay">
+  <div class="welcome-modal">
+    <button class="close-info" onclick="closeWelcomePopup()">✕</button>
+    <img src="assets/logo.png" alt="Logo" class="welcome-logo">
+    <h2>Welcome to FiveFretHD!</h2>
+    <p>
+      Browse and download custom rhythm game conversions across Rock Band and Fortnite Festival.
+      Click any song card to view instrument difficulties, or hit <strong>More Info</strong> for full track details.
+    </p>
+
+    <label class="welcome-checkbox">
+      <input type="checkbox" id="dont-show-welcome">
+      <span>Do not show again</span>
+    </label>
+
+    <button class="welcome-btn" onclick="closeWelcomePopup()">Let's Rock!</button>
+  </div>
+</div>
+
 <script src="script.js"></script>
 
 </body>
