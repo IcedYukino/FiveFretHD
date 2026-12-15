@@ -1,0 +1,2352 @@
+[song]
+Name = Eye of the Tiger
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Own Worst Enemy
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Was Wrong
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = So What'cha Want
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = E-Pro
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hungry Like the Wolf
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pretend We're Dead
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rebel Girl
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nine in the Afternoon
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Float On
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Drain You
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = PDA
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Man in the Box
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cool for Cats
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hello There
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Today
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = That's What You Get
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Spirit in the Sky
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = We Got the Beat
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = New Kid in School
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Feel the Pain
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pump it Up
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = One Step Closer
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Welcome to the Neighborhood
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = White Wedding (Part 1)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Psycho Killer
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lump
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Conventional Lover
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = De-Luxe
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shooting Star
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Give it Away
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Middle
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = American Woman
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Livin' on a Prayer
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = One Way or Another
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A Jagged Gorgeous Winter
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Go Your Own Way
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Kids in America
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girl's Not Grey
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lazy Eye
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Come Out and Play (Keep 'Em Separated)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Mountain Song
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Where'd You Go?
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Alex Chilton
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rock'n Me
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tangled Up in Blue
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Alive
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Round and Round
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Oughta Know
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Alabama Getaway
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Testify
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Supreme Girl
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pinball Wizard
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Our Truth
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Uncontrollable Urge
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bad Reputation
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Night Lies
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Any Way You Want It
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Teen Age Riot
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shackler's Revenge
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Let There Be Rock
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Trees (Vault Edition)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Aqualung
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Down with the Sickness
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Chop Suey
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Everlong
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Master Exploder
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Give it All
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Carry on Wayward Son
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rob the Prez-O-Dent
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Spoonman
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ace of Spades '08
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Almost Easy
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ramblin' Man
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Get Clean
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Peace Sells
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Colony of Birchmen
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Souls of Black
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bodhisattva
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shoulder to the Plow
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Battery
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Visions
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Panic Attack
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Painkiller
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2008-9-14
+Rating =
+Playlist = Rock Band 2
+Playlist_Track =
+Icon = rb2
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
