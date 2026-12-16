@@ -1,19 +1,20 @@
 [song]
 Name = Battles and Brotherhood
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -26,22 +27,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Top Back
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -54,22 +57,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = He Sleeps in a Grove
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -82,22 +87,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = River of Tuoni
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -110,22 +117,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Trippolette
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -138,22 +147,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Race the Hourglass
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -166,22 +177,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Sick
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -194,22 +207,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Footloose and Fancy Free
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -222,22 +237,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Tongue Twister Typo
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -250,22 +267,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Still There
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -278,22 +297,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = We Are the Best
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -306,22 +327,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Tadpole Search and Rescue
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -334,22 +357,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = The Complexity of Light
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -362,22 +387,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Give
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -390,22 +417,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = If Not Now When
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -418,22 +447,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Talk About
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -446,22 +477,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Day of Mourning
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -474,22 +507,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Moonboy
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -502,22 +537,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = The Heist
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -530,22 +567,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = If Trucks Drank Beer
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -558,22 +597,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = You Got That
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -586,22 +627,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Angel Lust
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -614,22 +657,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Horses in Heaven
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -642,22 +687,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Running for the Razors
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -670,22 +717,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Sestri Levante
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -698,22 +747,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Liverpool Judies
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -726,22 +777,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Burn It Down
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -754,22 +807,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Drunken Lullabies (Live)
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -782,22 +837,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Requiem for a Dying Song
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -810,22 +867,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Watch It All Go Down
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -838,22 +897,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Far Away from Heaven
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -866,22 +927,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = End Quote
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -894,22 +957,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = It's Not You, It's Everyone
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -922,22 +987,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Red Sky at Morn
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -950,22 +1017,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Icarus' Song
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -978,22 +1047,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Arigato
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1006,22 +1077,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = In Memories
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1034,22 +1107,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Signs
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1062,22 +1137,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Hyperbole
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1090,22 +1167,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Sleep On
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1118,22 +1197,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Parhelia
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1146,22 +1227,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Sequestered in Memphis
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1174,22 +1257,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = It's Good
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1202,22 +1287,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Mechanical Love
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1230,22 +1317,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Paper Valentines
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1258,22 +1347,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Creepy Doll
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1286,22 +1377,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = The Future Soon
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1314,22 +1407,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
-Name = Ikea 
-Artist =
-Album =
-Year =
-Genre =
+Name = Ikea
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1342,22 +1437,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = California
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1370,22 +1467,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = A Drug Against War
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1398,22 +1497,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Juke Joint Jezebel
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1426,22 +1527,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Fortune
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1454,22 +1557,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Mississippi Kite
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1482,22 +1587,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Survive
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1510,22 +1617,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Rip'er
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1538,22 +1647,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = No Direction
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1566,22 +1677,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Cease and Desist
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1594,22 +1707,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Don't Let Me Down (Slowly)
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1622,22 +1737,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Dove Nets
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1650,22 +1767,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Homosuperior
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1678,22 +1797,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = How We'd Look on Paper
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1706,22 +1827,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Love During Wartime
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1734,22 +1857,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Megatron
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1762,22 +1887,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Talk Them Down
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1790,22 +1917,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Teeth, Face, Outerspace
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1818,22 +1947,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Tricky Girl
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1846,22 +1977,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = What's Your Favorite Dinosaur?
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1874,22 +2007,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Whatever Is Wrong With You
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1902,22 +2037,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Persistence of Vision
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1930,22 +2067,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Goth Girls
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1958,22 +2097,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Inside Out
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -1986,22 +2127,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Turn Yourself Around
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2014,22 +2157,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Fade Away
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2042,22 +2187,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Heimdalsgate Like a Promethean Curse
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2070,22 +2217,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Nancy Drew
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2098,22 +2247,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Fight Back
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2126,22 +2277,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Revengers
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2154,22 +2307,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Buried Cold
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2182,22 +2337,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = The Buddy Disease
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2210,22 +2367,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Lemon Juice
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2238,22 +2397,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = You're My Everything
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2266,22 +2427,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Lady in a Blue Dress
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2294,22 +2457,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name = Australia
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2322,22 +2487,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2350,22 +2517,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2378,22 +2547,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2406,22 +2577,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2434,22 +2607,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2462,22 +2637,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2490,22 +2667,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2518,22 +2697,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2546,22 +2727,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2574,22 +2757,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2602,22 +2787,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2630,22 +2817,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2658,22 +2847,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2686,22 +2877,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2714,22 +2907,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2742,22 +2937,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2770,22 +2967,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2798,22 +2997,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2826,22 +3027,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2854,22 +3057,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2882,22 +3087,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2910,22 +3117,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2938,22 +3147,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2966,22 +3177,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -2994,22 +3207,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3022,22 +3237,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3050,22 +3267,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3078,22 +3297,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3106,22 +3327,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3134,22 +3357,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3162,22 +3387,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3190,22 +3417,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3218,22 +3447,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3246,22 +3477,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3274,22 +3507,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3302,22 +3537,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3330,22 +3567,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3358,22 +3597,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3386,22 +3627,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3414,22 +3657,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3442,22 +3687,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3470,22 +3717,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3498,22 +3747,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3526,22 +3777,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3554,22 +3807,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3582,22 +3837,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3610,22 +3867,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3638,22 +3897,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3666,22 +3927,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3694,22 +3957,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3722,22 +3987,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3750,22 +4017,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3778,22 +4047,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3806,22 +4077,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3834,22 +4107,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3862,22 +4137,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3890,22 +4167,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3918,22 +4197,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3946,22 +4227,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -3974,22 +4257,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4002,22 +4287,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4030,22 +4317,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4058,22 +4347,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4086,22 +4377,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4114,22 +4407,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4142,22 +4437,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4170,22 +4467,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4198,22 +4497,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4226,22 +4527,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4254,22 +4557,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4282,22 +4587,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4310,22 +4617,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4338,22 +4647,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4366,22 +4677,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4394,22 +4707,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4422,22 +4737,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4450,22 +4767,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4478,22 +4797,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4506,22 +4827,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4534,22 +4857,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4562,22 +4887,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4590,22 +4917,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4618,22 +4947,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4646,22 +4977,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4674,22 +5007,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4702,22 +5037,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4730,22 +5067,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4758,22 +5097,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4786,22 +5127,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4814,22 +5157,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4842,22 +5187,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4870,22 +5217,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4898,22 +5247,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4926,22 +5277,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4954,22 +5307,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
@@ -4982,22 +5337,24 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+
 [song]
 Name =
-Artist =
-Album =
-Year =
-Genre =
+Artist = 
+Album = 
+Year = 
+Genre = 
 Charter =
 Song_Length = 
 Preview_Start_Time =
 Preview_End_Time =
 Track = 
 Album_Track = 
-Date_Released = 
+Date_Released =
 Rating =
 Playlist = Rock Band Network 1.0
 Playlist_Track =
+Master = True
 Icon = rbn1
 
 Diff_Band = 
