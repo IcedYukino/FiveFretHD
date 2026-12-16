@@ -1875,7 +1875,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Give it All
+Name = Give It All
 Artist = 
 Album = 
 Year = 
