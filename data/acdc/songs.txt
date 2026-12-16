@@ -1,0 +1,342 @@
+[song]
+Name = Thunderstruck (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Shoot to Thrill (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Back in Black (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Hell Ain't a Bad Place to Be (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Heatseeker (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Fire Your Guns (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Jailbreak (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = The Jack (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Dirty Deeds Done Dirt Cheap (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Moneytalks (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Hells Bells (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = High Voltage (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Whole Lotta Rosie (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = You Shook Me All Night Long (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = T.N.T. (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Let There Be Rock (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = Highway to Hell (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
+[song]
+Name = For Those About to Rock (We Salute You) (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = AC/DC LIVE: Rock Band
+Playlist_Track =
+Master = True
+Icon = acdc
+---
