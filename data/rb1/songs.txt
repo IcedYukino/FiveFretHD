@@ -98,6 +98,7 @@ Date_Released = 2007-11-20
 Rating =
 Playlist = Rock Band
 Playlist_Track =
+Master = False
 Icon = rb1
 
 Diff_Band = 
