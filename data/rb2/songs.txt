@@ -587,7 +587,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Pump it Up
+Name = Pump It Up
 Artist = 
 Album = 
 Year = 
@@ -839,7 +839,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Give it Away
+Name = Give It Away
 Artist = 
 Album = 
 Year = 
