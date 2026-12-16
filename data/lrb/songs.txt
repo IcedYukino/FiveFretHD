@@ -1,0 +1,854 @@
+[song]
+Name = We Will Rock You
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = We Are the Champions
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Thunder
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Ride a White Swan
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Song 2
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Let's Dance
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Free Fallin'
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Swing, Swing
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Summer of '69
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Dreaming of You
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Crocodile Rock
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Girls & Boys
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Crash
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Check Yes Juliet
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Accidentally in Love
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Rooftops (A Liberation Broadcast)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = You Give Love a Bad Name
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Ghostbusters
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Make Me Smile (Come Up and See Me)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Dig
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Word Up!
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Ruby
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = So What
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = The Passenger
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Valerie
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Walking on Sunshine
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Grace
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Tick Tick Boom
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Monster
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Kung Fu Fighting
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = I Want You Back
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Naïve
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Stumble and Fall
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Every Little Thing She Does Is Magic
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Life Is a Highway 
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Breakout
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = A-Punk
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = The Final Countdown
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = In Too Deep
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Suddenly I See
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Real Wild Child
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Aliens Exist
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Short and Sweet
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Two Princes
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
+---
+[song]
+Name = Fire
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = Lego Rock Band
+Playlist_Track =
+Master = True
+Icon = lrb
