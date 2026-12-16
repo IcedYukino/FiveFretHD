@@ -1,0 +1,2489 @@
+[song]
+Name = I Love Rock N' Roll
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Hardest Button to Button
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Just Like Heaven
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = I Wanna Be Sedated
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Last Dance
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Imagine
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Low Rider
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Outer Space
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Yoshimi Battles the Pink Robots Pt. 1
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Space Oddity
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Oye Mi Amor
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Walkin' on the Sun
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Midlife Crisis
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Werewolves of London
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Con
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Living in America
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Look
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Killing Loneliness
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Get Up, Stand Up
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = I Need to Know
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Centerfold
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Combat Baby
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Don't Stand So Close to Me
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Heart of Glass
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Whip It
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = This Bastard's Life
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Plush
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Walk of Life
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Get Free
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Foolin'
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = King George
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = In a Big Country
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Need You Tonight
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Everybody Wants to Rule the World
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Power of Love
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Oh My God
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Beautiful People
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Portions for Foxes
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Here I Go Again
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Fly Like an Eagle
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Rehab
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Stop Me if You Think You've Heard This One Before
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = I Can See for Miles
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Rock Lobster
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = The Killing Moon
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Good Vibrations (Live)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Don't Bury Me... I'm Still Not Dead
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Du Hast
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Sister Christian
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = False Alarm
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = 20th Century Boy
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Me Enamora
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Cold as Ice
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Hey Man Nice Shot
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Something Bigger, Something Brighter
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Antibodies
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Break on Through (To the Other Side)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = China Grove
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = In the Meantime
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Jerry Was a Race Car Driver
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Lasso
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Saturday Night's Alright for Fighting
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Misery Business
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Viva la Resistance
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Humanoid
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = I Got You (I Feel Good)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = One Armed Scissor
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Crosstown Traffic
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Dead End Friends
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Been Caught Stealing
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Before I Forget
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Smoke on the Water
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = No One Knows
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Bohemian Rhapsody
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Crazy Train
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Free Bird
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Radar Love
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Rainbow in the Dark
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = 25 or 6 to 4
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Caught in a Mosh
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Beast and the Harlot
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Llama
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+
+[song]
+Name = Roundabout
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 2010-10-26 
+Rating =
+Playlist = Rock Band 3
+Playlist_Track =
+Master = True
+Icon = rb3
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
