@@ -4,7 +4,7 @@ let sortDirection = 1;
 
 // Subfolders inside ./data/ that each contain a single text file (e.g., ./data/rb1/songs.txt)
 const DATA_SUBFOLDERS = [
-    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
+    "rb1", "rb1dlc", "rb2", "rb2dlc", "acdc", "rbn1",
     "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
     "rbb", "rb4", "rb4dlc", "rbr", "fnfestival"
 ];
