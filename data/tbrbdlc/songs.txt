@@ -1,0 +1,840 @@
+[song]
+Name = All You Need Is Love
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Abbey Road Medley
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Because
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Golden Slumbers / Carry That Weight / The End
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Her Majesty
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Maxwell's Silver Hammer
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Oh! Darling
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Polythene Pam / She Came in Through the Bathroom Window
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sun King / Mean Mr. Mustard
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Never Give Me Your Money
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A Day in the Life
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Being for the Benefit of Mr. Kite!
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fixing a Hole
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lovely Rita
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sgt. Pepper's Lonely Hearts Club Band (Reprise)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = She's Leaving Home
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = When I'm Sixty-Four 
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Within You Without You
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girl
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = In My Life
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Michelle
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Norwegian Wood (This Bird Has Flown)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nowhere Man
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Run for Your Life
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Word
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Think for Yourself
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Wait
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = What Goes On
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Won't See Me
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =
+Rating =
+Playlist = The Beatles: Rock Band DLC
+Playlist_Track =
+Master = True
+Icon = tbrbdlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
