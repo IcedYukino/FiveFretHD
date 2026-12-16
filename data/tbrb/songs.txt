@@ -1,0 +1,817 @@
+[song]
+Name = Yellow Submarine
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Lucy in the Sky with Diamonds
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = If I Needed Someone
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Getting Better
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Eight Days a Week
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Do You Want to Know a Secret
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Ticket to Ride
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Want to Hold Your Hand
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Hello Goodbye
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = While My Guitar Gently Weeps
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Twist and Shout
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Something
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = A Hard Day's Night
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Within You Without You / Tomorrow Never Knows
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = And Your Bird Can Sing
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Drive My Car
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Come Together
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Sgt. Pepper's Lonely Heart Club Band / With a Little Help from My Friends
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I'm Looking Through You
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Dear Prudence
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Me Mine
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Don't Let Me Down
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Here Comes the Sun
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Am the Walrus
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Boys
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Dig a Pony
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Octopus's Garden
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I've Got a Feeling
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Can't Buy Me Love
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Good Morning Good Morning
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Saw Her Standing There
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Want You (She's So Heavy)
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Paperback Writer
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Hey Bulldog
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Feel Fine
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Revolution
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Get Back
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Day Tripper
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Taxman
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Birthday
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Back in the U.S.S.R.
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = I Wanna Be Your Man
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
+[song]
+Name = Helter Skelter
+Artist = 
+Album = 
+Year = 
+Genre = 
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released =    
+Rating =
+Playlist = The Beatles: Rock Band
+Playlist_Track =
+Master = True
+Icon = tbrb
+---
