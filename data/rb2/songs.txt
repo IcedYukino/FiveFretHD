@@ -2296,8 +2296,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Panic Attack
-Artist = 
-Album = 
+Artist = Dream Theater
+Album = Octavarium
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
