@@ -1118,3 +1118,3895 @@ Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
+[song]
+Name = Parhelia
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sequestered in Memphis
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = It's Good
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Mechanical Love
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Paper Valentines
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Creepy Doll
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Future Soon
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ikea 
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = California
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A Drug Against War
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Juke Joint Jezebel
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fortune
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Mississippi Kite
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Survive
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rip'er
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = No Direction
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cease and Desist
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Let Me Down (Slowly)
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dove Nets
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Homosuperior
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = How We'd Look on Paper
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Love During Wartime
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Megatron
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Talk Them Down
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Teeth, Face, Outerspace
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tricky Girl
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = What's Your Favorite Dinosaur?
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Whatever Is Wrong With You
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Persistence of Vision
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Goth Girls
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Inside Out
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Turn Yourself Around
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fade Away
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Heimdalsgate Like a Promethean Curse
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nancy Drew
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fight Back
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Revengers
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Buried Cold
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Buddy Disease
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lemon Juice
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You're My Everything
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lady in a Blue Dress
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Australia
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name =
+Artist =
+Album =
+Year =
+Genre =
+Charter =
+Song_Length = 
+Preview_Start_Time =
+Preview_End_Time =
+Track = 
+Album_Track = 
+Date_Released = 
+Rating =
+Playlist = Rock Band Network 1.0
+Playlist_Track =
+Icon = rbn1
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums = 
+Diff_Vocals = 
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
