@@ -209,7 +209,7 @@ Icon = tbrb
 ---
 [song]
 Name = Something
-Artist = 
+Artist = The Beatles
 Album = Abbey Road
 Year = 
 Genre = 
@@ -304,7 +304,7 @@ Icon = tbrb
 ---
 [song]
 Name = Come Together
-Artist = 
+Artist = The Beatles
 Album = Abbey Road
 Year = 
 Genre = 
@@ -418,7 +418,7 @@ Icon = tbrb
 ---
 [song]
 Name = Here Comes the Sun
-Artist = 
+Artist = The Beatles
 Album = Abbey Road
 Year = 
 Genre = 
@@ -494,7 +494,7 @@ Icon = tbrb
 ---
 [song]
 Name = Octopus's Garden
-Artist = 
+Artist = The Beatles
 Album = Abbey Road
 Year = 
 Genre = 
@@ -589,7 +589,7 @@ Icon = tbrb
 ---
 [song]
 Name = I Want You (She's So Heavy)
-Artist = 
+Artist = The Beatles
 Album = Abbey Road
 Year = 
 Genre = 
