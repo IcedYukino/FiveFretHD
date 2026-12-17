@@ -210,7 +210,7 @@ Icon = tbrb
 [song]
 Name = Something
 Artist = 
-Album = 
+Album = Abbey Road
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -305,7 +305,7 @@ Icon = tbrb
 [song]
 Name = Come Together
 Artist = 
-Album = 
+Album = Abbey Road
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -419,7 +419,7 @@ Icon = tbrb
 [song]
 Name = Here Comes the Sun
 Artist = 
-Album = 
+Album = Abbey Road
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -495,7 +495,7 @@ Icon = tbrb
 [song]
 Name = Octopus's Garden
 Artist = 
-Album = 
+Album = Abbey Road
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -590,7 +590,7 @@ Icon = tbrb
 [song]
 Name = I Want You (She's So Heavy)
 Artist = 
-Album = 
+Album = Abbey Road
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
