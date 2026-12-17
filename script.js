@@ -354,9 +354,11 @@ const sourceNames = {
     "rb1dlc": "Rock Band DLC",
     "rb2": "Rock Band 2",
     "rb2dlc": "Rock Band 2 DLC",
+    "acdc": "AC/DC LIVE: Rock Band",
     "rbn1": "Rock Band Network 1.0",
     "rb3": "Rock Band 3",
     "rb3dlc": "Rock Band 3 DLC",
+    "rbn2": "Rock Band Network 2.0",
     "rb4": "Rock Band 4",
     "rb4dlc": "Rock Band 4 DLC",
     "fnfestival": "Fortnite Festival"
