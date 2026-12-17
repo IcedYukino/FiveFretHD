@@ -356,12 +356,17 @@ const sourceNames = {
     "rb2dlc": "Rock Band 2 DLC",
     "acdc": "AC/DC LIVE: Rock Band",
     "rbn1": "Rock Band Network 1.0",
+    "tbrb": "The Beatles: Rock Band",
+    "tbrbdlc": "The Beatles: Rock Band DLC",
     "rb3": "Rock Band 3",
     "rb3dlc": "Rock Band 3 DLC",
     "rbn2": "Rock Band Network 2.0",
+    "rbb": "Rock Band Blitz",
     "rb4": "Rock Band 4",
     "rb4dlc": "Rock Band 4 DLC",
-    "fnfestival": "Fortnite Festival"
+    "rbr": "Rock Band Rivals",
+    "fnfestival": "Fortnite Festival",
+    "stagetour": "Stage Tour"
 };
 
 const sourceName = sourceNames[song.category] || song.category || "";
