@@ -6,7 +6,7 @@ let sortDirection = 1;
 const DATA_SUBFOLDERS = [
     "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
     "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
-    "rbb", "rb4", "rb4dlc", "rbr", "fnfestival"
+    "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
 ];
 
 const SONGS_TXT_FILENAME = "songs.txt";
