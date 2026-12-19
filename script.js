@@ -335,9 +335,6 @@ function openSongInfo(song) {
         infoCover.src = song.cover;
     }
 
-    const bg = document.querySelector(".overlay-bg");
-    if (bg) bg.style.backgroundImage = `url(${song.cover}), url(${FALLBACK_COVER_URL})`;
-
     document.getElementById("info-title").innerText = song.title || "";
     document.getElementById("info-artist").innerText = song.artist || "";
     document.getElementById("info-album").innerText = song.album || "";
