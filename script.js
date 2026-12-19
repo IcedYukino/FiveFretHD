@@ -142,7 +142,7 @@ async function loadSongs(tab){
                         rating: ratingCode,
                         category: entry.icon || entry.category || subfolder,
                         master: entry.master !== "false",
-                        file: entry.file || "#",
+                        file: entry.download || entry.file || "#",
                         harm: parseInt(entry.harm, 10) || 1,
                         cover: resolveCoverUrl(entry, artist, album, title),
                         difficulty: {
@@ -153,7 +153,8 @@ async function loadSongs(tab){
                             probass: parseOptionalInt(entry.diff_real_bass ?? entry.diff_bass_real),
                             keys: parseOptionalInt(entry.diff_keys),
                             prokeys: parseOptionalInt(entry.diff_real_keys ?? entry.diff_keys_real),
-                            vocals: parseOptionalInt(entry.diff_vocals)
+                            vocals: parseOptionalInt(entry.diff_vocals),
+                            band: parseOptionalInt(entry.diff_band)
                         }
                     };
 
@@ -410,6 +411,23 @@ if (vocalsIcon) vocalsIcon.src = vocalsImg;
 const vocalsBars = document.getElementById("info-vocals-bars");
 if (vocalsBars) vocalsBars.innerHTML = createDifficulty(song.difficulty?.vocals);
 
+const bandBars = document.getElementById("info-band-bars");
+if (bandBars) bandBars.innerHTML = createDifficulty(song.difficulty?.band);
+
+const downloadLink = document.getElementById("info-download");
+if (downloadLink) {
+    const href = (song.file || "#").trim();
+    const hasLink = href !== "" && href !== "#" && !/^link\s*here$/i.test(href);
+    downloadLink.href = hasLink ? href : "#";
+    downloadLink.classList.toggle("is-disabled", !hasLink);
+    downloadLink.setAttribute("aria-disabled", String(!hasLink));
+    if (hasLink) {
+        downloadLink.setAttribute("download", "");
+    } else {
+        downloadLink.removeAttribute("download");
+    }
+}
+
     overlay.classList.add("open");
 }
 
@@ -488,3 +506,4 @@ window.addEventListener("DOMContentLoaded", () => {
         },100);
     });
 });
+```[cite: 8, 9]
