@@ -620,19 +620,8 @@ font-size:22px;
 cursor:pointer;
 }
 
-/* Background blur */
-
 .overlay-bg{
-position:absolute;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background-size:cover;
-background-position:center;
-filter:blur(40px) brightness(.35);
-transform:scale(1.2);
-z-index:-1;
+display:none;
 }
 
 /* Animated gradient for song cards with overlay */
