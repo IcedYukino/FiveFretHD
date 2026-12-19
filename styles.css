@@ -2,7 +2,7 @@
 
 body{
 font-family: Arial, sans-serif;
-color: #ffffff;    
+color: #ffffff;
 background: #212121 url('assets/background.png') no-repeat center center fixed;
 background-size: cover;
 margin:0;
@@ -528,6 +528,8 @@ display:flex;
 align-items:center;
 gap:10px;
 width:160px;
+min-height:36px;
+box-sizing:border-box;
 }
 
 .song-info-modal .diff-icon{
@@ -544,6 +546,29 @@ gap:4px;
 width:18px;
 height:9px;
 border-radius:2px;
+}
+
+.song-info-modal .info-download-box{
+justify-content:center;
+text-decoration:none;
+color:#ffffff;
+background:#0aa3ff;
+font-size:12px;
+font-weight:bold;
+letter-spacing:.5px;
+cursor:pointer;
+transition:.2s;
+}
+
+.song-info-modal .info-download-box:hover{
+filter:brightness(1.1);
+}
+
+.song-info-modal .info-download-box.is-disabled{
+opacity:.4;
+pointer-events:none;
+background:#222;
+color:#888;
 }
 
 /* RIGHT PANEL INFO */
