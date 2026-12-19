@@ -1422,18 +1422,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Cherub Rock
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Smashing Pumpkins
+Album = Siamese Dream
+Year = 1993
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 
-Preview_Start_Time = 
-Preview_End_Time = 
-Track = 
-Album_Track = 
+Song_Length = 304518
+Preview_Start_Time = 42350
+Preview_End_Time = 72350
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 
 Master = True
