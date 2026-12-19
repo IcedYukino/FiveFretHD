@@ -1060,6 +1060,7 @@ Playlist = Rock Band
 Playlist_Track = 37
 Master = True
 Icon = rb1
+Download = https://www.fivefrethd.com/
 
 Diff_Band = 3
 Diff_Guitar = 5
