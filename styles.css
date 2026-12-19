@@ -1,508 +1,696 @@
-let songs = [];
-let currentTab = "all";
-let sortDirection = 1;
+/* Base layout */
 
-// Subfolders inside ./data/ that each contain a single text file (e.g., ./data/rb1/songs.txt)
-const DATA_SUBFOLDERS = [
-    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
-    "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
-    "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
-];
-
-const SONGS_TXT_FILENAME = "songs.txt";
-const ALBUM_ART_DIR = "./assets/album";
-const FALLBACK_COVER_URL = "./assets/album/null.png";
-
-function sanitizeArtworkPart(value) {
-    return (value || "")
-        .replace(/[\\/*"<>|]/g, "")
-        .replace(/\s+/g, " ")
-        .trim();
+body{
+font-family: Arial, sans-serif;
+color: #ffffff;
+background: #212121 url('assets/background.png') no-repeat center center fixed;
+background-size: cover;
+margin:0;
+text-align:center;
 }
 
-function resolveCoverUrl(entry, artist = "", album = "", title = "") {
-    const rawCover = (entry.cover || entry.artwork || "").trim();
-    if (rawCover) {
-        return rawCover;
-    }
+/* Header layout */
 
-    const cleanArtist = sanitizeArtworkPart(artist);
-    const cleanAlbum = sanitizeArtworkPart(album);
-    const cleanTitle = sanitizeArtworkPart(title);
-
-    if (cleanArtist && cleanAlbum) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanAlbum}`)}.png`;
-    }
-    if (cleanArtist && cleanTitle) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanTitle}`)}.png`;
-    }
-    if (cleanTitle) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(cleanTitle)}.png`;
-    }
-    return FALLBACK_COVER_URL;
+.header{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 40px;
 }
 
-function applyCoverFallback(imgEl) {
-    if (!imgEl) return;
-    imgEl.onerror = () => {
-        if (imgEl.dataset.fallbackApplied) return;
-        imgEl.dataset.fallbackApplied = "true";
-        imgEl.src = FALLBACK_COVER_URL;
-    };
-    if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
-        delete imgEl.dataset.fallbackApplied;
-    }
+/* LEFT */
+
+.header-left{
+display:flex;
+align-items:center;
+gap:15px;
 }
 
-window.addEventListener("DOMContentLoaded", async () => {
-    await loadSongs("all");
-    setupOverlayClose();
-});
-
-function formatReleaseDate(date){
-    if(!date) return "";
-    let separator = date.includes('/') ? '/' : '-';
-    const parts = date.split(separator);
-    if(parts.length !== 3) return date;
-
-    let year = parts[0];
-    let monthIdx = parseInt(parts[1]) - 1;
-    let dayNum = parseInt(parts[2]);
-
-    const months = [
-        "January","February","March","April","May","June",
-        "July","August","September","October","November","December"
-    ];
-    const month = months[monthIdx];
-    if(!month) return date;
-
-    let suffix = "th";
-    if (dayNum % 10 === 1 && dayNum !== 11) suffix = "st";
-    else if (dayNum % 10 === 2 && dayNum !== 12) suffix = "nd";
-    else if (dayNum % 10 === 3 && dayNum !== 13) suffix = "rd";
-
-    return month + " " + dayNum + suffix + ", " + year;
+.title{
+margin:0;
+font-size:22px;
 }
 
-function parseSongEntries(text){
-    const blocks = text.split(/^\s*(?:---|===)\s*$/m);
-    const entries = [];
-
-    for (const block of blocks) {
-        const parsed = parseIni(block);
-        if (Object.keys(parsed).length > 0) {
-            entries.push(parsed);
-        }
-    }
-
-    return entries;
+.subtitle{
+margin:0;
+font-size:13px;
+color:#bbb;
 }
 
-function parseOptionalInt(val){
-    if (val === undefined || val === null || val === "") return undefined;
-    const n = parseInt(val, 10);
-    return Number.isNaN(n) ? undefined : n;
+/* CENTER */
+
+.header-center{
+display:flex;
+align-items:center;
+gap:12px;
+flex:1;
+justify-content:center;
 }
 
-async function loadSongs(tab){
-    try{
-        const loadedSongs = [];
+/* RIGHT */
 
-        for (const subfolder of DATA_SUBFOLDERS) {
-            const txtUrl = `./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`;
-
-            try {
-                const res = await fetch(txtUrl);
-                if (!res.ok) continue;
-
-                const rawText = await res.text();
-                const entries = parseSongEntries(rawText);
-
-                for (const entry of entries) {
-                    const title = entry.name || entry.title;
-                    if (!title) continue;
-
-                    const artist = entry.artist || "Unknown Artist";
-                    const album = entry.album || "";
-
-                    let rawRating = entry.rating;
-                    let ratingCode = "NR";
-                    if (rawRating == "1" || rawRating === 1) ratingCode = "FF";
-                    else if (rawRating == "2" || rawRating === 2) ratingCode = "SR";
-                    else if (rawRating == "3" || rawRating === 3) ratingCode = "M";
-
-                    const songObj = {
-                        title,
-                        artist,
-                        album,
-                        year: entry.year || "",
-                        release: entry.date_released || entry.release || "",
-                        genre: entry.genre || "",
-                        charter: entry.charter || entry.frets || "",
-                        rating: ratingCode,
-                        category: entry.icon || entry.category || subfolder,
-                        master: entry.master !== "false",
-                        file: entry.download || entry.file || "#",
-                        harm: parseInt(entry.harm, 10) || 1,
-                        cover: resolveCoverUrl(entry, artist, album, title),
-                        difficulty: {
-                            guitar: parseOptionalInt(entry.diff_guitar),
-                            bass: parseOptionalInt(entry.diff_bass),
-                            drums: parseOptionalInt(entry.diff_drums),
-                            proguitar: parseOptionalInt(entry.diff_real_guitar ?? entry.diff_guitar_real),
-                            probass: parseOptionalInt(entry.diff_real_bass ?? entry.diff_bass_real),
-                            keys: parseOptionalInt(entry.diff_keys),
-                            prokeys: parseOptionalInt(entry.diff_real_keys ?? entry.diff_keys_real),
-                            vocals: parseOptionalInt(entry.diff_vocals),
-                            band: parseOptionalInt(entry.diff_band)
-                        }
-                    };
-
-                    loadedSongs.push(songObj);
-                }
-            } catch (err) {
-                console.warn(`Could not load ${SONGS_TXT_FILENAME} for subfolder: ${subfolder}`, err);
-            }
-        }
-
-        if (tab === "all") {
-            songs = loadedSongs;
-        } else {
-            songs = loadedSongs.filter(
-                song => song.category && song.category.toLowerCase() === tab.toLowerCase()
-            );
-        }
-
-        songs.sort((a, b) => a.title.localeCompare(b.title));
-        displaySongs(songs);
-        const counter = document.getElementById("song-count");
-        if (counter) counter.innerText = songs.length + " songs";
-    } catch (err) {
-        console.warn("Error loading songs from text files", err);
-    }
+.header-right{
+font-size:14px;
+color:#ddd;
 }
 
-function parseIni(text){
-    const result = {};
-    text.split('\n').forEach(line => {
-        line = line.trim();
-        if(!line || line.startsWith(';') || line.startsWith('#') || (line.startsWith('[') && line.endsWith(']'))) return;
-        const eqIndex = line.indexOf('=');
-        if(eqIndex !== -1){
-            const key = line.substring(0, eqIndex).trim().toLowerCase();
-            const value = line.substring(eqIndex + 1).trim();
-            if (value !== "") {
-                result[key] = value;
-            }
-        }
-    });
-    return result;
+/* Logo */
+
+.logo{
+height:60px;
+object-fit:contain;
+filter:drop-shadow(0 0 10px rgba(255,255,255,0.25));
 }
 
-function displaySongs(songList){
-    const grid = document.getElementById("song-grid");
-    if(!grid) return;
-    grid.innerHTML = "";
+/* Search */
 
-    songList.forEach(song => {
-        const card = document.createElement("div");
-        card.className = `song ${song.category || ""}`;
-
-        const rating = song.rating || "NR";
-        const coverTag = song.master === false ? `<div class="cover-tag">COVER</div>` : "";
-        const file = song.file || "#";
-
-        const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ''}.png`;
-
-        card.innerHTML = `
-<div class="cover-container">
-<img class="song-cover" src="${song.cover}" loading="lazy">
-${coverTag}
-</div>
-
-<h3>
-<a class="song-download"
-href="${file}"
-download
-onclick="event.stopPropagation()">
-${song.title}
-</a>
-</h3>
-
-<p>${song.artist}</p>
-
-<div class="genre-row">
-${song.category ? `<img class="source-icon" src="./assets/${song.category}.png">` : ""}
-<span class="genre-tag ${song.genre?.toLowerCase().replace(/[^a-z]/g,'')}">
-${song.genre || ""}
-</span>
-<span class="song-rating ${rating}">
-${rating}
-</span>
-</div>
-
-<div class="difficulty-dropdown">
-<div class="instrument">
-<img class="instrument-icon" src="./assets/guitar.png">
-${createDifficulty(song.difficulty?.guitar)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/proguitar.png">
-${createDifficulty(song.difficulty?.proguitar)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/bass.png">
-${createDifficulty(song.difficulty?.bass)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/probass.png">
-${createDifficulty(song.difficulty?.probass)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/drums.png">
-${createDifficulty(song.difficulty?.drums)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/keys.png">
-${createDifficulty(song.difficulty?.keys)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="./assets/prokeys.png">
-${createDifficulty(song.difficulty?.prokeys)}
-</div>
-
-<div class="instrument">
-<img class="instrument-icon" src="${vocalsImg}">
-${createDifficulty(song.difficulty?.vocals)}
-</div>
-
-<div class="more-info-row">
-<button class="more-info-btn">More Info</button>
-</div>
-</div>
-`;
-
-        const coverImg = card.querySelector(".song-cover");
-        applyCoverFallback(coverImg);
-
-        grid.appendChild(card);
-
-        const dropdown = card.querySelector(".difficulty-dropdown");
-
-        card.addEventListener("click", () => {
-            dropdown.classList.toggle("open");
-        });
-
-        const infoBtn = card.querySelector(".more-info-btn");
-        infoBtn.addEventListener("click", (e) => {
-            e.stopPropagation();
-            openSongInfo(song);
-        });
-    });
+#search{
+padding:12px 16px;
+width:340px;
+border:none;
+border-radius:6px;
+background:#1c1c1c;
+color:white;
+font-size:14px;
 }
 
-function createDifficulty(level){
-    if(level === undefined || level === null || level === -1){
-        return `<div class="no-part">NO PART</div>`;
-    }
+/* Header Buttons */
 
-    let bars = "";
-    for(let i = 1; i <= 5; i++){
-        if(level === 6){
-            bars += `<div class="diff red"></div>`;
-        }
-        else if(i <= level){
-            bars += `<div class="diff filled"></div>`;
-        }
-        else{
-            bars += `<div class="diff"></div>`;
-        }
-    }
-    return `<div class="diff-row">${bars}</div>`;
+.header button{
+background:#222;
+border:none;
+color:white;
+padding:10px 18px;
+cursor:pointer;
+border-radius:6px;
+font-weight:bold;
+transition:.2s;
 }
 
-function openSongInfo(song){
-    const overlay = document.getElementById("song-info-overlay");
-    const rating = song.rating || "NR";
-
-    const infoCover = document.getElementById("info-cover");
-    delete infoCover.dataset.fallbackApplied;
-    applyCoverFallback(infoCover);
-    infoCover.src = song.cover;
-
-    const bg = document.querySelector(".overlay-bg");
-    if(bg) bg.style.backgroundImage = `url(${song.cover}), url(${FALLBACK_COVER_URL})`;
-
-    document.getElementById("info-title").innerText = song.title || "";
-    document.getElementById("info-artist").innerText = song.artist || "";
-    document.getElementById("info-album").innerText = song.album || "";
-    document.getElementById("info-year").innerText = song.year || "";
-    document.getElementById("info-release").innerText = formatReleaseDate(song.release);
-
-    document.getElementById("info-genre").innerHTML = `
-<span class="genre-tag ${song.genre?.toLowerCase().replace(/[^a-z]/g,'')}">
-${song.genre || ""}
-</span>`;
-
-const sourceNames = {
-    "rb1": "Rock Band",
-    "rb1dlc": "Rock Band DLC",
-    "rb2": "Rock Band 2",
-    "rb2dlc": "Rock Band 2 DLC",
-    "acdc": "AC/DC LIVE: Rock Band",
-    "rbn1": "Rock Band Network 1.0",
-    "tbrb": "The Beatles: Rock Band",
-    "tbrbdlc": "The Beatles: Rock Band DLC",
-    "rb3": "Rock Band 3",
-    "rb3dlc": "Rock Band 3 DLC",
-    "rbn2": "Rock Band Network 2.0",
-    "rbb": "Rock Band Blitz",
-    "rb4": "Rock Band 4",
-    "rb4dlc": "Rock Band 4 DLC",
-    "rbr": "Rock Band Rivals",
-    "fnfestival": "Fortnite Festival",
-    "stagetour": "Stage Tour"
-};
-
-const sourceName = sourceNames[song.category] || song.category || "";
-
-document.getElementById("info-source").innerHTML = `
-<span class="source-row">
-  ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png">` : ""}
-  <span>${sourceName}</span>
-</span>`;
-
-    const ratingNames = {
-        "NR": "Not Rated",
-        "FF": "Family Friendly",
-        "SR": "Supervision Recommended",
-        "M": "Mature"
-    };
-
-    const ratingText = ratingNames[rating] || rating;
-
-    document.getElementById("info-rating").innerHTML = `
-<span class="song-rating ${rating}">
-${ratingText}
-</span>`;
-
-document.getElementById("info-charter").innerHTML = song.charter
-    ? song.charter
-    : `<span style="color:#0aa3ff">Harmonix</span>`;
-
-    document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
-    document.getElementById("info-bass").innerHTML = createDifficulty(song.difficulty?.bass);
-    document.getElementById("info-drums").innerHTML = createDifficulty(song.difficulty?.drums);
-    document.getElementById("info-proguitar").innerHTML = createDifficulty(song.difficulty?.proguitar);
-    document.getElementById("info-probass").innerHTML = createDifficulty(song.difficulty?.probass);
-    document.getElementById("info-keys").innerHTML = createDifficulty(song.difficulty?.keys);
-    document.getElementById("info-prokeys").innerHTML = createDifficulty(song.difficulty?.prokeys);
-
-const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ''}.png`;
-const vocalsIcon = document.getElementById("info-vocals-icon");
-if (vocalsIcon) vocalsIcon.src = vocalsImg;
-
-const vocalsBars = document.getElementById("info-vocals-bars");
-if (vocalsBars) vocalsBars.innerHTML = createDifficulty(song.difficulty?.vocals);
-
-const bandBars = document.getElementById("info-band-bars");
-if (bandBars) bandBars.innerHTML = createDifficulty(song.difficulty?.band);
-
-const downloadLink = document.getElementById("info-download");
-if (downloadLink) {
-    const href = (song.file || "#").trim();
-    const hasLink = href !== "" && href !== "#" && !/^link\s*here$/i.test(href);
-    downloadLink.href = hasLink ? href : "#";
-    downloadLink.classList.toggle("is-disabled", !hasLink);
-    downloadLink.setAttribute("aria-disabled", String(!hasLink));
-    if (hasLink) {
-        downloadLink.setAttribute("download", "");
-    } else {
-        downloadLink.removeAttribute("download");
-    }
+.header button:hover{
+background:#333;
 }
 
-    overlay.classList.add("open");
+/* Tabs */
+
+.tabs{
+display:flex;
+gap:10px;
 }
 
-function closeSongInfo(){
-    document.getElementById("song-info-overlay").classList.remove("open");
+.tab{
+background:#222;
+border:none;
+color:white;
+padding:10px 18px;
+cursor:pointer;
+border-radius:6px;
+font-weight:bold;
+transition:.2s;
 }
 
-function setupOverlayClose(){
-    const overlay = document.getElementById("song-info-overlay");
-    overlay.addEventListener("click", (e)=>{
-        if(e.target === overlay){
-            closeSongInfo();
-        }
-    });
-    document.addEventListener("keydown",(e)=>{
-        if(e.key === "Escape"){
-            closeSongInfo();
-        }
-    });
+.tab:hover{
+background:#333;
 }
 
-function searchSongs(){
-    const input = document.getElementById("search").value.toLowerCase();
-    const filtered = songs.filter(song =>
-        song.title.toLowerCase().includes(input) ||
-        song.artist.toLowerCase().includes(input)
-    );
-    displaySongs(filtered);
-    const counter = document.getElementById("song-count");
-    if(counter) counter.innerText = filtered.length + " songs";
+.tab.active{
+background:#0aa3ff;
 }
 
-function sortSongs(type){
-    songs.sort((a,b)=>{
-        const A = (a[type] || "").toLowerCase();
-        const B = (b[type] || "").toLowerCase();
-        if(A < B) return -1 * sortDirection;
-        if(A > B) return 1 * sortDirection;
-        return 0;
-    });
-    displaySongs(songs);
-    sortDirection *= -1;
+.tabs .tab img{
+height:28px;
+width:auto;
+display:block;
 }
 
-async function switchTab(tab, button){
-    currentTab = tab;
-    document.querySelectorAll(".tab").forEach(btn=>{
-        btn.classList.remove("active");
-    });
-    button.classList.add("active");
-    await loadSongs(tab);
+.tabs .tab{
+display:flex;
+align-items:center;
+justify-content:center;
+padding:4px;
 }
 
-window.addEventListener("DOMContentLoaded", () => {
-    const randomBtn = document.getElementById("randomSong");
-    if(!randomBtn) return;
+/* Song count */
 
-    randomBtn.addEventListener("click", () => {
-        if(songs.length === 0) return;
-        const random = songs[Math.floor(Math.random() * songs.length)];
-        displaySongs(songs);
+#song-count{
+margin-left:auto;
+color:white;
+}
 
-        setTimeout(()=>{
-            const cards = document.querySelectorAll(".song");
-            cards.forEach(card=>{
-                if(card.querySelector("h3").innerText === random.title){
-                    card.scrollIntoView({
-                        behavior:"smooth",
-                        block:"center"
-                    });
-                    card.style.boxShadow = "0 0 25px #0aa3ff";
-                    const dropdown = card.querySelector(".difficulty-dropdown");
-                    dropdown.classList.add("open");
-                }
-            });
-        },100);
-    });
-});
+/* Song grid */
+
+.song-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,200px);
+justify-content:center;
+gap:25px;
+padding:40px;
+}
+
+/* Song card */
+
+.song{
+background:#1a1a1a;
+padding:15px;
+border-radius:10px;
+transition:.25s;
+cursor:pointer;
+display:flex;
+flex-direction:column;
+align-items:center;
+position:relative;
+}
+
+.song:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #0aa3ff;
+}
+
+.song-download{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.song-download:visited{
+color:white;
+}
+
+.song-download:hover{
+color:#0aa3ff;
+}
+
+/* Cover container */
+
+.cover-container{
+position:relative;
+width:100%;
+overflow:hidden;
+border-radius:6px;
+}
+
+.cover-container img{
+width:100%;
+display:block;
+border-radius:6px;
+}
+
+/* COVER ribbon */
+
+.cover-tag{
+position:absolute;
+bottom:12px;
+right:-48px;
+width:140px;
+height:24px;
+background:#e5e5e5;
+color:#111;
+font-size:11px;
+font-weight:bold;
+letter-spacing:2px;
+display:flex;
+align-items:center;
+justify-content:center;
+transform:rotate(-45deg);
+box-shadow:0 3px 8px rgba(0,0,0,.6);
+pointer-events:none;
+}
+
+/* Guitar Hero glow */
+
+.song.gh:hover,
+.song.gh2:hover,
+.song.ghwor:hover,
+.song.ghwordlc:hover{
+box-shadow:0 0 18px #ff8c00;
+}
+
+/* Rock Band glow */
+
+.song.rb1dlc:hover{
+box-shadow:0 0 18px #2b8fff;
+}
+
+/* Fortnite Festival glow */
+
+.song.fnf:hover{
+box-shadow:0 0 18px #ff2bf3;
+}
+
+.song h3{
+margin:10px 0 5px;
+font-size:16px;
+}
+
+.song p{
+color:#aaa;
+font-size:14px;
+margin:2px 0;
+}
+
+/* Genre row */
+
+.genre-row{
+display:grid;
+grid-template-columns:20px auto auto;
+align-items:center;
+justify-content:center;
+gap:8px;
+margin-top:6px;
+}
+
+.source-icon{
+width:18px;
+height:18px;
+object-fit:contain;
+justify-self:end;
+opacity:.95;
+}
+
+.source-display{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.overlay-source-icon{
+width:22px;
+height:22px;
+}
+
+.source-row{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.source-row .source-icon{
+width:20px;
+height:20px;
+}
+
+.harmonix-charter{
+color:#0078ff;
+font-weight:600;
+}
+
+/* Song rating */
+
+.song-rating{
+font-weight:bold;
+font-size:13px;
+}
+
+.song-rating.NR{color:#999;}
+.song-rating.FF{color:#22c55e;}
+.song-rating.SR{color:#facc15;}
+.song-rating.M{color:#e74c3c;}
+
+/* Genre tags */
+
+.genre-tag{
+display:inline-block;
+padding:4px 10px;
+border-radius:12px;
+font-size:11px;
+font-weight:bold;
+}
+
+.genre-tag{
+padding:3px 8px;
+border-radius:6px;
+font-size:12px;
+font-weight:600;
+color:white;
+}
+
+/* genre colors */
+
+.genre-tag.rock{background:#e74c3c;}
+.genre-tag.metal{background:#9b59b6;}
+.genre-tag.alternative{background:#1abc9c;}
+.genre-tag.indierock{background:#3498db;}
+.genre-tag.classicrock{background:#e67e22;}
+.genre-tag.punk{background:#f1c40f;}
+.genre-tag.newwave{background:#2ecc71;}
+.genre-tag.grunge{background:#34495e;}
+.genre-tag.emo{background:#ff66cc;}
+.genre-tag.country{background:#d4ac0d;}
+.genre-tag.blues{background:#2980b9;}
+.genre-tag.jrock{background:#ff3366;}
+.genre-tag.prog{background:#8e44ad;}
+.genre-tag.glam{background:#ff1493;}
+.genre-tag.reggae-ska{background:#27ae60;}
+.genre-tag.hiphoprap{background:#2c3e50;}
+.genre-tag.r&bsoulfunk{background:#16a085;}
+.genre-tag.poprock{background:#ff7675;}
+.genre-tag.popdanceelectronic{background:#00cec9;}
+.genre-tag.southernrock{background:#d35400;}
+.genre-tag.numetal{background:#6c5ce7;}
+.genre-tag.classical{background:#7f8c8d;}
+.genre-tag.novelty{background:#f39c12;}
+.genre-tag.other{background:#95a5a6;}
+
+/* Difficulty dropdown */
+
+.difficulty-dropdown{
+max-height:0;
+overflow:hidden;
+transition:max-height .25s ease;
+margin-top:10px;
+border-top:1px solid #333;
+padding-top:10px;
+}
+
+.difficulty-dropdown.open{
+max-height:1000px;
+}
+
+/* Instruments (dropdown only) */
+
+.instrument{
+display:grid;
+grid-template-columns:34px 1fr;
+align-items:center;
+gap:12px;
+margin-bottom:10px;
+}
+
+.instrument-icon{
+width:26px;
+height:26px;
+object-fit:contain;
+display:block;
+opacity:.95;
+}
+
+/* Difficulty bars (dropdown only) */
+
+.diff-row{
+display:flex;
+gap:4px;
+align-items:center;
+}
+
+.diff{
+width:18px;
+height:10px;
+background:#333;
+border-radius:2px;
+}
+
+.diff.filled{
+background:#ddd;
+}
+
+.diff.red{
+background:#ff2d2d !important;
+box-shadow:0 0 6px #ff2d2d;
+}
+
+.no-part{
+font-size:11px;
+color:#777;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+/* OVERLAY */
+
+.song-info-overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.85);
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+pointer-events:none;
+transition:opacity .25s;
+z-index:9999;
+backdrop-filter: blur(6px);
+}
+
+.song-info-overlay.open{
+opacity:1;
+pointer-events:auto;
+}
+
+.charter{
+margin-top:6px;
+font-weight:600;
+font-size:14px;
+}
+
+.harmonix-charter{
+color:#0078ff;
+font-weight:600;
+}
+
+/* MODAL */
+
+.song-info-modal{
+background:#1a1a1a;
+border-radius:14px;
+width:1200px;
+max-width:95%;
+padding:30px;
+display:grid;
+grid-template-columns:320px 1fr 260px;
+gap:40px;
+align-items:start;
+box-shadow:0 0 40px rgba(0,0,0,.8);
+position:relative;
+transform:translateY(60px) scale(.95);
+opacity:0;
+transition:all .35s ease;
+}
+
+.song-info-overlay.open .song-info-modal{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+
+/* LEFT */
+
+.song-info-cover{
+width:320px;
+border-radius:12px;
+box-shadow:
+0 0 25px rgba(0,0,0,.6),
+0 0 40px rgba(255,255,255,.05);
+}
+
+/* MIDDLE */
+
+.info-middle{
+text-align:left;
+display:flex;
+flex-direction:column;
+gap:10px;
+margin-left:10px;
+}
+
+.info-title{
+font-size:36px;
+font-weight:bold;
+}
+
+.info-artist{
+font-size:24px;
+color:#ddd;
+}
+
+.info-meta{
+display:flex;
+gap:10px;
+color:#aaa;
+}
+
+/* OVERLAY DIFFICULTIES */
+
+.song-info-modal .difficulty-grid{
+margin-top:18px;
+display:grid;
+grid-template-columns:auto auto;
+gap:8px 18px;
+justify-content:start;
+}
+
+.song-info-modal .diff-box{
+background:#222;
+padding:6px 10px;
+border-radius:8px;
+display:flex;
+align-items:center;
+gap:10px;
+width:160px;
+min-height:36px;
+box-sizing:border-box;
+}
+
+.song-info-modal .diff-icon{
+width:24px;
+height:24px;
+object-fit:contain;
+}
+
+.song-info-modal .diff-row{
+gap:4px;
+}
+
+.song-info-modal .diff{
+width:18px;
+height:9px;
+border-radius:2px;
+}
+
+.song-info-modal .info-download-box{
+justify-content:center;
+text-decoration:none;
+color:#ffffff;
+background:#0aa3ff;
+font-size:12px;
+font-weight:bold;
+letter-spacing:.5px;
+cursor:pointer;
+transition:.2s;
+}
+
+.song-info-modal .info-download-box:hover{
+filter:brightness(1.1);
+}
+
+.song-info-modal .info-download-box.is-disabled{
+opacity:.4;
+pointer-events:none;
+background:#222;
+color:#888;
+}
+
+/* RIGHT PANEL INFO */
+
+.info-right{
+display:flex;
+flex-direction:column;
+gap:12px;
+text-align:left;
+}
+
+.info-section{
+background:#222;
+padding:10px 14px;
+border-radius:8px;
+font-size:14px;
+}
+
+.info-label{
+font-size:11px;
+color:#aaa;
+letter-spacing:1px;
+margin-bottom:4px;
+}
+
+.info-value{
+font-weight:bold;
+}
+
+.info-icon{
+width:16px;
+height:16px;
+margin-right:6px;
+vertical-align:middle;
+}
+
+/* CLOSE BUTTON */
+
+.close-info{
+position:absolute;
+top:12px;
+right:16px;
+background:none;
+border:none;
+color:white;
+font-size:22px;
+cursor:pointer;
+}
+
+/* Background blur */
+
+.overlay-bg{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+filter:blur(40px) brightness(.35);
+transform:scale(1.2);
+z-index:-1;
+}
+
+/* Animated gradient for song cards with overlay */
+.song {
+    position: relative; /* needed for layering */
+    overflow: hidden;   /* clip the gradient and overlay to card shape */
+}
+
+/* Gradient background layer */
+.song::before {
+    content: "";
+    position: absolute;
+    inset: 0; /* covers entire card */
+    z-index: 0; /* behind all content */
+    background: linear-gradient(343deg, #000000, #000000);
+    background-size: 400% 400%;
+    border-radius: 10px; /* match card border radius */
+    -webkit-animation: songcards 19s ease infinite;
+    -moz-animation: songcards 19s ease infinite;
+    animation: songcards 19s ease infinite;
+}
+
+/* Dark semi-transparent overlay to improve readability */
+.song::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: rgba(0,0,0,0.35); /* adjust opacity for contrast */
+    border-radius: 10px;
+}
+
+/* Keep all card content above the overlays */
+.song > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Keyframes for gradient animation */
+@-webkit-keyframes songcards {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 51%}
+    100%{background-position:0% 50%}
+}
+@-moz-keyframes songcards {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 51%}
+    100%{background-position:0% 50%}
+}
+@keyframes songcards {
+    0%{background-position:0% 50%}
+    50%{background-position:100% 51%}
+    100%{background-position:0% 50%}
+}
+
+/* Footer */
+
+footer{
+margin-top:40px;
+color:#666;
+padding:20px;
+}
+```[cite: 6]
