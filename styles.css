@@ -455,13 +455,13 @@ font-weight:600;
 .song-info-modal{
 background:#1a1a1a;
 border-radius:14px;
-width:1200px;
+width:1060px;
 max-width:95%;
-padding:30px;
+padding:24px 28px;
 display:grid;
-grid-template-columns:320px 1fr 260px;
-gap:40px;
-align-items:start;
+grid-template-columns:290px 1fr 240px;
+gap:28px;
+align-items:center;
 box-shadow:0 0 40px rgba(0,0,0,.8);
 position:relative;
 transform:translateY(60px) scale(.95);
@@ -477,7 +477,7 @@ opacity:1;
 /* LEFT */
 
 .song-info-cover{
-width:320px;
+width:290px;
 border-radius:12px;
 box-shadow:
 0 0 25px rgba(0,0,0,.6),
@@ -490,17 +490,18 @@ box-shadow:
 text-align:left;
 display:flex;
 flex-direction:column;
-gap:10px;
-margin-left:10px;
+gap:6px;
+margin-left:4px;
 }
 
 .info-title{
-font-size:36px;
+font-size:32px;
 font-weight:bold;
+line-height:1.1;
 }
 
 .info-artist{
-font-size:24px;
+font-size:21px;
 color:#ddd;
 }
 
@@ -508,15 +509,16 @@ color:#ddd;
 display:flex;
 gap:10px;
 color:#aaa;
+font-size:14px;
 }
 
 /* OVERLAY DIFFICULTIES */
 
 .song-info-modal .difficulty-grid{
-margin-top:18px;
+margin-top:10px;
 display:grid;
 grid-template-columns:auto auto;
-gap:8px 18px;
+gap:6px 14px;
 justify-content:start;
 }
 
@@ -576,13 +578,13 @@ color:#888;
 .info-right{
 display:flex;
 flex-direction:column;
-gap:12px;
+gap:8px;
 text-align:left;
 }
 
 .info-section{
 background:#222;
-padding:10px 14px;
+padding:8px 12px;
 border-radius:8px;
 font-size:14px;
 }
