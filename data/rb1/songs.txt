@@ -9,8 +9,8 @@ Song_Length = 262249
 Preview_Start_Time = 81750
 Preview_End_Time = 111750
 Track = 7
-Album_Track = 7 
-Date_Released = 2007-11-20   
+Album_Track = 7
+Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 1
@@ -18,7 +18,7 @@ Master = True
 Icon = rb1
 
 Diff_Band = 0
-Diff_Guitar = 1 
+Diff_Guitar = 1
 Diff_Bass = 1
 Diff_Drums = 0
 Diff_Vocals = 0
@@ -35,14 +35,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -64,14 +64,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -93,14 +93,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -122,14 +122,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -151,14 +151,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -180,14 +180,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -209,14 +209,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -238,14 +238,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -267,14 +267,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -296,14 +296,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -325,14 +325,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -354,14 +354,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -383,14 +383,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -412,14 +412,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -441,14 +441,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -470,14 +470,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -499,14 +499,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -528,14 +528,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -557,14 +557,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -586,14 +586,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -615,14 +615,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -644,14 +644,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -673,14 +673,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -702,14 +702,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -731,14 +731,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -760,14 +760,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -789,14 +789,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -818,14 +818,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -847,14 +847,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -876,14 +876,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -905,14 +905,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -934,14 +934,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -963,14 +963,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -992,14 +992,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -1021,14 +1021,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1050,14 +1050,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1079,14 +1079,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1108,14 +1108,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1137,14 +1137,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1166,14 +1166,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1195,14 +1195,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1224,14 +1224,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1253,14 +1253,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1282,14 +1282,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1311,14 +1311,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1340,14 +1340,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1369,14 +1369,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1398,14 +1398,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1427,14 +1427,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1456,14 +1456,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -1485,14 +1485,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1514,14 +1514,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -1543,14 +1543,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1572,14 +1572,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1601,14 +1601,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1630,14 +1630,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = True
 Icon = rb1
 
@@ -1659,14 +1659,14 @@ Year =
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 
-Preview_Start_Time =
-Preview_End_Time =
+Preview_Start_Time = 
+Preview_End_Time = 
 Track = 
 Album_Track = 
-Date_Released = 2007-11-20     
-Rating =
+Date_Released = 2007-11-20
+Rating = 
 Playlist = Rock Band
-Playlist_Track =
+Playlist_Track = 
 Master = False
 Icon = rb1
 
@@ -1679,3 +1679,4 @@ Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
+---
