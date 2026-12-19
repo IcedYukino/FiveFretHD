@@ -1625,20 +1625,20 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Won't Get Fooled Again
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Who
+Album = Who's Next
+Year = 1971
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 
-Preview_Start_Time = 
-Preview_End_Time = 
-Track = 
-Album_Track = 
+Song_Length = 515120
+Preview_Start_Time = 75750
+Preview_End_Time = 105750
+Track = 9
+Album_Track = 9
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
-Playlist_Track = 
+Playlist_Track = 57
 Master = True
 Icon = rb1
 
@@ -1654,20 +1654,20 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Run to the Hills
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Iron Maiden
+Album = The Number of the Beast
+Year = 1982
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 
-Preview_Start_Time = 
-Preview_End_Time = 
-Track = 
-Album_Track = 
+Song_Length = 236916
+Preview_Start_Time = 11000
+Preview_End_Time = 41000
+Track = 6
+Album_Track = 6
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
-Playlist_Track = 
+Playlist_Track = 58
 Master = False
 Icon = rb1
 
