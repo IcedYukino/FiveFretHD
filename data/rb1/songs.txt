@@ -272,7 +272,7 @@ Preview_End_Time = 69625
 Track = 9
 Album_Track = 9 
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 10
 Master = True
@@ -290,18 +290,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Seven
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Tijuana Sweetheart
+Album = Public Display of Infection
+Year = 2007
+Genre = Punk
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 254712
 Preview_Start_Time = 45500
 Preview_End_Time = 75500
-Track = 
-Album_Track = 
+Track = 7
+Album_Track = 7
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 11
 Master = True
@@ -348,18 +348,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Sabotage
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Beastie Boys
+Album = Ill Communication
+Year = 1994
+Genre = Hip-Hop/Rap
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 180737
 Preview_Start_Time = 68600
 Preview_End_Time = 98600
-Track = 
-Album_Track = 
+Track = 6
+Album_Track = 6
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 13
 Master = True
@@ -377,18 +377,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Blitzkrieg Bop
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Ramones
+Album = Ramones
+Year = 1976
+Genre = Punk
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 136844
 Preview_Start_Time = 25600
 Preview_End_Time = 55600
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 14
 Master = True
@@ -1364,18 +1364,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Timmy & the Lords of the Underworld
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Timmy & the Lords of the Underworld
+Album = Timmy & the Lords of the Underworld
+Year = 2000
+Genre = Novelty
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 127551
 Preview_Start_Time = 2450
 Preview_End_Time = 30600
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 48
 Master = True
@@ -1393,18 +1393,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Next to You
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Police
+Album = Outlandos d'Amour
+Year = 1978
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 162143
 Preview_Start_Time = 17250
 Preview_End_Time = 39500
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 49
 Master = True
@@ -1451,18 +1451,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Tom Sawyer
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Rush
+Album = Moving Pictures
+Year = 1981
+Genre = Prog
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 292175
 Preview_Start_Time = 197600
 Preview_End_Time = 227600
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 51
 Master = False
@@ -1482,16 +1482,16 @@ Diff_Real_Keys = -1
 Name = Enter Sandman
 Artist = Metallica
 Album = Metallica
-Year = 
-Genre = 
+Year = 1991
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 333389
 Preview_Start_Time = 89250
 Preview_End_Time = 119250
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 52
 Master = True
@@ -1509,18 +1509,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Green Grass and High Tides
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Outlaws
+Album = The Outlaws
+Year = 1975
+Genre = Southern Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 592905
 Preview_Start_Time = 95450
 Preview_End_Time = 125450
-Track = 
-Album_Track = 
+Track = 10
+Album_Track = 10
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 53
 Master = False
@@ -1538,18 +1538,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Highway Star
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Deep Purple
+Album = Machine Head
+Year = 1972
+Genre = Prog
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 369376
 Preview_Start_Time = 36850
 Preview_End_Time = 66850
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 54
 Master = True
@@ -1569,16 +1569,16 @@ Diff_Real_Keys = -1
 Name = Foreplay/Long Time
 Artist = Boston
 Album = Boston
-Year = 
-Genre = 
+Year = 1976
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 498028
 Preview_Start_Time = 167399
 Preview_End_Time = 197399
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 55
 Master = True
@@ -1596,18 +1596,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Flirtin' with Disaster
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Molly Hatchet
+Album = Flirtin' with Disaster
+Year = 1979
+Genre = Southern Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 302105
 Preview_Start_Time = 29550
 Preview_End_Time = 53963
-Track = 
-Album_Track = 
+Track = 6
+Album_Track = 6
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 56
 Master = True
