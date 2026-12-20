@@ -841,18 +841,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Ballroom Blitz
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Sweet
+Album = Desolation Boulevard
+Year = 1974
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 246324
 Preview_Start_Time = 49700
 Preview_End_Time = 79700
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 30
 Master = False
