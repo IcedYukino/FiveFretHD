@@ -928,8 +928,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Are You Gonna Be My Girl
-Artist = 
-Album = 
+Artist = Jet
+Album = Get Born
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -1161,8 +1161,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = (Don't Fear) The Reaper
-Artist = 
-Album = 
+Artist = Blue Öyster Cult  
+Album = Agents of Fortune
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -1480,8 +1480,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Enter Sandman
-Artist = 
-Album = 
+Artist = Metallica
+Album = Metallica
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
