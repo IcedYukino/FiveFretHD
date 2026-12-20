@@ -232,18 +232,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Should I Stay or Should I Go
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Clash
+Album = Combat Rock
+Year = 1982
+Genre = Punk
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 193160
 Preview_Start_Time = 42750
 Preview_End_Time = 70500
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 9
 Master = True
@@ -261,16 +261,16 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Maps
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Yeah Yeah Yeahs
+Album = Fever to Tell
+Year = 2003
+Genre = Indie Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 201696
 Preview_Start_Time = 39625
 Preview_End_Time = 69625
-Track = 
-Album_Track = 
+Track = 9
+Album_Track = 9 
 Date_Released = 2007-11-20
 Rating = 
 Playlist = Rock Band
