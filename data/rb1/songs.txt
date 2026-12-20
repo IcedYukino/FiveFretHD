@@ -319,20 +319,20 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Gimme Shelter
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Rolling Stones
+Album = Let It Bleed
+Year = 1969
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 
-Preview_Start_Time = 
-Preview_End_Time = 
-Track = 
-Album_Track = 
+Song_Length = 275489
+Preview_Start_Time = 69150
+Preview_End_Time = 94650
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
-Playlist_Track = 
+Playlist_Track = 12
 Master = True
 Icon = rb1
 
