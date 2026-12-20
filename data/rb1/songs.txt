@@ -203,8 +203,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Wave of Mutilation
-Artist = 
-Album = 
+Artist = Pixies
+Album = Doolittle
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -783,8 +783,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Epic
-Artist = 
-Album = 
+Artist = Faith No More  
+Album = The Real Thing
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -1277,8 +1277,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Electric Version
-Artist = 
-Album = 
+Artist = The New Pornographers
+Album = Electric Version
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
@@ -1567,8 +1567,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Foreplay/Long Time
-Artist = 
-Album = 
+Artist = Boston
+Album = Boston
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
