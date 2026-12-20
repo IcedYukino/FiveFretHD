@@ -29,18 +29,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = In Bloom
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Nirvana
+Album = Nevermind
+Year = 1991
+Genre = Grunge
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 260673
 Preview_Start_Time = 30675
 Preview_End_Time = 60675
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 2
 Master = True
@@ -58,18 +58,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = I Think I'm Paranoid
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Garbage
+Album = Version 2.0
+Year = 1998
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 221044
 Preview_Start_Time = 28250
 Preview_End_Time = 58250
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 3
 Master = True
@@ -87,18 +87,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Mississippi Queen
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Mountain
+Album = Climbing!
+Year = 1970
+Genre = Southern Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 166403
 Preview_Start_Time = 33750
 Preview_End_Time = 61250
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 4
 Master = False
@@ -116,18 +116,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Here It Goes Again
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = OK Go
+Album = Oh No
+Year = 2003
+Genre = Pop-Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 187443
 Preview_Start_Time = 30425
 Preview_End_Time = 54000
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 5
 Master = True
@@ -145,18 +145,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = 29 Fingers
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Konks
+Album = The Konks
+Year = 2005
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 173813
 Preview_Start_Time = 45200
 Preview_End_Time = 71330
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 6
 Master = True
@@ -174,18 +174,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Creep
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Radiohead
+Album = Pablo Honey
+Year = 1993
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 239872
 Preview_Start_Time = 106000
 Preview_End_Time = 136000
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 7
 Master = True
@@ -205,16 +205,16 @@ Diff_Real_Keys = -1
 Name = Wave of Mutilation
 Artist = Pixies
 Album = Doolittle
-Year = 
-Genre = 
+Year = 1989
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 127409
 Preview_Start_Time = 40000
 Preview_End_Time = 70000
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 8
 Master = True
@@ -523,7 +523,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Black Hole Sun
 Artist = Soundgarden
-Album = Superunkown
+Album = Superunknown
 Year = 
 Genre = 
 Charter = <color=#0078ff>Harmonix</color>
