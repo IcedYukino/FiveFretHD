@@ -844,7 +844,7 @@ Name = Ballroom Blitz
 Artist = Sweet
 Album = Desolation Boulevard
 Year = 1974
-Genre = Classic Rock
+Genre = Glam
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 246324
 Preview_Start_Time = 49700
