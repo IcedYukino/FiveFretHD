@@ -406,18 +406,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Celebrity Skin
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Hole
+Album = Celebrity Skin
+Year = 1998
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 175106
 Preview_Start_Time = 5400
 Preview_End_Time = 34000
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 15
 Master = True
@@ -435,18 +435,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = I'm So Sick
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Flyleaf
+Album = Flyleaf
+Year = 2005
+Genre = Nu-Metal
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 183116
 Preview_Start_Time = 135750
 Preview_End_Time = 165750
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 16
 Master = True
@@ -464,18 +464,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Time We Had
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Mother Hips
+Album = Kiss the Crystal Flake
+Year = 2007
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 189503
 Preview_Start_Time = 35600
 Preview_End_Time = 65600
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 17
 Master = True
@@ -493,18 +493,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = When You Were Young
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Killers
+Album = Sam's Town
+Year = 2006
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 219885
 Preview_Start_Time = 65800
 Preview_End_Time = 87700
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 18
 Master = True
@@ -524,16 +524,16 @@ Diff_Real_Keys = -1
 Name = Black Hole Sun
 Artist = Soundgarden
 Album = Superunknown
-Year = 
-Genre = 
+Year = 1994
+Genre = Grunge
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 333948
 Preview_Start_Time = 116375
 Preview_End_Time = 146375
-Track = 
-Album_Track = 
+Track = 7
+Album_Track = 7
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 19
 Master = True
@@ -551,18 +551,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Blood Doll
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Anarchy Club
+Album = A Single Drop of Red
+Year = 2007
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 166235
 Preview_Start_Time = 54673
 Preview_End_Time = 77786
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 20
 Master = True
@@ -580,18 +580,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Wanted Dead or Alive
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Bon Jovi
+Album = Slippery When Wet
+Year = 1986
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 302801
 Preview_Start_Time = 214238
 Preview_End_Time = 244238
-Track = 
-Album_Track = 
+Track = 5
+Album_Track = 5
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 21
 Master = True
@@ -609,18 +609,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Day Late, Dollar Short
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Acro-brats
+Album = ...Go Down Swinging!
+Year = 2006
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 186157
 Preview_Start_Time = 72750
 Preview_End_Time = 102750
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 22
 Master = True
@@ -638,18 +638,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Learn to Fly
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Foo Fighters
+Album = There Is Nothing Left to Lose
+Year = 1999
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 238358
 Preview_Start_Time = 45548
 Preview_End_Time = 75550
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 23
 Master = True
@@ -667,18 +667,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Nightmare
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Crooked X
+Album = Crooked X
+Year = 2009
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 274234
 Preview_Start_Time = 115500
 Preview_End_Time = 141750
-Track = 
-Album_Track = 
+Track = 8
+Album_Track = 8
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 24
 Master = True
@@ -696,18 +696,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Orange Crush
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = R.E.M.
+Album = Green
+Year = 1988
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 233457
 Preview_Start_Time = 21250
 Preview_End_Time = 51250
-Track = 
-Album_Track = 
+Track = 7
+Album_Track = 7
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 25
 Master = True
