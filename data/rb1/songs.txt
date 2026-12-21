@@ -1015,18 +1015,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Brainpower
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Freezepop
+Album = Future Future Future Perfect
+Year = 2007
+Genre = Pop/Dance/Electronic
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 129473
 Preview_Start_Time = 23500
 Preview_End_Time = 44445
-Track = 
-Album_Track = 
+Track = 6
+Album_Track = 6
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 36
 Master = True
@@ -1060,7 +1060,6 @@ Playlist = Rock Band
 Playlist_Track = 37
 Master = True
 Icon = rb1
-Download = https://www.fivefrethd.com/
 
 Diff_Band = 3
 Diff_Guitar = 5
