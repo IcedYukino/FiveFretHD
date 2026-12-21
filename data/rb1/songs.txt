@@ -1189,18 +1189,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = I Get By
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Honest Bob and the Factory-to-Dealer Incentives
+Album = Second & Eighteen
+Year = 2007
+Genre = Indie Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 261168
 Preview_Start_Time = 49750
 Preview_End_Time = 79750
-Track = 
-Album_Track = 
+Track = 16
+Album_Track = 16
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 42
 Master = True
@@ -1218,18 +1218,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Outside
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Tribe
+Album = Here at the Home
+Year = 1990
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 294981
 Preview_Start_Time = 146500
 Preview_End_Time = 176500
-Track = 
-Album_Track = 
+Track = 6
+Album_Track = 6
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 43
 Master = True
@@ -1247,18 +1247,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Reptilia
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Strokes
+Album = Room on Fire
+Year = 2003
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 218133
 Preview_Start_Time = 75750
 Preview_End_Time = 105750
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 44
 Master = True
@@ -1278,16 +1278,16 @@ Diff_Real_Keys = -1
 Name = Electric Version
 Artist = The New Pornographers
 Album = Electric Version
-Year = 
-Genre = 
+Year = 2003
+Genre = Indie Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 177378
 Preview_Start_Time = 33600
 Preview_End_Time = 58250
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 45
 Master = True
@@ -1305,18 +1305,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Vasoline
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Stone Temple Pilots
+Album = Purple
+Year = 1994
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 180698
 Preview_Start_Time = 61400
 Preview_End_Time = 91400
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 46
 Master = True
@@ -1334,18 +1334,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Detroit Rock City
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = KISS
+Album = Destroyer
+Year = 1976
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 242085
 Preview_Start_Time = 45850
 Preview_End_Time = 75850
-Track = 
-Album_Track = 
+Track = 1
+Album_Track = 1
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 47
 Master = True
