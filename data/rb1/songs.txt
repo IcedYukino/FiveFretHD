@@ -725,18 +725,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Main Offender
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = The Hives
+Album = Veni Vidi Vicious
+Year = 2000
+Genre = Punk
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 156966
 Preview_Start_Time = 26600
 Preview_End_Time = 56600
-Track = 
-Album_Track = 
+Track = 4
+Album_Track = 4
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 26
 Master = True
@@ -754,18 +754,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = The Hand That Feeds
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Nine Inch Nails
+Album = With Teeth
+Year = 2005
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 226714
 Preview_Start_Time = 21475
 Preview_End_Time = 51475
-Track = 
-Album_Track = 
+Track = 4
+Album_Track = 4
 Date_Released = 2007-11-20
-Rating = 
+Rating = 2
 Playlist = Rock Band
 Playlist_Track = 27
 Master = True
@@ -785,16 +785,16 @@ Diff_Real_Keys = -1
 Name = Epic
 Artist = Faith No More  
 Album = The Real Thing
-Year = 
-Genre = 
+Year = 1989
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 298791
 Preview_Start_Time = 168300
 Preview_End_Time = 198300
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 28
 Master = True
@@ -957,18 +957,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Pleasure (Pleasure)
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Bang Camaro
+Album = Bang Camaro
+Year = 2007
+Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 220137
 Preview_Start_Time = 36000
 Preview_End_Time = 66000
-Track = 
-Album_Track = 
+Track = 3
+Album_Track = 3
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 34
 Master = True
@@ -986,18 +986,18 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Paranoid
-Artist = 
-Album = 
-Year = 
-Genre = 
+Artist = Black Sabbath
+Album = Paranoid
+Year = 1970
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 181481
 Preview_Start_Time = 15000
 Preview_End_Time = 38600
-Track = 
-Album_Track = 
+Track = 2
+Album_Track = 2
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 35
 Master = False
@@ -1104,16 +1104,16 @@ Diff_Real_Keys = -1
 Name = Go with the Flow
 Artist = Queens of the Stone Age
 Album = Songs for the Deaf
-Year = 
-Genre = 
+Year = 2002
+Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length = 187427
 Preview_Start_Time = 5900
 Preview_End_Time = 35899
-Track = 
-Album_Track = 
+Track = 9
+Album_Track = 9
 Date_Released = 2007-11-20
-Rating = 
+Rating = 1
 Playlist = Rock Band
 Playlist_Track = 39
 Master = True
