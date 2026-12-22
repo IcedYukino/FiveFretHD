@@ -233,7 +233,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Synchronicity II
 Artist = The Police
-Album =
+Album = Synchronicity
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -436,7 +436,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Heroes
 Artist = David Bowie
-Album =
+Album = "Heroes"
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -465,7 +465,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Moonage Daydream
 Artist = David Bowie
-Album =
+Album = The Rise and Fall of Ziggy Stardust and the Spiders from Mars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -494,7 +494,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Queen Bitch
 Artist = David Bowie
-Album =
+Album = Hunky Dory
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -523,7 +523,7 @@ Diff_Real_Keys = -1
 [song]
 Name = N.I.B.
 Artist = Black Sabbath
-Album =
+Album = Black Sabbath
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -552,7 +552,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sweet Leaf
 Artist = Black Sabbath
-Album =
+Album = Master of Reality
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -581,7 +581,7 @@ Diff_Real_Keys = -1
 [song]
 Name = War Pigs
 Artist = Black Sabbath
-Album =
+Album = Paranoid
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
