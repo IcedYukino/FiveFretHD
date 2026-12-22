@@ -1,686 +1,230 @@
-/* Base layout */
-
-body{
-font-family: Arial, sans-serif;
-color: #ffffff;
-background: #212121 url('assets/background.png') no-repeat center center fixed;
-background-size: cover;
-margin:0;
-text-align:center;
-}
-
-/* Header layout */
-
-.header{
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:20px 40px;
-}
-
-/* LEFT */
-
-.header-left{
-display:flex;
-align-items:center;
-gap:15px;
-}
-
-.title{
-margin:0;
-font-size:22px;
-}
-
-.subtitle{
-margin:0;
-font-size:13px;
-color:#bbb;
-}
-
-/* CENTER */
-
-.header-center{
-display:flex;
-align-items:center;
-gap:12px;
-flex:1;
-justify-content:center;
-}
-
-/* RIGHT */
-
-.header-right{
-font-size:14px;
-color:#ddd;
-}
-
-/* Logo */
-
-.logo{
-height:60px;
-object-fit:contain;
-filter:drop-shadow(0 0 10px rgba(255,255,255,0.25));
-}
-
-/* Search */
-
-#search{
-padding:12px 16px;
-width:340px;
-border:none;
-border-radius:6px;
-background:#1c1c1c;
-color:white;
-font-size:14px;
-}
-
-/* Header Buttons */
-
-.header button{
-background:#222;
-border:none;
-color:white;
-padding:10px 18px;
-cursor:pointer;
-border-radius:6px;
-font-weight:bold;
-transition:.2s;
-}
-
-.header button:hover{
-background:#333;
-}
-
-/* Tabs */
-
-.tabs{
-display:flex;
-gap:10px;
-}
-
-.tab{
-background:#222;
-border:none;
-color:white;
-padding:10px 18px;
-cursor:pointer;
-border-radius:6px;
-font-weight:bold;
-transition:.2s;
-}
-
-.tab:hover{
-background:#333;
-}
-
-.tab.active{
-background:#0aa3ff;
-}
-
-.tabs .tab img{
-height:28px;
-width:auto;
-display:block;
-}
-
-.tabs .tab{
-display:flex;
-align-items:center;
-justify-content:center;
-padding:4px;
-}
-
-/* Song count */
-
-#song-count{
-margin-left:auto;
-color:white;
-}
-
-/* Song grid */
-
-.song-grid{
-display:grid;
-grid-template-columns:repeat(auto-fill,200px);
-justify-content:center;
-gap:25px;
-padding:40px;
-}
-
-/* Song card */
-
-.song{
-background:#1a1a1a;
-padding:15px;
-border-radius:10px;
-transition:.25s;
-cursor:pointer;
-display:flex;
-flex-direction:column;
-align-items:center;
-position:relative;
-}
-
-.song:hover{
-transform:scale(1.05);
-box-shadow:0 0 15px #0aa3ff;
-}
-
-.song-download{
-color:white;
-text-decoration:none;
-font-weight:bold;
-}
-
-.song-download:visited{
-color:white;
-}
-
-.song-download:hover{
-color:#0aa3ff;
-}
-
-/* Cover container */
-
-.cover-container{
-position:relative;
-width:100%;
-overflow:hidden;
-border-radius:6px;
-}
-
-.cover-container img{
-width:100%;
-display:block;
-border-radius:6px;
-}
-
-/* COVER ribbon */
-
-.cover-tag{
-position:absolute;
-bottom:12px;
-right:-48px;
-width:140px;
-height:24px;
-background:#e5e5e5;
-color:#111;
-font-size:11px;
-font-weight:bold;
-letter-spacing:2px;
-display:flex;
-align-items:center;
-justify-content:center;
-transform:rotate(-45deg);
-box-shadow:0 3px 8px rgba(0,0,0,.6);
-pointer-events:none;
-}
-
-/* Guitar Hero glow */
-
-.song.gh:hover,
-.song.gh2:hover,
-.song.ghwor:hover,
-.song.ghwordlc:hover{
-box-shadow:0 0 18px #ff8c00;
-}
-
-/* Rock Band glow */
-
-.song.rb1dlc:hover{
-box-shadow:0 0 18px #2b8fff;
-}
-
-/* Fortnite Festival glow */
-
-.song.fnf:hover{
-box-shadow:0 0 18px #ff2bf3;
-}
-
-.song h3{
-margin:10px 0 5px;
-font-size:16px;
-}
-
-.song p{
-color:#aaa;
-font-size:14px;
-margin:2px 0;
-}
-
-/* Genre row */
-
-.genre-row{
-display:grid;
-grid-template-columns:20px auto auto;
-align-items:center;
-justify-content:center;
-gap:8px;
-margin-top:6px;
-}
-
-.source-icon{
-width:18px;
-height:18px;
-object-fit:contain;
-justify-self:end;
-opacity:.95;
-}
-
-.source-display{
-display:flex;
-align-items:center;
-gap:8px;
-}
-
-.overlay-source-icon{
-width:22px;
-height:22px;
-}
-
-.source-row{
-display:flex;
-align-items:center;
-gap:8px;
-}
-
-.source-row .source-icon{
-width:20px;
-height:20px;
-}
-
-.harmonix-charter{
-color:#0078ff;
-font-weight:600;
-}
-
-/* Song rating */
-
-.song-rating{
-font-weight:bold;
-font-size:13px;
-}
-
-.song-rating.NR{color:#999;}
-.song-rating.FF{color:#22c55e;}
-.song-rating.SR{color:#facc15;}
-.song-rating.M{color:#e74c3c;}
-
-/* Genre tags */
-
-.genre-tag{
-display:inline-block;
-padding:4px 10px;
-border-radius:12px;
-font-size:11px;
-font-weight:bold;
-}
-
-.genre-tag{
-padding:3px 8px;
-border-radius:6px;
-font-size:12px;
-font-weight:600;
-color:white;
-}
-
-/* genre colors */
-
-.genre-tag.rock{background:#e74c3c;}
-.genre-tag.metal{background:#9b59b6;}
-.genre-tag.alternative{background:#1abc9c;}
-.genre-tag.indierock{background:#3498db;}
-.genre-tag.classicrock{background:#e67e22;}
-.genre-tag.punk{background:#f1c40f;}
-.genre-tag.newwave{background:#2ecc71;}
-.genre-tag.grunge{background:#34495e;}
-.genre-tag.emo{background:#ff66cc;}
-.genre-tag.country{background:#d4ac0d;}
-.genre-tag.blues{background:#2980b9;}
-.genre-tag.jrock{background:#ff3366;}
-.genre-tag.prog{background:#8e44ad;}
-.genre-tag.glam{background:#ff1493;}
-.genre-tag.reggae-ska{background:#27ae60;}
-.genre-tag.hiphoprap{background:#2c3e50;}
-.genre-tag.r&bsoulfunk{background:#16a085;}
-.genre-tag.poprock{background:#ff7675;}
-.genre-tag.popdanceelectronic{background:#00cec9;}
-.genre-tag.southernrock{background:#d35400;}
-.genre-tag.numetal{background:#6c5ce7;}
-.genre-tag.classical{background:#7f8c8d;}
-.genre-tag.novelty{background:#f39c12;}
-.genre-tag.other{background:#95a5a6;}
-
-/* Difficulty dropdown */
-
-.difficulty-dropdown{
-max-height:0;
-overflow:hidden;
-transition:max-height .25s ease;
-margin-top:10px;
-border-top:1px solid #333;
-padding-top:10px;
-}
-
-.difficulty-dropdown.open{
-max-height:1000px;
-}
-
-/* Instruments (dropdown only) */
-
-.instrument{
-display:grid;
-grid-template-columns:34px 1fr;
-align-items:center;
-gap:12px;
-margin-bottom:10px;
-}
-
-.instrument-icon{
-width:26px;
-height:26px;
-object-fit:contain;
-display:block;
-opacity:.95;
-}
-
-/* Difficulty bars (dropdown only) */
-
-.diff-row{
-display:flex;
-gap:4px;
-align-items:center;
-}
-
-.diff{
-width:18px;
-height:10px;
-background:#333;
-border-radius:2px;
-}
-
-.diff.filled{
-background:#ddd;
-}
-
-.diff.red{
-background:#ff2d2d !important;
-box-shadow:0 0 6px #ff2d2d;
-}
-
-.no-part{
-font-size:11px;
-color:#777;
-font-weight:bold;
-letter-spacing:1px;
-}
-
-/* OVERLAY */
-
-.song-info-overlay{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:rgba(0,0,0,.85);
-display:flex;
-align-items:center;
-justify-content:center;
-opacity:0;
-pointer-events:none;
-transition:opacity .25s;
-z-index:9999;
-backdrop-filter: blur(6px);
-}
-
-.song-info-overlay.open{
-opacity:1;
-pointer-events:auto;
-}
-
-.charter{
-margin-top:6px;
-font-weight:600;
-font-size:14px;
-}
-
-.harmonix-charter{
-color:#0078ff;
-font-weight:600;
-}
-
-/* MODAL */
-
-.song-info-modal{
-background:#1a1a1a;
-border-radius:14px;
-width:1060px;
-max-width:95%;
-padding:24px 28px;
-display:grid;
-grid-template-columns:290px 1fr 240px;
-gap:28px;
-align-items:center;
-box-shadow:0 0 40px rgba(0,0,0,.8);
-position:relative;
-transform:translateY(60px) scale(.95);
-opacity:0;
-transition:all .35s ease;
-}
-
-.song-info-overlay.open .song-info-modal{
-transform:translateY(0) scale(1);
-opacity:1;
-}
-
-/* LEFT */
-
-.song-info-cover{
-width:290px;
-border-radius:12px;
-box-shadow:
-0 0 25px rgba(0,0,0,.6),
-0 0 40px rgba(255,255,255,.05);
-}
-
-/* MIDDLE */
-
-.info-middle{
-text-align:left;
-display:flex;
-flex-direction:column;
-gap:6px;
-margin-left:4px;
-}
-
-.info-title{
-font-size:32px;
-font-weight:bold;
-line-height:1.1;
-}
-
-.info-artist{
-font-size:21px;
-color:#ddd;
-}
-
-.info-meta{
-display:flex;
-gap:10px;
-color:#aaa;
-font-size:14px;
-}
-
-/* OVERLAY DIFFICULTIES */
-
-.song-info-modal .difficulty-grid{
-margin-top:10px;
-display:grid;
-grid-template-columns:auto auto;
-gap:6px 14px;
-justify-content:start;
-}
-
-.song-info-modal .diff-box{
-background:#222;
-padding:6px 10px;
-border-radius:8px;
-display:flex;
-align-items:center;
-gap:10px;
-width:160px;
-min-height:36px;
-box-sizing:border-box;
-}
-
-.song-info-modal .diff-icon{
-width:24px;
-height:24px;
-object-fit:contain;
-}
-
-.song-info-modal .diff-row{
-gap:4px;
-}
-
-.song-info-modal .diff{
-width:18px;
-height:9px;
-border-radius:2px;
-}
-
-.song-info-modal .info-download-box{
-justify-content:center;
-text-decoration:none;
-color:#ffffff;
-background:#0aa3ff;
-font-size:12px;
-font-weight:bold;
-letter-spacing:.5px;
-cursor:pointer;
-transition:.2s;
-}
-
-.song-info-modal .info-download-box:hover{
-filter:brightness(1.1);
-}
-
-.song-info-modal .info-download-box.is-disabled{
-opacity:.4;
-pointer-events:none;
-background:#222;
-color:#888;
-}
-
-/* RIGHT PANEL INFO */
-
-.info-right{
-display:flex;
-flex-direction:column;
-gap:8px;
-text-align:left;
-}
-
-.info-section{
-background:#222;
-padding:8px 12px;
-border-radius:8px;
-font-size:14px;
-}
-
-.info-label{
-font-size:11px;
-color:#aaa;
-letter-spacing:1px;
-margin-bottom:4px;
-}
-
-.info-value{
-font-weight:bold;
-}
-
-.info-icon{
-width:16px;
-height:16px;
-margin-right:6px;
-vertical-align:middle;
-}
-
-/* CLOSE BUTTON */
-
-.close-info{
-position:absolute;
-top:12px;
-right:16px;
-background:none;
-border:none;
-color:white;
-font-size:22px;
-cursor:pointer;
-}
-
-.overlay-bg{
-display:none;
-}
-
-/* Animated gradient for song cards with overlay */
-.song {
-    position: relative; /* needed for layering */
-    overflow: hidden;   /* clip the gradient and overlay to card shape */
-}
-
-/* Gradient background layer */
-.song::before {
-    content: "";
-    position: absolute;
-    inset: 0; /* covers entire card */
-    z-index: 0; /* behind all content */
-    background: linear-gradient(343deg, #000000, #000000);
-    background-size: 400% 400%;
-    border-radius: 10px; /* match card border radius */
-    -webkit-animation: songcards 19s ease infinite;
-    -moz-animation: songcards 19s ease infinite;
-    animation: songcards 19s ease infinite;
-}
-
-/* Dark semi-transparent overlay to improve readability */
-.song::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: rgba(0,0,0,0.35); /* adjust opacity for contrast */
-    border-radius: 10px;
-}
-
-/* Keep all card content above the overlays */
-.song > * {
-    position: relative;
-    z-index: 2;
-}
-
-/* Keyframes for gradient animation */
-@-webkit-keyframes songcards {
-    0%{background-position:0% 50%}
-    50%{background-position:100% 51%}
-    100%{background-position:0% 50%}
-}
-@-moz-keyframes songcards {
-    0%{background-position:0% 50%}
-    50%{background-position:100% 51%}
-    100%{background-position:0% 50%}
-}
-@keyframes songcards {
-    0%{background-position:0% 50%}
-    50%{background-position:100% 51%}
-    100%{background-position:0% 50%}
-}
-
-/* Footer */
-
-footer{
-margin-top:40px;
-color:#666;
-padding:20px;
-}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FFHD</title>
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="header-left">
+<img src="assets/logo.png" class="logo" alt="FFHD Logo">
+<div class="title-group">
+<p class="subtitle">
+This website is currently under construction!
+</p>
+</div>
+</div>
+
+<div class="header-center">
+<input
+type="text"
+id="search"
+placeholder="Search..."
+oninput="searchSongs()"
+>
+
+<button id="randomSong" class="tab">🎲 Random Song</button>
+
+<div class="sort-buttons">
+<button onclick="sortSongs('title')">Sort by Song</button>
+<button onclick="sortSongs('artist')">Sort by Artist</button>
+</div>
+
+<div class="tabs">
+<button class="tab active" onclick="switchTab('all', this)">All</button>
+<button class="tab" onclick="switchTab('rb1', this)">
+<img src="assets/rb1.png" alt="Rock Band">
+</button>
+<button class="tab" onclick="switchTab('rb1dlc', this)">
+<img src="assets/rb1dlc.png" alt="Rock Band DLC">
+</button>
+<button class="tab" onclick="switchTab('rb2', this)">
+<img src="assets/rb2.png" alt="Rock Band 2">
+</button>
+<button class="tab" onclick="switchTab('rb2dlc', this)">
+<img src="assets/rb2dlc.png" alt="Rock Band 2 DLC">
+</button>
+<button class="tab" onclick="switchTab('acdc', this)">
+<img src="assets/acdc.png" alt="AC/DC Live: Rock Band">
+</button>
+<button class="tab" onclick="switchTab('rbn1', this)">
+<img src="assets/rbn1.png" alt="Rock Band Network 1.0">
+</button>
+<button class="tab" onclick="switchTab('tbrb', this)">
+<img src="assets/tbrb.png" alt="The Beatles: Rock Band">
+</button>
+<button class="tab" onclick="switchTab('tbrbdlc', this)">
+<img src="assets/tbrbdlc.png" alt="The Beatles: Rock Band DLC">
+</button>
+<button class="tab" onclick="switchTab('lrb', this)">
+<img src="assets/lrb.png" alt="Lego Rock Band">
+</button>
+<button class="tab" onclick="switchTab('rb3', this)">
+<img src="assets/rb3.png" alt="Rock Band 3">
+</button>
+<button class="tab" onclick="switchTab('rb3dlc', this)">
+<img src="assets/rb3dlc.png" alt="Rock Band 3 DLC">
+</button>
+<button class="tab" onclick="switchTab('rbb', this)">
+<img src="assets/rbb.png" alt="Rock Band Blitz">
+</button>
+<button class="tab" onclick="switchTab('rb4', this)">
+<img src="assets/rb4.png" alt="Rock Band 4">
+</button>
+<button class="tab" onclick="switchTab('rb4dlc', this)">
+<img src="assets/rb4dlc.png" alt="Rock Band 4 DLC">
+</button>
+<button class="tab" onclick="switchTab('rbr', this)">
+<img src="assets/rbr.png" alt="Rock Band Rivals">
+</button>
+<button class="tab" onclick="switchTab('fnfestival', this)">
+<img src="assets/fnfestival.png" alt="Fortnite Festival">
+</button>
+</div>
+
+</div>
+
+<div class="header-right">
+<p id="song-count"></p>
+</div>
+
+</header>
+
+<main>
+<div id="song-grid" class="song-grid"></div>
+</main>
+
+<footer>
+<p>This project is not affiliated with Harmonix.</p>
+</footer>
+
+<!-- SONG INFO OVERLAY -->
+<div id="song-info-overlay" class="song-info-overlay">
+
+<div class="overlay-bg"></div>
+
+<div class="song-info-modal">
+
+<button class="close-info" onclick="closeSongInfo()">✕</button>
+
+<!-- LEFT COLUMN: Cover -->
+<div class="info-left">
+<img id="info-cover" class="song-info-cover" alt="">
+</div>
+
+<!-- MIDDLE COLUMN: Info + Difficulty -->
+<div class="info-middle">
+
+<div id="info-title" class="info-title"></div>
+<div id="info-artist" class="info-artist"></div>
+
+<div class="info-meta">
+<div id="info-album"></div>
+<div id="info-year"></div>
+</div>
+
+<!-- Difficulty Grid -->
+<div class="difficulty-grid">
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/guitar.png" alt="Guitar">
+<div id="info-guitar" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/proguitar.png" alt="Pro Guitar">
+<div id="info-proguitar" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/bass.png" alt="Bass">
+<div id="info-bass" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/probass.png" alt="Pro Bass">
+<div id="info-probass" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/keys.png" alt="Keys">
+<div id="info-keys" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/prokeys.png" alt="Pro Keys">
+<div id="info-prokeys" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/drums.png" alt="Drums">
+<div id="info-drums" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img id="info-vocals-icon" class="diff-icon" src="assets/vocals.png" alt="Vocals">
+<div id="info-vocals-bars" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img id="info-band-icon" class="diff-icon" src="assets/band.png" alt="Band">
+<div id="info-band-bars" class="diff-row"></div>
+</div>
+
+<a id="info-download" class="diff-box info-download-box" download>
+<span class="info-download-label">Download</span>
+</a>
+
+</div> <!-- END Difficulty Grid -->
+
+</div> <!-- END Middle Column -->
+
+<!-- RIGHT COLUMN: Additional Info -->
+<div class="info-right">
+
+<div class="info-section">
+<div class="info-label">GENRE</div>
+<div id="info-genre" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">SOURCE</div>
+<div id="info-source" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">SONG RATING</div>
+<div id="info-rating" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">RELEASE</div>
+<div id="info-release" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">CHARTER</div>
+<div id="info-charter" class="info-value harmonix-charter">Harmonix</div>
+</div>
+
+</div> <!-- END Right Column -->
+
+</div> <!-- END Modal -->
+
+</div> <!-- END Overlay -->
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
