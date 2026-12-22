@@ -15,8 +15,8 @@ const FALLBACK_COVER_URL = "./assets/album/null.png";
 
 function sanitizeArtworkPart(value) {
     return (value || "")
-        .replace(/[\\/*?"<>|]/g, "")
-        .replace(/\s+/g, " ")
+        .replace(/[\\/*?"<>|]/g)
+        .replace(/\s+/g)
         .trim();
 }
 
