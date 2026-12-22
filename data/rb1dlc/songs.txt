@@ -726,7 +726,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Iron Lung
 Artist = Radiohead
-Album =
+Album = The Bends
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -784,7 +784,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Attack
 Artist = 30 Seconds to Mars
-Album =
+Album = A Beautiful Lie
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -813,7 +813,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Kill
 Artist = 30 Seconds to Mars
-Album =
+Album = A Beautiful Lie
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
