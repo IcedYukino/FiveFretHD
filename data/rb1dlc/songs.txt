@@ -262,7 +262,7 @@ Diff_Real_Keys = -1
 [song]
 Name = 3's & 7's
 Artist = Queens of the Stone Age
-Album =
+Album = Era Vulgaris
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -291,7 +291,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Little Sister
 Artist = Queens of the Stone Age
-Album =
+Album = Lullabies to Paralyze
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -320,7 +320,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sick, Sick, Sick
 Artist = Queens of the Stone Age
-Album =
+Album = Era Vulgaris
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -407,7 +407,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Joker & the Thief
 Artist = Wolfmother
-Album =
+Album = Wolfmother
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
