@@ -270,7 +270,7 @@ Song_Length = 201696
 Preview_Start_Time = 39625
 Preview_End_Time = 69625
 Track = 9
-Album_Track = 9 
+Album_Track = 9
 Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
@@ -783,7 +783,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Epic
-Artist = Faith No More  
+Artist = Faith No More
 Album = The Real Thing
 Year = 1989
 Genre = Rock
@@ -1160,7 +1160,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = (Don't Fear) The Reaper
-Artist = Blue Öyster Cult  
+Artist = Blue Öyster Cult
 Album = Agents of Fortune
 Year = 1975
 Genre = Classic Rock
