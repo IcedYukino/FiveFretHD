@@ -88,7 +88,7 @@ Diff_Real_Keys = -1
 [song]
 Name = ...And Justice for All
 Artist = Metallica
-Album =
+Album = ...And Justice for All
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -117,7 +117,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Blackened
 Artist = Metallica
-Album =
+Album = ...And Justice for All
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -146,7 +146,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ride the Lightning
 Artist = Metallica
-Album =
+Album = Ride the Lightning
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
