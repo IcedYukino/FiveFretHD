@@ -14,7 +14,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -43,7 +43,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -72,7 +72,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -362,7 +362,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -391,7 +391,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -449,7 +449,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -507,7 +507,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -536,7 +536,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -565,7 +565,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -594,7 +594,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -623,7 +623,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -710,7 +710,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
@@ -913,7 +913,7 @@ Date_Released =
 Rating =
 Playlist =
 Playlist_Track =
-Master =
+Master = False
 Icon = rb1dlc
 
 Diff_Band =
