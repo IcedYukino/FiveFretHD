@@ -175,7 +175,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Can't Stand Losing You
 Artist = The Police
-Album =
+Album = Outlandos d'Amour
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -204,7 +204,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Roxanne
 Artist = The Police
-Album =
+Album = Outlandos d'Amour
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
