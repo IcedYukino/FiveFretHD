@@ -841,7 +841,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Dirty Little Secret
-Artist = All-American Rejects
+Artist = The All-American Rejects
 Album =
 Year =
 Genre =
@@ -870,7 +870,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Move Along
-Artist = All-American Rejects
+Artist = The All-American Rejects
 Album =
 Year =
 Genre =
