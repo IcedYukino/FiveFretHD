@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FFHD</title>
+
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="header-left">
+<img src="assets/logo.png" class="logo">
+<div class="title-group">
+<p class="subtitle">
+This website is currently under construction!
+</p>
+</div>
+</div>
+
+<div class="header-center">
+<input
+type="text"
+id="search"
+placeholder="Search..."
+onkeyup="searchSongs()"
+>
+
+<button id="randomSong" class="tab">🎲 Random Song</button>
+
+<div class="sort-buttons">
+<button onclick="sortSongs('title')">Sort by Song</button>
+<button onclick="sortSongs('artist')">Sort by Artist</button>
+</div>
+
+<div class="tabs">
+<button class="tab active" onclick="switchTab('all', this)">All</button>
+<button class="tab" onclick="switchTab('rb1', this)">
+<img src="assets/rb1.png">
+</button>
+<button class="tab" onclick="switchTab('rb1dlc', this)">
+<img src="assets/rb1dlc.png">
+</button>
+<button class="tab" onclick="switchTab('rb2', this)">
+<img src="assets/rb2.png">
+</button>
+<button class="tab" onclick="switchTab('rb2dlc', this)">
+<img src="assets/rb2dlc.png">
+</button>
+<button class="tab" onclick="switchTab('acdc', this)">
+<img src="assets/acdc.png">
+</button>
+<button class="tab" onclick="switchTab('rbn1', this)">
+<img src="assets/rbn1.png">
+</button>
+<button class="tab" onclick="switchTab('tbrb', this)">
+<img src="assets/tbrb.png">
+</button>
+<button class="tab" onclick="switchTab('tbrbdlc', this)">
+<img src="assets/tbrbdlc.png">
+</button>
+<button class="tab" onclick="switchTab('lrb', this)">
+<img src="assets/lrb.png">
+</button>
+<button class="tab" onclick="switchTab('rb3', this)">
+<img src="assets/rb3.png">
+</button>  
+<button class="tab" onclick="switchTab('rb3dlc', this)">
+<img src="assets/rb3dlc.png">
+</button>
+<button class="tab" onclick="switchTab('rbb', this)">
+<img src="assets/rbb.png">
+</button>
+<button class="tab" onclick="switchTab('rb4', this)">
+<img src="assets/rb4.png">
+</button>  
+<button class="tab" onclick="switchTab('rb4dlc', this)">
+<img src="assets/rb4dlc.png">
+</button>
+<button class="tab" onclick="switchTab('rbr', this)">
+<img src="assets/rbr.png">
+</button>
+<button class="tab" onclick="switchTab('fnfestival', this)">
+<img src="assets/fnfestival.png">
+</button>  
+</div>
+
+</div>
+
+<div class="header-right">
+<p id="song-count"></p>
+</div>
+
+</header>
+
+<main>
+<div id="song-grid" class="song-grid"></div>
+</main>
+
+<footer>
+<p>This project is not affiliated with Harmonix.</p>
+</footer>
+
+<!-- SONG INFO OVERLAY -->
+<div id="song-info-overlay" class="song-info-overlay">
+
+<div class="overlay-bg"></div>
+
+<div class="song-info-modal">
+
+<button class="close-info" onclick="closeSongInfo()">✕</button>
+
+<!-- LEFT COLUMN: Cover -->
+<div class="info-left">
+<img id="info-cover" class="song-info-cover">
+</div>
+
+<!-- MIDDLE COLUMN: Info + Difficulty -->
+<div class="info-middle">
+
+<div id="info-title" class="info-title"></div>
+<div id="info-artist" class="info-artist"></div>
+
+<div class="info-meta">
+<div id="info-album"></div>
+<div id="info-year"></div>
+</div>
+
+<!-- Difficulty Grid -->
+<div class="difficulty-grid">
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/guitar.png">
+<div id="info-guitar" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/proguitar.png">
+<div id="info-proguitar" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/bass.png">
+<div id="info-bass" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/probass.png">
+<div id="info-probass" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/keys.png">
+<div id="info-keys" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/prokeys.png">
+<div id="info-prokeys" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img class="diff-icon" src="assets/drums.png">
+<div id="info-drums" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img id="info-vocals-icon" class="diff-icon" src="assets/vocals.png" alt="Vocals">
+<div id="info-vocals-bars" class="diff-row"></div>
+</div>
+
+<div class="diff-box">
+<img id="info-band-icon" class="diff-icon" src="assets/band.png" alt="Band">
+<div id="info-band-bars" class="diff-row"></div>
+</div>
+
+<a id="info-download" class="diff-box info-download-box" download>
+<span class="info-download-label">Download</span>
+</a>
+
+</div> <!-- END Difficulty Grid -->
+
+</div> <!-- END Middle Column -->
+
+<!-- RIGHT COLUMN: Additional Info -->
+<div class="info-right">
+
+<div class="info-section">
+<div class="info-label">GENRE</div>
+<div id="info-genre" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">SOURCE</div>
+<div id="info-source" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">SONG RATING</div>
+<div id="info-rating" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">RELEASE</div>
+<div id="info-release" class="info-value"></div>
+</div>
+
+<div class="info-section">
+<div class="info-label">CHARTER</div>
+<div id="info-charter" class="info-value harmonix-charter">Harmonix</div>
+</div>
+
+</div> <!-- END Right Column -->
+
+</div> <!-- END Modal -->
+
+</div> <!-- END Overlay -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
