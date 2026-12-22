@@ -639,7 +639,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Fought the Law
 Artist = The Clash
-Album =
+Album = The Clash
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
