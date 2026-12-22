@@ -842,7 +842,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dirty Little Secret
 Artist = The All-American Rejects
-Album =
+Album = Move Along
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
