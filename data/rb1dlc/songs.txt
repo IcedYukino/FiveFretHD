@@ -755,7 +755,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Buddy Holly
 Artist = Weezer
-Album =
+Album = Weezer (The Blue Album)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
