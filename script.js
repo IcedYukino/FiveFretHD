@@ -141,7 +141,7 @@ async function loadSongs(tab) {
                         charter: entry.charter || entry.frets || "",
                         rating: ratingCode,
                         category: entry.icon || entry.category || subfolder,
-                        master: entry.master !== "false",
+                        master: entry.master !== "False",
                         file: entry.download || entry.file || "#",
                         harm: parseInt(entry.harm, 10) || 1,
                         cover: resolveCoverUrl(entry, artist, album, title),
