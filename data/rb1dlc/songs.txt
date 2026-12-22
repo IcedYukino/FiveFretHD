@@ -1,0 +1,928 @@
+[song]
+Name = Fortunate Son
+Artist = Creedence Clearwater Revival
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Juke Box Hero
+Artist = Foreigner
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Sharona
+Artist = The Knack
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = ...And Justice for All
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Blackened
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ride the Lightning
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Can't Stand Losing You
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Roxanne
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Synchronicity II
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = 3's & 7's
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little Sister
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sick, Sick, Sick
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cherry Bomb
+Artist = The Runaways
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bang a Gong
+Artist = T. Rex
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Joker & the Thief
+Artist = Wolfmother
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Heroes
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Moonage Daydream
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Queen Bitch
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = N.I.B.
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sweet Leaf
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = War Pigs
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ever Fallen in Love
+Artist = Buzzcocks
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Fought the Law
+Artist = The Clash
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rockaway Beach
+Artist = Ramones
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Brass in Pocket
+Artist = The Pretenders
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Iron Lung
+Artist = Radiohead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Buddy Holly
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Attack
+Artist = 30 Seconds to Mars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Kill
+Artist = 30 Seconds to Mars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dirty Little Secret
+Artist = All-American Rejects
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Move Along
+Artist = All-American Rejects
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Song with a Mission
+Artist = The Sounds
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist =
+Playlist_Track =
+Master =
+Icon = rb1dlc
+
+Diff_Band =
+Diff_Guitar =
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
