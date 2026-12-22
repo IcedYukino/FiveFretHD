@@ -1,7 +1,7 @@
 [song]
 Name = Fortunate Son
 Artist = Creedence Clearwater Revival
-Album =
+Album = Willy and the Poor Boys
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -30,7 +30,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Juke Box Hero
 Artist = Foreigner
-Album =
+Album = 4
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -59,7 +59,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Sharona
 Artist = The Knack
-Album =
+Album = Get the Knack
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -349,7 +349,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cherry Bomb
 Artist = The Runaways
-Album =
+Album = The Runaways
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -378,7 +378,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bang a Gong
 Artist = T. Rex
-Album =
+Album = Electric Warrior
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -610,7 +610,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ever Fallen in Love
 Artist = Buzzcocks
-Album =
+Album = Love Bites
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -668,7 +668,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rockaway Beach
 Artist = Ramones
-Album =
+Album = Rocket to Russia
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -697,7 +697,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Brass in Pocket
 Artist = The Pretenders
-Album =
+Album = Pretenders
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -900,7 +900,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Song with a Mission
 Artist = The Sounds
-Album =
+Album = Dying to Say This to You
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
