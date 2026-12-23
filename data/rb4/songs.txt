@@ -1,344 +1,373 @@
 [song]
-Name = Say It Ain't So
-Artist = Weezer
-Album = Weezer (The Blue Album)
-Year = 1994
+Name = Free Falling
+Artist = The Warning
+Album = Escape the Mind
+Year = 2015
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 237622
+Preview_Start_Time = 61782
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 1
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 0
+Diff_Drums = 0
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cedarwood Road
+Artist = U2
+Album = Songs of Innocence
+Year = 2014
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 270056
+Preview_Start_Time = 83109
+Preview_End_Time = 
+Track = 8
+Album_Track = 8
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 2
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 0
+Diff_Drums = 0
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fever
+Artist = The Black Keys
+Album = Turn Blue
+Year = 2014
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 250646
+Preview_Start_Time = 63899
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 3
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 2
+Diff_Drums = 0
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Will Follow
+Artist = U2
+Album = Boy
+Year = 1980
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 218104
+Preview_Start_Time = 66431
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 4
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 0
+Diff_Drums = 2
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The One I Love
+Artist = R.E.M.
+Album = Document
+Year = 1987
 Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 262249
-Preview_Start_Time = 81750
-Preview_End_Time = 111750
+Song_Length = 200874
+Preview_Start_Time = 16818
+Preview_End_Time = 
 Track = 7
 Album_Track = 7
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 1
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 5
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 0
+Diff_Drums = 1
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Centuries
+Artist = Fall Out Boy
+Album = American Beauty/American Psycho
+Year = 2015
+Genre = Pop-Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 231854
+Preview_Start_Time = 29347
+Preview_End_Time = 
+Track = 3
+Album_Track = 3
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 6
+Master = 
+Icon = rb4
+
+Diff_Band = 0
+Diff_Guitar = 0
+Diff_Bass = 1
+Diff_Drums = 0
+Diff_Vocals = 4
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little White Church
+Artist = Little Big Town
+Album = The Reason Why
+Year = 2010
+Genre = Country
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 190648
+Preview_Start_Time = 71215
+Preview_End_Time = 
+Track = 6
+Album_Track = 6
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 7
+Master = 
+Icon = rb4
 
 Diff_Band = 0
 Diff_Guitar = 1
 Diff_Bass = 1
 Diff_Drums = 0
-Diff_Vocals = 0
+Diff_Vocals = 3
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = In Bloom
-Artist = Nirvana
-Album = Nevermind
-Year = 1991
-Genre = Grunge
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 260673
-Preview_Start_Time = 30675
-Preview_End_Time = 60675
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 2
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 0
-Diff_Bass = 0
-Diff_Drums = 0
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = I Think I'm Paranoid
-Artist = Garbage
-Album = Version 2.0
-Year = 1998
+Name = What's Up?
+Artist = 4 Non Blondes
+Album = Bigger, Better, Faster, More!
+Year = 1992
 Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 221044
-Preview_Start_Time = 28250
-Preview_End_Time = 58250
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 3
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 1
-Diff_Bass = 0
-Diff_Drums = 0
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Mississippi Queen
-Artist = Mountain
-Album = Climbing!
-Year = 1970
-Genre = Southern Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 166403
-Preview_Start_Time = 33750
-Preview_End_Time = 61250
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 4
-Master = False
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 0
-Diff_Bass = 0
-Diff_Drums = 1
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Here It Goes Again
-Artist = OK Go
-Album = Oh No
-Year = 2003
-Genre = Pop-Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 187443
-Preview_Start_Time = 30425
-Preview_End_Time = 54000
+Song_Length = 297591
+Preview_Start_Time = 88884
+Preview_End_Time = 
 Track = 3
 Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 5
-Master = True
-Icon = rb1
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 8
+Master = 
+Icon = rb4
 
 Diff_Band = 0
 Diff_Guitar = 0
 Diff_Bass = 0
-Diff_Drums = 2
-Diff_Vocals = 0
+Diff_Drums = 0
+Diff_Vocals = 6
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = 29 Fingers
-Artist = The Konks
-Album = The Konks
-Year = 2005
+Name = The Warrior
+Artist = Scandal
+Album = Warrior
+Year = 1984
 Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 173813
-Preview_Start_Time = 45200
-Preview_End_Time = 71330
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 6
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 1
-Diff_Bass = 2
-Diff_Drums = 0
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Creep
-Artist = Radiohead
-Album = Pablo Honey
-Year = 1993
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 239872
-Preview_Start_Time = 106000
-Preview_End_Time = 136000
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 7
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 2
-Diff_Bass = 2
-Diff_Drums = 0
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Wave of Mutilation
-Artist = Pixies
-Album = Doolittle
-Year = 1989
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 127409
-Preview_Start_Time = 40000
-Preview_End_Time = 70000
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 8
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 1
-Diff_Bass = 0
-Diff_Drums = 1
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Should I Stay or Should I Go
-Artist = The Clash
-Album = Combat Rock
-Year = 1982
-Genre = Punk
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 193160
-Preview_Start_Time = 42750
-Preview_End_Time = 70500
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 9
-Master = True
-Icon = rb1
-
-Diff_Band = 0
-Diff_Guitar = 0
-Diff_Bass = 0
-Diff_Drums = 3
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Maps
-Artist = Yeah Yeah Yeahs
-Album = Fever to Tell
-Year = 2003
-Genre = Indie Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 201696
-Preview_Start_Time = 39625
-Preview_End_Time = 69625
-Track = 9
-Album_Track = 9
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 10
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 0
-Diff_Bass = 0
-Diff_Drums = 2
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Seven
-Artist = Tijuana Sweetheart
-Album = Public Display of Infection
-Year = 2007
-Genre = Punk
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 254712
-Preview_Start_Time = 45500
-Preview_End_Time = 75500
-Track = 7
-Album_Track = 7
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 11
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 1
-Diff_Bass = 2
-Diff_Drums = 1
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Gimme Shelter
-Artist = The Rolling Stones
-Album = Let It Bleed
-Year = 1969
-Genre = Classic Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 275489
-Preview_Start_Time = 69150
-Preview_End_Time = 94650
+Song_Length = 248429
+Preview_Start_Time = 54310
+Preview_End_Time = 
 Track = 1
 Album_Track = 1
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 9
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 1
+Diff_Bass = 1
+Diff_Drums = 2
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Friday I'm in Love
+Artist = The Cure
+Album = Wish
+Year = 1992
+Genre = New Wave
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 215315
+Preview_Start_Time = 46753
+Preview_End_Time = 
+Track = 7
+Album_Track = 7
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
+Playlist = Rock Band 4
+Playlist_Track = 10
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 2
+Diff_Bass = 0
+Diff_Drums = 1
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Wolf
+Artist = Mumford & Sons
+Album = Wilder Mind
+Year = 2015
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 221175
+Preview_Start_Time = 46960
+Preview_End_Time = 
+Track = 3
+Album_Track = 3
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 11
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 0
+Diff_Bass = 2
+Diff_Drums = 4
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Short Skirt/Long Jacket
+Artist = Cake
+Album = Comfort Eagle
+Year = 2001
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 204021
+Preview_Start_Time = 93870
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
 Playlist_Track = 12
-Master = True
-Icon = rb1
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 2
+Diff_Bass = 4
+Diff_Drums = 1
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Your Love
+Artist = The Outfield
+Album = Play Deep
+Year = 1985
+Genre = Pop-Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 215968
+Preview_Start_Time = 107598
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 13
+Master = 
+Icon = rb4
 
 Diff_Band = 1
 Diff_Guitar = 3
-Diff_Bass = 2
+Diff_Bass = 0
 Diff_Drums = 1
 Diff_Vocals = 4
 Diff_Keys = -1
@@ -347,115 +376,57 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Sabotage
-Artist = Beastie Boys
-Album = Ill Communication
-Year = 1994
-Genre = Hip-Hop/Rap
+Name = Spiders
+Artist = System of a Down
+Album = System of a Down
+Year = 1998
+Genre = Nu-Metal
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 180737
-Preview_Start_Time = 68600
-Preview_End_Time = 98600
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
+Song_Length = 222498
+Preview_Start_Time = 43161
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 13
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 14
+Master = 
+Icon = rb4
 
 Diff_Band = 1
 Diff_Guitar = 1
 Diff_Bass = 1
-Diff_Drums = 3
-Diff_Vocals = 1
+Diff_Drums = 2
+Diff_Vocals = 4
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Blitzkrieg Bop
-Artist = Ramones
-Album = Ramones
-Year = 1976
-Genre = Punk
+Name = You Make Loving Fun
+Artist = Fleetwood Mac
+Album = Rumours
+Year = 1977
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 136844
-Preview_Start_Time = 25600
-Preview_End_Time = 55600
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 14
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 0
-Diff_Bass = 0
-Diff_Drums = 3
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Celebrity Skin
-Artist = Hole
-Album = Celebrity Skin
-Year = 1998
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 175106
-Preview_Start_Time = 5400
-Preview_End_Time = 34000
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
+Song_Length = 221930
+Preview_Start_Time = 51792
+Preview_End_Time = 
+Track = 8
+Album_Track = 8
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
+Playlist = Rock Band 4
 Playlist_Track = 15
-Master = True
-Icon = rb1
+Master = 
+Icon = rb4
 
 Diff_Band = 1
 Diff_Guitar = 2
 Diff_Bass = 2
 Diff_Drums = 1
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = I'm So Sick
-Artist = Flyleaf
-Album = Flyleaf
-Year = 2005
-Genre = Nu-Metal
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 183116
-Preview_Start_Time = 135750
-Preview_End_Time = 165750
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 16
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 2
-Diff_Bass = 1
-Diff_Drums = 2
 Diff_Vocals = 5
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -463,28 +434,144 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Time We Had
-Artist = The Mother Hips
-Album = Kiss the Crystal Flake
-Year = 2007
+Name = V-Bomb
+Artist = Dark Wheels
+Album = Through the Big Door
+Year = 2017
 Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 189503
-Preview_Start_Time = 35600
-Preview_End_Time = 65600
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
+Song_Length = 277893
+Preview_Start_Time = 33609
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 16
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 1
+Diff_Bass = 3
+Diff_Drums = 3
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Turn it Around
+Artist = Lucius
+Album = Wildewoman
+Year = 2013
+Genre = Indie Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 215304
+Preview_Start_Time = 35615
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
 Playlist_Track = 17
-Master = True
-Icon = rb1
+Master = 
+Icon = rb4
 
 Diff_Band = 1
 Diff_Guitar = 0
+Diff_Bass = 4
+Diff_Drums = 2
+Diff_Vocals = 4
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Bet My Life
+Artist = Imagine Dragons
+Album = Smoke + Mirrors
+Year = 2015
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 196663
+Preview_Start_Time = 49999
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 18
+Master = 
+Icon = rb4
+
+Diff_Band = 1
+Diff_Guitar = 3
 Diff_Bass = 0
-Diff_Drums = 3
+Diff_Drums = 1
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Arabella
+Artist = Arctic Monkeys
+Album = AM
+Year = 2013
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 211974
+Preview_Start_Time = 69147
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 19
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 1
+Diff_Bass = 5
+Diff_Drums = 2
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Light the Fuse
+Artist = Slydigs
+Album = Light the Fuse
+Year = 2015
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 246373
+Preview_Start_Time = 67862
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 20
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 3
+Diff_Bass = 1
+Diff_Drums = 4
 Diff_Vocals = 1
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -492,28 +579,144 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = When You Were Young
-Artist = The Killers
-Album = Sam's Town
-Year = 2006
+Name = Brown Eyed Girl
+Artist = Van Morrison
+Album = Blowin' Your Mind!
+Year = 1967
+Genre = R&B/Soul/Funk
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 188685
+Preview_Start_Time = 17896
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 21
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 3
+Diff_Bass = 3
+Diff_Drums = 1
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Light Up the Night
+Artist = The Protomen
+Album = Act II: The Father of Death
+Year = 2009
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 254284
+Preview_Start_Time = 65714
+Preview_End_Time = 
+Track = 10
+Album_Track = 10
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 22
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 2
+Diff_Bass = 1
+Diff_Drums = 3
+Diff_Vocals = 6
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Follow You Down
+Artist = Gin Blossoms
+Album = Congratulations I'm Sorry
+Year = 1996
 Genre = Alternative
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 219885
-Preview_Start_Time = 65800
-Preview_End_Time = 87700
+Song_Length = 270400
+Preview_Start_Time = 53932
+Preview_End_Time = 
 Track = 3
 Album_Track = 3
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 18
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 23
+Master = 
+Icon = rb4
 
-Diff_Band = 1
+Diff_Band = 2
 Diff_Guitar = 2
-Diff_Bass = 2
+Diff_Bass = 5
 Diff_Drums = 4
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = No One Like You
+Artist = Scorpions
+Album = Comeblack
+Year = 2011
+Genre = Metal
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 250343
+Preview_Start_Time = 160086
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 24
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 5
+Diff_Bass = 1
+Diff_Drums = 1
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Milwaukee
+Artist = The Both
+Album = The Both
+Year = 2014
+Genre = Pop-Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 263291
+Preview_Start_Time = 44965
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 25
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 5
+Diff_Bass = 4
+Diff_Drums = 3
 Diff_Vocals = 2
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -521,114 +724,491 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Black Hole Sun
+Name = Mainstream Kid
+Artist = Brandi Carlile
+Album = The Firewatcher's Daughter
+Year = 2015
+Genre = Blues
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 262753
+Preview_Start_Time = 51746
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 26
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 5
+Diff_Bass = 3
+Diff_Drums = 2
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Am Electric
+Artist = Heaven's Basement
+Album = Filthy Empire
+Year = 2013
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 184508
+Preview_Start_Time = 21155
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 27
+Master = 
+Icon = rb4
+
+Diff_Band = 2
+Diff_Guitar = 1
+Diff_Bass = 2
+Diff_Drums = 6
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Uptown Funk (ft. Bruno Mars)
+Artist = Mark Ronson
+Album = Uptown Special
+Year = 2015
+Genre = R&B/Soul/Funk
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 275477
+Preview_Start_Time = 62348
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 28
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 1
+Diff_Bass = 3
+Diff_Drums = 2
+Diff_Vocals = 6
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Suspicious Minds
+Artist = Elvis Presley
+Album = From Elvis in Memphis
+Year = 1969
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 270930
+Preview_Start_Time = 42112
+Preview_End_Time = 
+Track = 14
+Album_Track = 14
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 29
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 4
+Diff_Bass = 5
+Diff_Drums = 0
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Panama
+Artist = Van Halen
+Album = 1984
+Year = 1984
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 214165
+Preview_Start_Time = 70145
+Preview_End_Time = 
+Track = 3
+Album_Track = 3
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 30
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 5
+Diff_Bass = 5
+Diff_Drums = 2
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Feast and the Famine
+Artist = Foo Fighters
+Album = Sonic Highways
+Year = 2014
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 233147
+Preview_Start_Time = 42923
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 31
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 2
+Diff_Bass = 3
+Diff_Drums = 4
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tongue Tied
+Artist = Grouplove
+Album = Never Trust a Happy Song
+Year = 2011
+Genre = Indie Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 220883
+Preview_Start_Time = 49646
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 32
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 1
+Diff_Bass = 2
+Diff_Drums = 5
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Caught Up in You
+Artist = .38 Special
+Album = Special Forces
+Year = 1982
+Genre = Southern Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 294865
+Preview_Start_Time = 39009
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 33
+Master = False
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 6
+Diff_Bass = 1
+Diff_Drums = 1
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Albert
+Artist = Eddie Japan
+Album = Albert (Single)
+Year = 2015
+Genre = Indie Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 252433
+Preview_Start_Time = 49451
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 34
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 2
+Diff_Bass = 4
+Diff_Drums = 5
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = All Over You
+Artist = Live
+Album = Throwing Copper
+Year = 1994
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 242947
+Preview_Start_Time = 42737
+Preview_End_Time = 
+Track = 7
+Album_Track = 7
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 35
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 2
+Diff_Bass = 3
+Diff_Drums = 4
+Diff_Vocals = 3
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Miss the Misery
+Artist = Halestorm
+Album = The Strange Case Of...
+Year = 2012
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 188778
+Preview_Start_Time = 42439
+Preview_End_Time = 
+Track = 3
+Album_Track = 3
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 36
+Master = 
+Icon = rb4
+
+Diff_Band = 3
+Diff_Guitar = 2
+Diff_Bass = 3
+Diff_Drums = 3
+Diff_Vocals = 4
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Seeker
+Artist = The Who
+Album = Meaty Beaty Big and Bouncy
+Year = 1971
+Genre = Classic Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 201072
+Preview_Start_Time = 22190
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 37
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 4
+Diff_Bass = 4
+Diff_Drums = 3
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Prayer
+Artist = Disturbed
+Album = Believe
+Year = 2002
+Genre = Nu-Metal
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 225406
+Preview_Start_Time = 48530
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 38
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 3
+Diff_Bass = 2
+Diff_Drums = 5
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My God Is the Sun
+Artist = Queens of the Stone Age
+Album = ...Like Clockwork
+Year = 2013
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 224240
+Preview_Start_Time = 52764
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 39
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 3
+Diff_Bass = 4
+Diff_Drums = 5
+Diff_Vocals = 4
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cold Clear Light
+Artist = Johnny Blazes and The Pretty Boys
+Album = Soul Vernacular
+Year = 2015
+Genre = R&B/Soul/Funk
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 277017
+Preview_Start_Time = 81587
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 40
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 4
+Diff_Bass = 2
+Diff_Drums = 2
+Diff_Vocals = 6
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Still Into You
+Artist = Paramore
+Album = Paramore
+Year = 2013
+Genre = Pop-Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 212645
+Preview_Start_Time = 42353
+Preview_End_Time = 
+Track = 9
+Album_Track = 9
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 41
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 1
+Diff_Bass = 5
+Diff_Drums = 3
+Diff_Vocals = 6
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Superunknown
 Artist = Soundgarden
 Album = Superunknown
 Year = 1994
 Genre = Grunge
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 333948
-Preview_Start_Time = 116375
-Preview_End_Time = 146375
-Track = 7
-Album_Track = 7
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 19
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 3
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Blood Doll
-Artist = Anarchy Club
-Album = A Single Drop of Red
-Year = 2007
-Genre = Metal
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 166235
-Preview_Start_Time = 54673
-Preview_End_Time = 77786
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 20
-Master = True
-Icon = rb1
-
-Diff_Band = 1
-Diff_Guitar = 2
-Diff_Bass = 0
-Diff_Drums = 1
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Wanted Dead or Alive
-Artist = Bon Jovi
-Album = Slippery When Wet
-Year = 1986
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 302801
-Preview_Start_Time = 214238
-Preview_End_Time = 244238
+Song_Length = 312223
+Preview_Start_Time = 97293
+Preview_End_Time = 
 Track = 5
 Album_Track = 5
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 21
-Master = True
-Icon = rb1
-
-Diff_Band = 2
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 0
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Day Late, Dollar Short
-Artist = The Acro-brats
-Album = ...Go Down Swinging!
-Year = 2006
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 186157
-Preview_Start_Time = 72750
-Preview_End_Time = 102750
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 22
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 42
+Master = 
+Icon = rb4
 
-Diff_Band = 2
-Diff_Guitar = 1
-Diff_Bass = 2
+Diff_Band = 4
+Diff_Guitar = 6
+Diff_Bass = 3
 Diff_Drums = 3
 Diff_Vocals = 4
 Diff_Keys = -1
@@ -637,57 +1217,28 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Learn to Fly
-Artist = Foo Fighters
-Album = There Is Nothing Left to Lose
-Year = 1999
-Genre = Alternative
+Name = Birth in Reverse
+Artist = St. Vincent
+Album = St. Vincent
+Year = 2014
+Genre = Indie Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 238358
-Preview_Start_Time = 45548
-Preview_End_Time = 75550
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
+Song_Length = 201410
+Preview_Start_Time = 41524
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 23
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 43
+Master = 
+Icon = rb4
 
-Diff_Band = 2
-Diff_Guitar = 2
-Diff_Bass = 1
-Diff_Drums = 3
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Nightmare
-Artist = Crooked X
-Album = Crooked X
-Year = 2009
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 274234
-Preview_Start_Time = 115500
-Preview_End_Time = 141750
-Track = 8
-Album_Track = 8
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 24
-Master = True
-Icon = rb1
-
-Diff_Band = 2
-Diff_Guitar = 3
+Diff_Band = 4
+Diff_Guitar = 4
 Diff_Bass = 3
-Diff_Drums = 2
+Diff_Drums = 6
 Diff_Vocals = 2
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -695,115 +1246,202 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Orange Crush
-Artist = R.E.M.
-Album = Green
-Year = 1988
-Genre = Alternative
+Name = Hail to the King
+Artist = Avenged Sevenfold
+Album = Hail to the King
+Year = 2013
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 233457
-Preview_Start_Time = 21250
-Preview_End_Time = 51250
-Track = 7
-Album_Track = 7
-Date_Released = 2007-11-20
+Song_Length = 307117
+Preview_Start_Time = 99661
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 25
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 44
+Master = 
+Icon = rb4
 
-Diff_Band = 2
-Diff_Guitar = 1
+Diff_Band = 4
+Diff_Guitar = 6
 Diff_Bass = 0
-Diff_Drums = 3
-Diff_Vocals = 1
+Diff_Drums = 0
+Diff_Vocals = 0
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Main Offender
-Artist = The Hives
-Album = Veni Vidi Vicious
-Year = 2000
+Name = A Passage to Bangkok
+Artist = Rush
+Album = 2112
+Year = 1976
+Genre = Prog
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 215656
+Preview_Start_Time = 94783
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 45
+Master = 
+Icon = rb4
+
+Diff_Band = 4
+Diff_Guitar = 4
+Diff_Bass = 6
+Diff_Drums = 3
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ain't Messin 'Round
+Artist = Gary Clark Jr.
+Album = Blak and Blu
+Year = 2012
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 247179
+Preview_Start_Time = 43295
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 46
+Master = 
+Icon = rb4
+
+Diff_Band = 5
+Diff_Guitar = 4
+Diff_Bass = 1
+Diff_Drums = 5
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lazaretto
+Artist = Jack White
+Album = Lazaretto
+Year = 2014
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 222943
+Preview_Start_Time = 35087
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 47
+Master = 
+Icon = rb4
+
+Diff_Band = 5
+Diff_Guitar = 4
+Diff_Bass = 5
+Diff_Drums = 4
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Violent Shiver
+Artist = Benjamin Booker
+Album = Benjamin Booker
+Year = 2014
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 171003
+Preview_Start_Time = 48090
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 48
+Master = 
+Icon = rb4
+
+Diff_Band = 5
+Diff_Guitar = 3
+Diff_Bass = 4
+Diff_Drums = 5
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Somebody Told Me
+Artist = The Killers
+Album = Hot Fuss
+Year = 2004
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 201808
+Preview_Start_Time = 67823
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 49
+Master = 
+Icon = rb4
+
+Diff_Band = 5
+Diff_Guitar = 3
+Diff_Bass = 5
+Diff_Drums = 6
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pistol Whipped
+Artist = Tijuana Sweetheart
+Album = Under the Gun
+Year = 2012
 Genre = Punk
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 156966
-Preview_Start_Time = 26600
-Preview_End_Time = 56600
-Track = 4
-Album_Track = 4
-Date_Released = 2007-11-20
+Song_Length = 151990
+Preview_Start_Time = 52987
+Preview_End_Time = 
+Track = 6
+Album_Track = 6
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 26
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 50
+Master = 
+Icon = rb4
 
-Diff_Band = 2
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 2
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = The Hand That Feeds
-Artist = Nine Inch Nails
-Album = With Teeth
-Year = 2005
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 226714
-Preview_Start_Time = 21475
-Preview_End_Time = 51475
-Track = 4
-Album_Track = 4
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 27
-Master = True
-Icon = rb1
-
-Diff_Band = 2
-Diff_Guitar = 1
-Diff_Bass = 1
-Diff_Drums = 3
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Epic
-Artist = Faith No More
-Album = The Real Thing
-Year = 1989
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 298791
-Preview_Start_Time = 168300
-Preview_End_Time = 198300
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 28
-Master = True
-Icon = rb1
-
-Diff_Band = 2
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 2
+Diff_Band = 5
+Diff_Guitar = 5
+Diff_Bass = 2
+Diff_Drums = 5
 Diff_Vocals = 1
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -811,144 +1449,57 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Suffragette City
-Artist = David Bowie
-Album = The Rise and Fall of Ziggy Stardust and the Spiders from Mars
-Year = 1972
-Genre = Glam
+Name = Kick It Out
+Artist = Heart
+Album = Little Queen
+Year = 1977
+Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 206817
-Preview_Start_Time = 27600
-Preview_End_Time = 57600
-Track = 10
-Album_Track = 10
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 29
-Master = True
-Icon = rb1
+Song_Length = 165385
+Preview_Start_Time = 34932
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 51
+Master = 
+Icon = rb4
 
-Diff_Band = 2
+Diff_Band = 5
 Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 2
-Diff_Vocals = 4
+Diff_Bass = 4
+Diff_Drums = 4
+Diff_Vocals = 5
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Ballroom Blitz
-Artist = Sweet
-Album = Desolation Boulevard
-Year = 1974
-Genre = Glam
+Name = At Night in Dreams
+Artist = White Denim
+Album = Corsicana Lemonade
+Year = 2013
+Genre = Indie Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 246324
-Preview_Start_Time = 49700
-Preview_End_Time = 79700
+Song_Length = 247892
+Preview_Start_Time = 79868
+Preview_End_Time = 
 Track = 1
 Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 30
-Master = False
-Icon = rb1
-
-Diff_Band = 3
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 5
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Dead on Arrival
-Artist = Fall Out Boy
-Album = Take This to Your Grave
-Year = 2003
-Genre = Pop-Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 197355
-Preview_Start_Time = 11500
-Preview_End_Time = 41500
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 31
-Master = True
-Icon = rb1
-
-Diff_Band = 3
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 5
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Train Kept A Rollin'
-Artist = Aerosmith
-Album = Get Your Wings
-Year = 1974
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 340071
-Preview_Start_Time = 27750
-Preview_End_Time = 57250
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 32
-Master = False
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 52
+Master = 
+Icon = rb4
 
-Diff_Band = 3
+Diff_Band = 5
 Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 5
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Are You Gonna Be My Girl
-Artist = Jet
-Album = Get Born
-Year = 2003
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 215923
-Preview_Start_Time = 33200
-Preview_End_Time = 56158
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 33
-Master = True
-Icon = rb1
-
-Diff_Band = 3
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 4
+Diff_Bass = 6
+Diff_Drums = 6
 Diff_Vocals = 3
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -956,115 +1507,202 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Pleasure (Pleasure)
-Artist = Bang Camaro
-Album = Bang Camaro
-Year = 2007
-Genre = Rock
+Name = Start a Band (ft. Keith Urban)
+Artist = Brad Paisley
+Album = Play
+Year = 2008
+Genre = Country
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 220137
-Preview_Start_Time = 36000
-Preview_End_Time = 66000
+Song_Length = 304955
+Preview_Start_Time = 53338
+Preview_End_Time = 
 Track = 3
 Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 34
-Master = True
-Icon = rb1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 53
+Master = 
+Icon = rb4
 
-Diff_Band = 3
+Diff_Band = 5
 Diff_Guitar = 6
-Diff_Bass = 1
-Diff_Drums = 2
-Diff_Vocals = 0
+Diff_Bass = 2
+Diff_Drums = 3
+Diff_Vocals = 5
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Paranoid
-Artist = Black Sabbath
-Album = Paranoid
-Year = 1970
-Genre = Metal
+Name = The Impression That I Get
+Artist = The Mighty Mighty Bosstones
+Album = Let's Face It
+Year = 1997
+Genre = Reggae/Ska
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 181481
-Preview_Start_Time = 15000
-Preview_End_Time = 38600
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 35
-Master = False
-Icon = rb1
+Song_Length = 196167
+Preview_Start_Time = 39954
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 54
+Master = 
+Icon = rb4
 
-Diff_Band = 3
+Diff_Band = 5
+Diff_Guitar = 4
+Diff_Bass = 6
+Diff_Drums = 5
+Diff_Vocals = 2
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Knock Em Down
+Artist = Duck & Cover
+Album = Duck & Cover
+Year = 2014
+Genre = Punk
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 155192
+Preview_Start_Time = 29809
+Preview_End_Time = 
+Track = 8
+Album_Track = 8
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 55
+Master = 
+Icon = rb4
+
+Diff_Band = 5
 Diff_Guitar = 4
 Diff_Bass = 4
-Diff_Drums = 3
-Diff_Vocals = 0
+Diff_Drums = 6
+Diff_Vocals = 4
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Brainpower
-Artist = Freezepop
-Album = Future Future Future Perfect
-Year = 2007
+Name = Miracle Man
+Artist = Ozzy Osbourne
+Album = No Rest for the Wicked
+Year = 1988
+Genre = Metal
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 228843
+Preview_Start_Time = 25440
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 56
+Master = 
+Icon = rb4
+
+Diff_Band = 6
+Diff_Guitar = 5
+Diff_Bass = 5
+Diff_Drums = 6
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Toys in the Attic
+Artist = Aerosmith
+Album = Toys in the Attic
+Year = 1975
+Genre = Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 191726
+Preview_Start_Time = 66196
+Preview_End_Time = 
+Track = 1
+Album_Track = 1
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 57
+Master = 
+Icon = rb4
+
+Diff_Band = 6
+Diff_Guitar = 5
+Diff_Bass = 6
+Diff_Drums = 5
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little Miss Can't Be Wrong
+Artist = Spin Doctors
+Album = Pocket Full of Kryptonite
+Year = 1991
+Genre = Alternative
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 236838
+Preview_Start_Time = 49645
+Preview_End_Time = 
+Track = 3
+Album_Track = 3
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 58
+Master = 
+Icon = rb4
+
+Diff_Band = 6
+Diff_Guitar = 5
+Diff_Bass = 6
+Diff_Drums = 0
+Diff_Vocals = 5
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Recession (ft. Noelle LeBlanc and Naoko Takamoto)
+Artist = Jeff Allen
+Album = Amplitude
+Year = 2016
 Genre = Pop/Dance/Electronic
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 129473
-Preview_Start_Time = 23500
-Preview_End_Time = 44445
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 36
-Master = True
-Icon = rb1
+Song_Length = 228969
+Preview_Start_Time = 59006
+Preview_End_Time = 
+Track = 4
+Album_Track = 4
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 59
+Master = 
+Icon = rb4
 
-Diff_Band = 3
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 4
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Welcome Home
-Artist = Coheed and Cambria
-Album = Good Apollo I'm Burning Star IV Volume One: From Fear Through the Eyes of Madness
-Year = 2005
-Genre = Prog
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 397925
-Preview_Start_Time = 198750
-Preview_End_Time = 228750
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 37
-Master = True
-Icon = rb1
-
-Diff_Band = 3
+Diff_Band = 6
 Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 4
+Diff_Bass = 6
+Diff_Drums = 6
 Diff_Vocals = 4
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -1072,28 +1710,28 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Can't Let Go
-Artist = Death of the Cool
-Album = Can't Let Go
-Year = 2007
-Genre = Rock
+Name = That Smell
+Artist = Lynyrd Skynyrd
+Album = Street Survivors
+Year = 1977
+Genre = Southern Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 234908
-Preview_Start_Time = 27699
-Preview_End_Time = 57700
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 38
-Master = True
-Icon = rb1
+Song_Length = 347552
+Preview_Start_Time = 41776
+Preview_End_Time = 
+Track = 2
+Album_Track = 2
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 60
+Master = 
+Icon = rb4
 
-Diff_Band = 4
-Diff_Guitar = 5
-Diff_Bass = 2
-Diff_Drums = 3
+Diff_Band = 6
+Diff_Guitar = 6
+Diff_Bass = 5
+Diff_Drums = 4
 Diff_Vocals = 6
 Diff_Keys = -1
 Diff_Real_Guitar = -1
@@ -1101,288 +1739,56 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Go with the Flow
-Artist = Queens of the Stone Age
-Album = Songs for the Deaf
-Year = 2002
-Genre = Alternative
+Name = Halls of Valhalla
+Artist = Judas Priest
+Album = Redeemer of Souls
+Year = 2014
+Genre = Metal
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 187427
-Preview_Start_Time = 5900
-Preview_End_Time = 35899
-Track = 9
-Album_Track = 9
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 39
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 2
-Diff_Bass = 1
-Diff_Drums = 5
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Dani California
-Artist = Red Hot Chili Peppers
-Album = Stadium Arcadium
-Year = 2006
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 285874
-Preview_Start_Time = 39450
-Preview_End_Time = 69450
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 40
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 3
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = (Don't Fear) The Reaper
-Artist = Blue Öyster Cult
-Album = Agents of Fortune
-Year = 1975
-Genre = Classic Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 322823
-Preview_Start_Time = 29500
-Preview_End_Time = 59500
+Song_Length = 361126
+Preview_Start_Time = 109154
+Preview_End_Time = 
 Track = 3
 Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 41
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 3
-Diff_Bass = 4
-Diff_Drums = 5
-Diff_Vocals = 0
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = I Get By
-Artist = Honest Bob and the Factory-to-Dealer Incentives
-Album = Second & Eighteen
-Year = 2007
-Genre = Indie Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 261168
-Preview_Start_Time = 49750
-Preview_End_Time = 79750
-Track = 16
-Album_Track = 16
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 42
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 3
-Diff_Bass = 0
-Diff_Drums = 4
-Diff_Vocals = 5
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Outside
-Artist = Tribe
-Album = Here at the Home
-Year = 1990
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 294981
-Preview_Start_Time = 146500
-Preview_End_Time = 176500
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 43
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 3
-Diff_Bass = 0
-Diff_Drums = 6
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Reptilia
-Artist = The Strokes
-Album = Room on Fire
-Year = 2003
-Genre = Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 218133
-Preview_Start_Time = 75750
-Preview_End_Time = 105750
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 44
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 3
-Diff_Bass = 3
-Diff_Drums = 2
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Electric Version
-Artist = The New Pornographers
-Album = Electric Version
-Year = 2003
-Genre = Indie Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 177378
-Preview_Start_Time = 33600
-Preview_End_Time = 58250
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 45
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 61
+Master = 
+Icon = rb4
 
-Diff_Band = 4
-Diff_Guitar = 2
-Diff_Bass = 2
+Diff_Band = 6
+Diff_Guitar = 6
+Diff_Bass = 5
 Diff_Drums = 4
-Diff_Vocals = 3
+Diff_Vocals = 6
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Vasoline
-Artist = Stone Temple Pilots
-Album = Purple
-Year = 1994
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 180698
-Preview_Start_Time = 61400
-Preview_End_Time = 91400
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 46
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 4
-Diff_Vocals = 1
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Detroit Rock City
-Artist = KISS
-Album = Destroyer
-Year = 1976
+Name = Rock and Roll, Hoochie Koo
+Artist = Rick Derringer
+Album = All American Boy
+Year = 1973
 Genre = Classic Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 242085
-Preview_Start_Time = 45850
-Preview_End_Time = 75850
+Song_Length = 227132
+Preview_Start_Time = 36097
+Preview_End_Time = 
 Track = 1
 Album_Track = 1
-Date_Released = 2007-11-20
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 47
-Master = True
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 62
+Master = 
+Icon = rb4
 
-Diff_Band = 4
-Diff_Guitar = 2
-Diff_Bass = 2
-Diff_Drums = 5
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Timmy & the Lords of the Underworld
-Artist = Timmy & the Lords of the Underworld
-Album = Timmy & the Lords of the Underworld
-Year = 2000
-Genre = Novelty
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 127551
-Preview_Start_Time = 2450
-Preview_End_Time = 30600
-Track = 2
-Album_Track = 2
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 48
-Master = True
-Icon = rb1
-
-Diff_Band = 4
-Diff_Guitar = 5
-Diff_Bass = 2
+Diff_Band = 6
+Diff_Guitar = 6
+Diff_Bass = 6
 Diff_Drums = 5
 Diff_Vocals = 6
 Diff_Keys = -1
@@ -1391,290 +1797,87 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Next to You
-Artist = The Police
-Album = Outlandos d'Amour
-Year = 1978
+Name = Dead Black (Heart of Ice)
+Artist = Soul Remnants
+Album = Black and Blood
+Year = 2013
+Genre = Metal
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 481364
+Preview_Start_Time = 139841
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 2
+Playlist = Rock Band 4
+Playlist_Track = 63
+Master = 
+Icon = rb4
+
+Diff_Band = 6
+Diff_Guitar = 6
+Diff_Bass = 6
+Diff_Drums = 6
+Diff_Vocals = 0
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dream Genie
+Artist = Lightning Bolt
+Album = Fantasy Empire
+Year = 2015
 Genre = Rock
 Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 162143
-Preview_Start_Time = 17250
-Preview_End_Time = 39500
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
+Song_Length = 386302
+Preview_Start_Time = 57381
+Preview_End_Time = 
+Track = 7
+Album_Track = 7
+Date_Released = 2015-10-06
 Rating = 2
-Playlist = Rock Band
-Playlist_Track = 49
-Master = True
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 4
-Diff_Bass = 4
-Diff_Drums = 6
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Cherub Rock
-Artist = Smashing Pumpkins
-Album = Siamese Dream
-Year = 1993
-Genre = Alternative
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 304518
-Preview_Start_Time = 42350
-Preview_End_Time = 72350
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 50
-Master = True
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 2
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Tom Sawyer
-Artist = Rush
-Album = Moving Pictures
-Year = 1981
-Genre = Prog
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 292175
-Preview_Start_Time = 197600
-Preview_End_Time = 227600
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 51
-Master = False
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Enter Sandman
-Artist = Metallica
-Album = Metallica
-Year = 1991
-Genre = Metal
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 333389
-Preview_Start_Time = 89250
-Preview_End_Time = 119250
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 52
-Master = True
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Green Grass and High Tides
-Artist = The Outlaws
-Album = The Outlaws
-Year = 1975
-Genre = Southern Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 592905
-Preview_Start_Time = 95450
-Preview_End_Time = 125450
-Track = 10
-Album_Track = 10
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 53
-Master = False
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 6
-Diff_Bass = 6
-Diff_Drums = 4
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Highway Star
-Artist = Deep Purple
-Album = Machine Head
-Year = 1972
-Genre = Prog
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 369376
-Preview_Start_Time = 36850
-Preview_End_Time = 66850
-Track = 1
-Album_Track = 1
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 54
-Master = True
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Foreplay/Long Time
-Artist = Boston
-Album = Boston
-Year = 1976
-Genre = Classic Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 498028
-Preview_Start_Time = 167399
-Preview_End_Time = 197399
-Track = 3
-Album_Track = 3
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 55
-Master = True
-Icon = rb1
-
-Diff_Band = 5
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 5
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Flirtin' with Disaster
-Artist = Molly Hatchet
-Album = Flirtin' with Disaster
-Year = 1979
-Genre = Southern Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 302105
-Preview_Start_Time = 29550
-Preview_End_Time = 53963
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 56
-Master = True
-Icon = rb1
-
-Diff_Band = 6
-Diff_Guitar = 5
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 3
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Won't Get Fooled Again
-Artist = The Who
-Album = Who's Next
-Year = 1971
-Genre = Classic Rock
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 515120
-Preview_Start_Time = 75750
-Preview_End_Time = 105750
-Track = 9
-Album_Track = 9
-Date_Released = 2007-11-20
-Rating = 1
-Playlist = Rock Band
-Playlist_Track = 57
-Master = True
-Icon = rb1
-
-Diff_Band = 6
-Diff_Guitar = 4
-Diff_Bass = 5
-Diff_Drums = 6
-Diff_Vocals = 4
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Run to the Hills
-Artist = Iron Maiden
-Album = The Number of the Beast
-Year = 1982
-Genre = Metal
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length = 236916
-Preview_Start_Time = 11000
-Preview_End_Time = 41000
-Track = 6
-Album_Track = 6
-Date_Released = 2007-11-20
-Rating = 2
-Playlist = Rock Band
-Playlist_Track = 58
-Master = False
-Icon = rb1
+Playlist = Rock Band 4
+Playlist_Track = 64
+Master = 
+Icon = rb4
 
 Diff_Band = 6
 Diff_Guitar = 6
 Diff_Bass = 6
 Diff_Drums = 6
-Diff_Vocals = 5
+Diff_Vocals = 6
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Metropolis - Part I "The Miracle and the Sleeper"
+Artist = Dream Theater
+Album = Images and Words
+Year = 1992
+Genre = Prog
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 573997
+Preview_Start_Time = 109910
+Preview_End_Time = 
+Track = 5
+Album_Track = 5
+Date_Released = 2015-10-06
+Rating = 1
+Playlist = Rock Band 4
+Playlist_Track = 65
+Master = 
+Icon = rb4
+
+Diff_Band = 6
+Diff_Guitar = 6
+Diff_Bass = 6
+Diff_Drums = 6
+Diff_Vocals = 6
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
