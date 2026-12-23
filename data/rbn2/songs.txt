@@ -24825,7 +24825,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Death Plague (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -25260,7 +25260,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rebirth (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
