@@ -5656,7 +5656,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Farewell, Mona Lisa
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis
 Year = 
 Genre = 
 Charter =
@@ -6091,7 +6091,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Farewell, Mona Lisa (2x Bass Pedal)
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis
 Year = 
 Genre = 
 Charter =
@@ -27116,7 +27116,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Chaos of Forms
 Artist = Revocation
-Album = 
+Album = Chaos of Forms
 Year = 
 Genre = 
 Charter =
@@ -28421,7 +28421,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Gold Teeth on a Bum
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis
 Year = 
 Genre = 
 Charter =
@@ -28595,7 +28595,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Gold Teeth on a Bum (2x Bass Pedal)
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis 
 Year = 
 Genre = 
 Charter =
@@ -29958,7 +29958,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Parasitic Twins
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis 
 Year = 
 Genre = 
 Charter =
@@ -31669,7 +31669,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Widower
 Artist = The Dillinger Escape Plan
-Album = 
+Album = Option Paralysis
 Year = 
 Genre = 
 Charter =
