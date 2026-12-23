@@ -12,6 +12,7 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .tab{background:#222;border:none;color:white;padding:4px;cursor:pointer;border-radius:6px;font-weight:bold;transition:.2s;display:flex;align-items:center;justify-content:center;}
 .tab:hover{background:#333;}
 .tab.active{background:#0aa3ff;}
+.header .tabs .tab{padding:4px;}
 .tabs .tab img{height:28px;width:auto;display:block;}
 #song-count{margin-left:auto;color:white;}
 .song-grid{display:grid;grid-template-columns:repeat(auto-fill,200px);justify-content:center;gap:25px;padding:40px;}
