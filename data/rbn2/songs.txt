@@ -8179,7 +8179,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Stabbing to Purge Dissimulation
 Artist = All Shall Perish
-Album = 
+Album = Awaken the Dreamers
 Year = 
 Genre = 
 Charter =
@@ -9020,7 +9020,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Spineless
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -9049,7 +9049,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Stabbing to Purge Dissimulation (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = Awaken the Dreamers
 Year = 
 Genre = 
 Charter =
@@ -10586,7 +10586,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Never... Again
 Artist = All Shall Perish
-Album = 
+Album = Awaken the Dreamers
 Year = 
 Genre = 
 Charter =
@@ -11601,7 +11601,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Never... Again (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = Awaken the Dreamers
 Year = 
 Genre = 
 Charter =
@@ -12442,7 +12442,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Embrace the Curse
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -12848,7 +12848,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Spineless (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -13312,7 +13312,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Embrace the Curse (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -13718,7 +13718,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Retaliation
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -14820,7 +14820,7 @@ Diff_Real_Keys = -1
 [song]
 Name = A Pure Evil
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -14849,7 +14849,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Retaliation (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -21519,7 +21519,7 @@ Diff_Real_Keys = -1
 [song]
 Name = A Pure Evil (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -21954,7 +21954,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Death Plague
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -24332,7 +24332,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rebirth
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -24361,7 +24361,7 @@ Diff_Real_Keys = -1
 [song]
 Name = A Death
 Artist = An Unkindness
-Album = 
+Album =
 Year = 
 Genre = 
 Charter =
@@ -25985,7 +25985,7 @@ Diff_Real_Keys = -1
 [song]
 Name = There is Nothing Left
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -27899,7 +27899,7 @@ Diff_Real_Keys = -1
 [song]
 Name = There is Nothing Left (2x Bass Pedal)
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
@@ -29697,7 +29697,7 @@ Diff_Real_Keys = -1
 [song]
 Name = In This Life of Pain
 Artist = All Shall Perish
-Album = 
+Album = This Is Where it Ends
 Year = 
 Genre = 
 Charter =
