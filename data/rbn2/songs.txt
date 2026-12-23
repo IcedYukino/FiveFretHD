@@ -30,7 +30,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Airbrushed
 Artist = Anamanaguchi
-Album = 
+Album = Airbrushed
 Year = 
 Genre = 
 Charter =
@@ -697,7 +697,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Curse
 Artist = Amberian Dawn
-Album = 
+Album = River of Tuoni
 Year = 
 Genre = 
 Charter =
@@ -726,7 +726,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Chameleon Carneval
 Artist = Andromeda
-Album = 
+Album = Extension of the Wish
 Year = 
 Genre = 
 Charter =
@@ -1654,7 +1654,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Another Step
 Artist = Andromeda
-Album = 
+Album = The Immunity Zone
 Year = 
 Genre = 
 Charter =
@@ -1886,7 +1886,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Arctica
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -2669,7 +2669,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Better Off This Way
 Artist = A Day to Remember
-Album = 
+Album = What Separates Me from You
 Year = 
 Genre = 
 Charter =
@@ -2698,7 +2698,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Arctica (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -2727,7 +2727,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Blackbird
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -2756,7 +2756,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Blackbird (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3336,7 +3336,7 @@ Diff_Real_Keys = -1
 [song]
 Name = City of Corruption
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3365,7 +3365,7 @@ Diff_Real_Keys = -1
 [song]
 Name = City of Corruption (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3771,7 +3771,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Come Now Follow
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3800,7 +3800,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Come Now Follow (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -4989,7 +4989,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bed Intruder Song (feat. Kelly Dodson)
 Artist = Antoine Dodson & The Gregory Brothers
-Album = 
+Album = Bed Intruder Song (Single)
 Year = 
 Genre = 
 Charter =
@@ -7628,7 +7628,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cluster #2
 Artist = Askari Nari
-Album = 
+Album = Satan is a Fallen Angel (And He Can Respect This)
 Year = 
 Genre = 
 Charter =
@@ -9861,7 +9861,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Courage
 Artist = Alien Ant Farm
-Album = 
+Album = ANThology
 Year = 
 Genre = 
 Charter =
@@ -11224,7 +11224,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All Signs Point to Lauderdale
 Artist = A Day to Remember
-Album = 
+Album = What Separates Me from You
 Year = 
 Genre = 
 Charter =
@@ -11253,7 +11253,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All Signs Point to Lauderdale (2x Bass Pedal)
 Artist = A Day to Remember
-Album = 
+Album = What Separates Me from You
 Year = 
 Genre = 
 Charter =
@@ -11978,10 +11978,10 @@ Diff_Real_Keys = -1
 [song]
 Name = 2nd Sucks
 Artist = A Day to Remember
-Album = 
-Year = 
-Genre = 
-Charter =
+Album = What Separates Me from You
+Year = 2010
+Genre = Punk
+Charter = Rhythm Authors
 Song_Length = 
 Preview_Start_Time = 
 Preview_End_Time = 
@@ -12007,10 +12007,10 @@ Diff_Real_Keys = -1
 [song]
 Name = 2nd Sucks (2x Bass Pedal)
 Artist = A Day to Remember
-Album = 
-Year = 
-Genre = 
-Charter =
+Album = What Separates Me from You
+Year = 2010
+Genre = Punk
+Charter = Rhythm Authors
 Song_Length = 
 Preview_Start_Time = 
 Preview_End_Time = 
@@ -14269,7 +14269,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cheesy Pop Song
 Artist = A Talking Fish
-Album = 
+Album = Cheesy Pop Song (Single)
 Year = 
 Genre = 
 Charter =
@@ -18938,7 +18938,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Built to Grind
 Artist = Anarchy Club
-Album = 
+Album = The Art of War
 Year = 
 Genre = 
 Charter =
@@ -19576,7 +19576,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Back Through Time
 Artist = Alestorm
-Album = 
+Album = Back Through Time
 Year = 
 Genre = 
 Charter =
@@ -20533,7 +20533,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Broken Bones
 Artist = Aiden
-Album = 
+Album = Some Kind of Hate
 Year = 
 Genre = 
 Charter =
@@ -20823,7 +20823,7 @@ Diff_Real_Keys = -1
 [song]
 Name = A Bullet in the Head
 Artist = Anarchy Club
-Album = 
+Album = The Art of War
 Year = 
 Genre = 
 Charter =
@@ -23520,7 +23520,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Collide
 Artist = Anarchy Club
-Album = 
+Album = A Single Drop of Red
 Year = 
 Genre = 
 Charter =
@@ -23636,7 +23636,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Circus Black
 Artist = Amberian Dawn
-Album = 
+Album = Circus Black
 Year = 
 Genre = 
 Charter =
@@ -23665,7 +23665,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Circus Black (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = Circus Black
 Year = 
 Genre = 
 Charter =
@@ -23955,7 +23955,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Anything
 Artist = An Endless Sporadic
-Album = 
+Album = Ameliorate
 Year = 
 Genre = 
 Charter =
@@ -25231,7 +25231,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Back Through Time (2x Bass Pedal)
 Artist = Alestorm
-Album = 
+Album = Back Through Time
 Year = 
 Genre = 
 Charter =
@@ -26014,7 +26014,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Anything (2x Bass Pedal)
 Artist = An Endless Sporadic
-Album = 
+Album = Ameliorate
 Year = 
 Genre = 
 Charter =
@@ -26391,7 +26391,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cold Kiss
 Artist = Amberian Dawn
-Album = 
+Album = Circus Black
 Year = 
 Genre = 
 Charter =
@@ -28624,7 +28624,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Crusader
 Artist = AFD Shift
-Album = 
+Album = Crusader
 Year = 
 Genre = 
 Charter =
@@ -28653,7 +28653,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Charnel's Ball
 Artist = Amberian Dawn
-Album = 
+Album = Circus Black
 Year = 
 Genre = 
 Charter =
@@ -30103,7 +30103,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All the Fires Burning
 Artist = Anarchy Club
-Album = 
+Album = Life in the Underground
 Year = 
 Genre = 
 Charter =
