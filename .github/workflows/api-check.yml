@@ -13,6 +13,8 @@ jobs:
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          owner: IcedYukino
+          repositories: FiveFretHD
 
       - name: Verify quota and API access
         env:
@@ -20,3 +22,11 @@ jobs:
         run: |
           curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
             https://api.github.com/rate_limit
+
+      - name: Checkout full FiveFretHD repo
+        uses: actions/checkout@v4
+        with:
+          repository: IcedYukino/FiveFretHD
+          token: ${{ steps.app-token.outputs.token }}
+          path: FiveFretHD
+          fetch-depth: 0
