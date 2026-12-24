@@ -3916,7 +3916,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Crackity Jones
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3945,7 +3945,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dead
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3974,7 +3974,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Debaser
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4003,7 +4003,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Gouge Away
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4032,7 +4032,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Here Comes Your Man
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4061,7 +4061,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hey
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4090,7 +4090,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Bleed
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4119,7 +4119,7 @@ Diff_Real_Keys = -1
 [song]
 Name = La La Love You
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4148,7 +4148,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Monkey Gone to Heaven
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4177,7 +4177,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Mr. Grieves
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4206,7 +4206,7 @@ Diff_Real_Keys = -1
 [song]
 Name = No. 13 Baby
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4235,7 +4235,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Silver
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4264,7 +4264,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Tame
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4293,7 +4293,7 @@ Diff_Real_Keys = -1
 [song]
 Name = There Goes My Gun
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
