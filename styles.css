@@ -15,8 +15,8 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .header .tabs .tab{padding:4px;}
 .tabs .tab img{height:28px;width:auto;display:block;}
 #song-count{margin-left:auto;color:white;}
-.song-grid{display:grid;grid-template-columns:repeat(auto-fill,200px);justify-content:center;gap:25px;padding:40px;}
-.song{background:#1a1a1a;padding:15px;border-radius:10px;transition:transform .25s ease,box-shadow .25s ease;cursor:pointer;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;contain:layout style paint;}
+.song-grid{box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fill,200px);justify-content:center;gap:25px;padding:40px;}
+.song{background:#1a1a1a;padding:15px;border-radius:10px;transition:transform .25s ease,box-shadow .25s ease;cursor:pointer;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;}
 .song:hover{transform:scale(1.05);box-shadow:0 0 15px #0aa3ff;}
 .song-download{color:white;text-decoration:none;font-weight:bold;}
 .song-download:visited{color:white;}
@@ -56,7 +56,7 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .genre-tag.glam{background:#ff1493;}
 .genre-tag.reggae-ska{background:#27ae60;}
 .genre-tag.hiphoprap{background:#2c3e50;}
-.genre-tag.r&bsoulfunk{background:#16a085;}
+.genre-tag.rbsoulfunk{background:#16a085;}
 .genre-tag.poprock{background:#ff7675;}
 .genre-tag.popdanceelectronic{background:#00cec9;}
 .genre-tag.southernrock{background:#d35400;}
@@ -99,3 +99,4 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .song::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,0.35);border-radius:10px;pointer-events:none;}
 .song > *{position:relative;z-index:2;}
 footer{margin-top:40px;color:#666;padding:20px;}
+```[cite: 7]
