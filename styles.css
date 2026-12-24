@@ -99,4 +99,3 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .song::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,0.35);border-radius:10px;pointer-events:none;}
 .song > *{position:relative;z-index:2;}
 footer{margin-top:40px;color:#666;padding:20px;}
-```[cite: 7]
