@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FFHD</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+<div class="header-left">
+<img src="assets/logo.png" class="logo" alt="FFHD logo">
+<div class="title-group">
+<p class="subtitle">This website is currently under construction!</p>
+</div>
+</div>
+<div class="header-center">
+<input type="text" id="search" placeholder="Search...">
+<button id="randomSong" class="tab" type="button">🎲 Random Song</button>
+<div class="sort-buttons">
+<button type="button" data-sort="title">Sort by Song</button>
+<button type="button" data-sort="artist">Sort by Artist</button>
+</div>
+<div class="tabs">
+<button class="tab active" type="button" data-tab="all">All</button>
+<button class="tab" type="button" data-tab="rb1"><img src="assets/rb1.png" alt="Rock Band"></button>
+<button class="tab" type="button" data-tab="rb1dlc"><img src="assets/rb1dlc.png" alt="Rock Band DLC"></button>
+<button class="tab" type="button" data-tab="rb2"><img src="assets/rb2.png" alt="Rock Band 2"></button>
+<button class="tab" type="button" data-tab="rb2dlc"><img src="assets/rb2dlc.png" alt="Rock Band 2 DLC"></button>
+<button class="tab" type="button" data-tab="acdc"><img src="assets/acdc.png" alt="AC/DC Live: Rock Band"></button>
+<button class="tab" type="button" data-tab="rbn1"><img src="assets/rbn1.png" alt="Rock Band Network 1.0"></button>
+<button class="tab" type="button" data-tab="tbrb"><img src="assets/tbrb.png" alt="The Beatles: Rock Band"></button>
+<button class="tab" type="button" data-tab="tbrbdlc"><img src="assets/tbrbdlc.png" alt="The Beatles: Rock Band DLC"></button>
+<button class="tab" type="button" data-tab="lrb"><img src="assets/lrb.png" alt="LEGO Rock Band"></button>
+<button class="tab" type="button" data-tab="rb3"><img src="assets/rb3.png" alt="Rock Band 3"></button>
+<button class="tab" type="button" data-tab="rb3dlc"><img src="assets/rb3dlc.png" alt="Rock Band 3 DLC"></button>
+<button class="tab" type="button" data-tab="rbn2"><img src="assets/rbn2.png" alt="Rock Band Network 2.0"></button>
+<button class="tab" type="button" data-tab="rbb"><img src="assets/rbb.png" alt="Rock Band Blitz"></button>
+<button class="tab" type="button" data-tab="rb4"><img src="assets/rb4.png" alt="Rock Band 4"></button>
+<button class="tab" type="button" data-tab="rb4dlc"><img src="assets/rb4dlc.png" alt="Rock Band 4 DLC"></button>
+<button class="tab" type="button" data-tab="rbr"><img src="assets/rbr.png" alt="Rock Band Rivals"></button>
+<button class="tab" type="button" data-tab="fnfestival"><img src="assets/fnfestival.png" alt="Fortnite Festival"></button>
+</div>
+</div>
+<div class="header-right">
+<p id="song-count"></p>
+</div>
+</header>
+<main>
+<div id="song-grid" class="song-grid"></div>
+</main>
+<footer>
+<p>This project is not affiliated with Harmonix.</p>
+</footer>
+<div id="song-info-overlay" class="song-info-overlay">
+<div class="song-info-modal">
+<button id="close-info" class="close-info" type="button">✕</button>
+<div class="info-left">
+<img id="info-cover" class="song-info-cover" alt="">
+</div>
+<div class="info-middle">
+<div id="info-title" class="info-title"></div>
+<div id="info-artist" class="info-artist"></div>
+<div class="info-meta">
+<div id="info-album"></div>
+<div id="info-year"></div>
+</div>
+<div class="difficulty-grid">
+<div class="diff-box"><img class="diff-icon" src="assets/guitar.png" alt="Guitar"><div id="info-guitar" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/proguitar.png" alt="Pro Guitar"><div id="info-proguitar" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/bass.png" alt="Bass"><div id="info-bass" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/probass.png" alt="Pro Bass"><div id="info-probass" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/keys.png" alt="Keys"><div id="info-keys" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/prokeys.png" alt="Pro Keys"><div id="info-prokeys" class="diff-row"></div></div>
+<div class="diff-box"><img class="diff-icon" src="assets/drums.png" alt="Drums"><div id="info-drums" class="diff-row"></div></div>
+<div class="diff-box"><img id="info-vocals-icon" class="diff-icon" src="assets/vocals.png" alt="Vocals"><div id="info-vocals-bars" class="diff-row"></div></div>
+<div class="diff-box"><img id="info-band-icon" class="diff-icon" src="assets/band.png" alt="Band"><div id="info-band-bars" class="diff-row"></div></div>
+<a id="info-download" class="diff-box info-download-box" download><span class="info-download-label">Download</span></a>
+</div>
+</div>
+<div class="info-right">
+<div class="info-section"><div class="info-label">GENRE</div><div id="info-genre" class="info-value"></div></div>
+<div class="info-section"><div class="info-label">SOURCE</div><div id="info-source" class="info-value"></div></div>
+<div class="info-section"><div class="info-label">SONG RATING</div><div id="info-rating" class="info-value"></div></div>
+<div class="info-section"><div class="info-label">RELEASE</div><div id="info-release" class="info-value"></div></div>
+<div class="info-section"><div class="info-label">CHARTER</div><div id="info-charter" class="info-value harmonix-charter">Harmonix</div></div>
+</div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
