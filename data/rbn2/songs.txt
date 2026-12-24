@@ -436,7 +436,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Lost Soul
 Artist = Amberian Dawn
-Album = 
+Album = The Clouds of Northland Thunder
 Year = 
 Genre = 
 Charter =
@@ -1277,7 +1277,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Passing Bells
 Artist = Amberian Dawn
-Album = 
+Album = River of Tuoni
 Year = 
 Genre = 
 Charter =
@@ -1306,7 +1306,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Willow of Tears
 Artist = Amberian Dawn
-Album = 
+Album = The Clouds of Northland Thunder
 Year = 
 Genre = 
 Charter =
@@ -1596,7 +1596,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dreamchaser
 Artist = Amberian Dawn
-Album = 
+Album = River of Tuoni
 Year = 
 Genre = 
 Charter =
@@ -1625,7 +1625,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dreamchaser (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = River of Tuoni
 Year = 
 Genre = 
 Charter =
@@ -2350,7 +2350,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Only Star
 Artist = Amberian Dawn
-Album = 
+Album = River of Tuoni
 Year = 
 Genre = 
 Charter =
@@ -3829,7 +3829,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Field of Serpents
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3858,7 +3858,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Field of Serpents (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3887,7 +3887,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sampo
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3916,7 +3916,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sampo (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3945,7 +3945,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Talisman
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -3974,7 +3974,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Talisman (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -4902,7 +4902,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ghostly Echoes
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -4931,7 +4931,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ghostly Echoes (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -8643,7 +8643,7 @@ Diff_Real_Keys = -1
 [song]
 Name = War in Heaven
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
@@ -9078,7 +9078,7 @@ Diff_Real_Keys = -1
 [song]
 Name = War in Heaven (2x Bass Pedal)
 Artist = Amberian Dawn
-Album = 
+Album = End of Eden
 Year = 
 Genre = 
 Charter =
