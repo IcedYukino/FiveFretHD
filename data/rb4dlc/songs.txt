@@ -13716,35 +13716,6 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = River of Tuoni
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2018-08-30
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 474
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
 Name = Knifeman
 Artist = The Bronx
 Album =
@@ -16747,35 +16718,6 @@ Date_Released = 2019-06-20
 Rating =
 Playlist = Rock Band 4 DLC
 Playlist_Track = 578
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Shallow Waters
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2019-06-27
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 579
 Master = True
 Icon = rb4dlc
 
@@ -20183,35 +20125,6 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Incubus
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2020-07-09
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 697
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
 Name = Adore You
 Artist = Harry Styles
 Album =
@@ -21068,35 +20981,6 @@ Date_Released = 2020-10-15
 Rating =
 Playlist = Rock Band 4 DLC
 Playlist_Track = 727
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Fate of the Maiden
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2020-10-22
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 728
 Master = True
 Icon = rb4dlc
 
@@ -22155,35 +22039,6 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Dreamchaser
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2021-02-25
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 765
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
 Name = Help I'm Alive
 Artist = Metric
 Album =
@@ -22750,35 +22605,6 @@ Date_Released = 2021-04-29
 Rating =
 Playlist = Rock Band 4 DLC
 Playlist_Track = 785
-Master = True
-Icon = rb4dlc
-
-Diff_Band =
-Diff_Guitar =
-Diff_Bass =
-Diff_Drums =
-Diff_Vocals =
-Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
-Diff_Real_Keys = -1
----
-[song]
-Name = Kokko - Eagle of Fire
-Artist = Amberian Dawn
-Album =
-Year =
-Genre =
-Charter = <color=#0078ff>Harmonix</color>
-Song_Length =
-Preview_Start_Time =
-Preview_End_Time =
-Track =
-Album_Track =
-Date_Released = 2021-05-06
-Rating =
-Playlist = Rock Band 4 DLC
-Playlist_Track = 786
 Master = True
 Icon = rb4dlc
 
