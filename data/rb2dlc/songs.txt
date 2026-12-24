@@ -11311,7 +11311,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dissident Aggressor (Live)
 Artist = Judas Priest
-Album =
+Album = A Touch of Evil - Live
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -11340,7 +11340,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Eat Me Alive (Live)
 Artist = Judas Priest
-Album =
+Album = A Touch of Evil - Live
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -11369,7 +11369,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Prophecy (Live)
 Artist = Judas Priest
-Album =
+Album = A Touch of Evil - Live
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21548,7 +21548,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Breaking the Law (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21577,7 +21577,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Grinder (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21606,7 +21606,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Living After Midnight (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21635,8 +21635,8 @@ Diff_Real_Keys = -1
 [song]
 Name = Metal Gods (Live)
 Artist = Judas Priest
-Album =
-Year =
+Album = British Steel 30th Anniversary
+Year = British Steel 30th Anniversary
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
 Song_Length =
@@ -21664,7 +21664,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Rage (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21693,7 +21693,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rapid Fire (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21722,7 +21722,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Steeler (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21751,7 +21751,7 @@ Diff_Real_Keys = -1
 [song]
 Name = United (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -21780,7 +21780,7 @@ Diff_Real_Keys = -1
 [song]
 Name = You Don't Have to Be Old to Be Wise (Live)
 Artist = Judas Priest
-Album =
+Album = British Steel 30th Anniversary
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
