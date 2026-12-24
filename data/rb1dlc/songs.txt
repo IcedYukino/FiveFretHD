@@ -2466,7 +2466,7 @@ Diff_Real_Keys = -1
 [song]
 Name = (Take These) Chains
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2495,7 +2495,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bloodstone
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2524,7 +2524,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Devil's Child
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2553,7 +2553,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Fever
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2582,7 +2582,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Hellion/Electric Eye
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2611,7 +2611,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Pain and Pleasure
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2640,7 +2640,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Riding on the Wind
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2669,7 +2669,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Screaming for Vengeance
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2698,7 +2698,7 @@ Diff_Real_Keys = -1
 [song]
 Name = You've Got Another Thing Comin'
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
