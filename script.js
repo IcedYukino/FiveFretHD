@@ -1,261 +1,463 @@
-const SOURCE_NAMES = {
-    festival: "Fortnite Festival",
-    rb1: "Rock Band 1",
-    rb2: "Rock Band 2",
-    rb3: "Rock Band 3",
-    rb4: "Rock Band 4",
-    lego: "LEGO Rock Band",
-    greenday: "Green Day: Rock Band",
-    beatles: "The Beatles: Rock Band",
-    rbn: "Rock Band Network",
-    stagetour: "Stage Tour"
-};
-
+let allSongsCache = null;
 let songs = [];
-let currentTab = "all";
 let sortDirection = 1;
 let lastRandomCard = null;
 
-function escapeHtml(value) {
-    return String(value ?? "")
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """)
-        .replace(/'/g, "'");
+const DATA_SUBFOLDERS = [
+    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
+    "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
+    "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
+];
+
+const SONGS_TXT_FILENAME = "songs.txt";
+const ALBUM_ART_DIR = "./assets/album";
+const FALLBACK_COVER_URL = "./assets/album/null.png";
+
+const SOURCE_NAMES = {
+    "rb1": "Rock Band",
+    "rb1dlc": "Rock Band DLC",
+    "rb2": "Rock Band 2",
+    "rb2dlc": "Rock Band 2 DLC",
+    "acdc": "AC/DC LIVE: Rock Band",
+    "rbn1": "Rock Band Network 1.0",
+    "tbrb": "The Beatles: Rock Band",
+    "tbrbdlc": "The Beatles: Rock Band DLC",
+    "lrb": "LEGO Rock Band",
+    "rb3": "Rock Band 3",
+    "rb3dlc": "Rock Band 3 DLC",
+    "rbn2": "Rock Band Network 2.0",
+    "rbb": "Rock Band Blitz",
+    "rb4": "Rock Band 4",
+    "rb4dlc": "Rock Band 4 DLC",
+    "rbr": "Rock Band Rivals",
+    "fnfestival": "Fortnite Festival",
+    "stagetour": "Stage Tour"
+};
+
+const RATING_NAMES = {
+    "NR": "Not Rated",
+    "FF": "Family Friendly",
+    "SR": "Supervision Recommended",
+    "M": "Mature"
+};
+
+const MONTHS = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December"
+];
+
+function sanitizeArtworkPart(value) {
+    return (value || "")
+        .replace(/[\\/*?"<>|]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
 }
 
-function normalizeGenreClass(genre) {
-    return String(genre ?? "").toLowerCase().replace(/[^a-z]/g, "");
-}
+function resolveCoverUrl(entry, artist = "", album = "", title = "") {
+    const rawCover = (entry.cover || entry.artwork || "").trim();
+    if (rawCover) return rawCover;
 
-function parseSongsText(text, sourceKey) {
-    const blocks = text.split(/\n\s*\n/);
-    const parsed = [];
+    const cleanArtist = sanitizeArtworkPart(artist);
+    const cleanAlbum = sanitizeArtworkPart(album);
+    const cleanTitle = sanitizeArtworkPart(title);
 
-    for (const block of blocks) {
-        const lines = block
-            .split(/\r?\n/)
-            .map((l) => l.trim())
-            .filter(Boolean);
-
-        if (!lines.length) continue;
-
-        const entry = { source: sourceKey };
-        for (const line of lines) {
-            const idx = line.indexOf(":");
-            if (idx === -1) continue;
-            const key = line.slice(0, idx).trim().toLowerCase();
-            const val = line.slice(idx + 1).trim();
-            entry[key] = val;
-        }
-
-        if (entry.title || entry.artist) {
-            parsed.push({
-                title: entry.title || "Untitled",
-                artist: entry.artist || "Unknown Artist",
-                album: entry.album || "",
-                genre: entry.genre || "",
-                year: entry.year || "",
-                charter: entry.charter || "",
-                file: entry.file || "",
-                cover: entry.cover || "",
-                source: sourceKey
-            });
-        }
+    if (cleanArtist && cleanAlbum) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanAlbum}`)}.png`;
     }
-
-    return parsed;
+    if (cleanArtist && cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanTitle}`)}.png`;
+    }
+    if (cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(cleanTitle)}.png`;
+    }
+    return FALLBACK_COVER_URL;
 }
 
-async function loadTab(tabKey) {
-    currentTab = tabKey;
-    document.querySelectorAll(".tabs [data-tab]").forEach((btn) => {
-        btn.classList.toggle("active", btn.dataset.tab === tabKey);
-    });
+function applyCoverFallback(imgEl) {
+    if (!imgEl) return;
+    imgEl.onerror = () => {
+        if (imgEl.dataset.fallbackApplied) return;
+        imgEl.dataset.fallbackApplied = "true";
+        imgEl.src = FALLBACK_COVER_URL;
+    };
+    if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
+        delete imgEl.dataset.fallbackApplied;
+    }
+}
 
-    const keys = tabKey === "all" ? Object.keys(SOURCE_NAMES) : [tabKey];
-    const results = await Promise.all(
-        keys.map(async (key) => {
-            try {
-                const res = await fetch(`./data/${key}/songs.txt`);
-                if (!res.ok) return [];
-                const text = await res.text();
-                return parseSongsText(text, key);
-            } catch {
-                return [];
+window.addEventListener("DOMContentLoaded", async () => {
+    setupControls();
+    await loadSongs("all");
+});
+
+function formatReleaseDate(date) {
+    if (!date) return "";
+    const parts = date.split(date.includes("/") ? "/" : "-");
+    if (parts.length !== 3) return date;
+
+    const year = parts[0];
+    const month = MONTHS[parseInt(parts[1], 10) - 1];
+    const dayNum = parseInt(parts[2], 10);
+    if (!month) return date;
+
+    let suffix = "th";
+    if (dayNum % 10 === 1 && dayNum !== 11) suffix = "st";
+    else if (dayNum % 10 === 2 && dayNum !== 12) suffix = "nd";
+    else if (dayNum % 10 === 3 && dayNum !== 13) suffix = "rd";
+
+    return `${month} ${dayNum}${suffix}, ${year}`;
+}
+
+function parseSongEntries(text) {
+    return text
+        .split(/^\s*(?:---|===)\s*$/m)
+        .map(parseIni)
+        .filter((entry) => Object.keys(entry).length > 0);
+}
+
+function parseOptionalInt(val) {
+    if (val === undefined || val === null || val === "") return undefined;
+    const n = parseInt(val, 10);
+    return Number.isNaN(n) ? undefined : n;
+}
+
+function mapRatingCode(rawRating) {
+    if (rawRating == "1" || rawRating === 1) return "FF";
+    if (rawRating == "2" || rawRating === 2) return "SR";
+    if (rawRating == "3" || rawRating === 3) return "M";
+    return "NR";
+}
+
+async function fetchAllSongs(forceRefresh = false) {
+    if (allSongsCache && !forceRefresh) return allSongsCache;
+
+    const results = await Promise.allSettled(
+        DATA_SUBFOLDERS.map(async (subfolder) => {
+            const res = await fetch(`./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`);
+            if (!res.ok) return [];
+
+            const entries = parseSongEntries(await res.text());
+            const parsed = [];
+
+            for (const entry of entries) {
+                const title = entry.name || entry.title;
+                if (!title) continue;
+
+                const artist = entry.artist || "Unknown Artist";
+                const album = entry.album || "";
+
+                parsed.push({
+                    title,
+                    artist,
+                    album,
+                    year: entry.year || "",
+                    release: entry.date_released || entry.release || "",
+                    genre: entry.genre || "",
+                    charter: entry.charter || entry.frets || "",
+                    rating: mapRatingCode(entry.rating),
+                    category: entry.icon || entry.category || subfolder,
+                    master: entry.master !== "False",
+                    file: entry.download || entry.file || "#",
+                    harm: parseInt(entry.harm, 10) || 1,
+                    cover: resolveCoverUrl(entry, artist, album, title),
+                    difficulty: {
+                        guitar: parseOptionalInt(entry.diff_guitar),
+                        bass: parseOptionalInt(entry.diff_bass),
+                        drums: parseOptionalInt(entry.diff_drums),
+                        proguitar: parseOptionalInt(entry.diff_real_guitar ?? entry.diff_guitar_real),
+                        probass: parseOptionalInt(entry.diff_real_bass ?? entry.diff_bass_real),
+                        keys: parseOptionalInt(entry.diff_keys),
+                        prokeys: parseOptionalInt(entry.diff_real_keys ?? entry.diff_keys_real),
+                        vocals: parseOptionalInt(entry.diff_vocals),
+                        band: parseOptionalInt(entry.diff_band)
+                    }
+                });
             }
+
+            return parsed;
         })
     );
 
-    songs = results.flat();
-    clearRandomHighlight();
-    searchSongs();
+    allSongsCache = results
+        .filter((r) => r.status === "fulfilled")
+        .flatMap((r) => r.value);
+
+    return allSongsCache;
 }
 
-function getVisibleSongs() {
-    const query = (document.getElementById("search")?.value || "").trim().toLowerCase();
-    if (!query) return songs;
-    return songs.filter(
-        (s) =>
-            s.title.toLowerCase().includes(query) ||
-            s.artist.toLowerCase().includes(query) ||
-            s.album.toLowerCase().includes(query) ||
-            s.genre.toLowerCase().includes(query)
+function updateSongCount(count) {
+    const counter = document.getElementById("song-count");
+    if (counter) counter.innerText = `${count} songs`;
+}
+
+async function loadSongs(tab, forceRefresh = false) {
+    try {
+        const loadedSongs = await fetchAllSongs(forceRefresh);
+
+        if (tab === "all") {
+            songs = [...loadedSongs];
+        } else {
+            const target = tab.toLowerCase();
+            songs = loadedSongs.filter(
+                (song) => song.category && song.category.toLowerCase() === target
+            );
+        }
+
+        sortDirection = 1;
+        songs.sort((a, b) => a.title.localeCompare(b.title));
+        lastRandomCard = null;
+        searchSongs();
+    } catch (err) {
+        console.warn("Error loading songs from text files", err);
+    }
+}
+
+function parseIni(text) {
+    const result = {};
+    const lines = text.split(/\r?\n/);
+    for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+        if (!line || line.startsWith(";") || line.startsWith("#") || (line.startsWith("[") && line.endsWith("]"))) {
+            continue;
+        }
+        const eqIndex = line.indexOf("=");
+        if (eqIndex !== -1) {
+            const key = line.substring(0, eqIndex).trim().toLowerCase();
+            const value = line.substring(eqIndex + 1).trim();
+            if (value !== "") result[key] = value;
+        }
+    }
+    return result;
+}
+
+function displaySongs(songList) {
+    const grid = document.getElementById("song-grid");
+    if (!grid) return;
+
+    const fragment = document.createDocumentFragment();
+    lastRandomCard = null;
+
+    songList.forEach((song) => {
+        const card = document.createElement("div");
+        card.className = `song ${song.category || ""}`;
+
+        const rating = song.rating || "NR";
+        const coverTag = song.master === false ? `<div class="cover-tag">COVER</div>` : "";
+        const file = song.file || "#";
+        const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ""}.png`;
+        const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
+
+        card.innerHTML = `
+<div class="cover-container">
+<img class="song-cover" src="${song.cover}" alt="${song.title} album cover" loading="lazy" decoding="async">
+${coverTag}
+</div>
+<h3><a class="song-download" href="${file}" download>${song.title}</a></h3>
+<p>${song.artist}</p>
+<div class="genre-row">
+${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${song.category}" loading="lazy" decoding="async">` : ""}
+<span class="genre-tag ${genreClass}">${song.genre || ""}</span>
+<span class="song-rating ${rating}">${rating}</span>
+</div>
+<div class="difficulty-dropdown">
+<div class="instrument"><img class="instrument-icon" src="./assets/guitar.png" alt="Guitar" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.guitar)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/proguitar.png" alt="Pro Guitar" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.proguitar)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/bass.png" alt="Bass" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.bass)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/probass.png" alt="Pro Bass" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.probass)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/drums.png" alt="Drums" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.drums)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/keys.png" alt="Keys" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.keys)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/prokeys.png" alt="Pro Keys" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.prokeys)}</div>
+<div class="instrument"><img class="instrument-icon" src="${vocalsImg}" alt="Vocals" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.vocals)}</div>
+<div class="more-info-row"><button class="more-info-btn" type="button">More Info</button></div>
+</div>
+`;
+
+        applyCoverFallback(card.querySelector(".song-cover"));
+
+        const downloadLink = card.querySelector(".song-download");
+        downloadLink.addEventListener("click", (e) => e.stopPropagation());
+
+        const dropdown = card.querySelector(".difficulty-dropdown");
+        card.addEventListener("click", () => dropdown.classList.toggle("open"));
+
+        const infoBtn = card.querySelector(".more-info-btn");
+        infoBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openSongInfo(song);
+        });
+
+        song._cardEl = card;
+        fragment.appendChild(card);
+    });
+
+    grid.replaceChildren(fragment);
+}
+
+function createDifficulty(level) {
+    if (level === undefined || level === null || level === -1) {
+        return `<div class="no-part">NO PART</div>`;
+    }
+
+    let bars = "";
+    for (let i = 1; i <= 5; i++) {
+        if (level === 6) bars += `<div class="diff red"></div>`;
+        else if (i <= level) bars += `<div class="diff filled"></div>`;
+        else bars += `<div class="diff"></div>`;
+    }
+    return `<div class="diff-row">${bars}</div>`;
+}
+
+function openSongInfo(song) {
+    const overlay = document.getElementById("song-info-overlay");
+    if (!overlay) return;
+    const rating = song.rating || "NR";
+
+    const infoCover = document.getElementById("info-cover");
+    if (infoCover) {
+        delete infoCover.dataset.fallbackApplied;
+        applyCoverFallback(infoCover);
+        infoCover.src = song.cover;
+        infoCover.alt = `${song.title} album cover`;
+    }
+
+    document.getElementById("info-title").innerText = song.title || "";
+    document.getElementById("info-artist").innerText = song.artist || "";
+    document.getElementById("info-album").innerText = song.album || "";
+    document.getElementById("info-year").innerText = song.year || "";
+    document.getElementById("info-release").innerText = formatReleaseDate(song.release);
+
+    const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
+    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${song.genre || ""}</span>`;
+
+    const sourceName = SOURCE_NAMES[song.category] || song.category || "";
+    document.getElementById("info-source").innerHTML = `
+<span class="source-row">
+  ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${sourceName}">` : ""}
+  <span>${sourceName}</span>
+</span>`;
+
+    const ratingText = RATING_NAMES[rating] || rating;
+    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${ratingText}</span>`;
+
+    document.getElementById("info-charter").innerHTML = song.charter
+        ? song.charter
+        : `<span style="color:#0aa3ff">Harmonix</span>`;
+
+    document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
+    document.getElementById("info-bass").innerHTML = createDifficulty(song.difficulty?.bass);
+    document.getElementById("info-drums").innerHTML = createDifficulty(song.difficulty?.drums);
+    document.getElementById("info-proguitar").innerHTML = createDifficulty(song.difficulty?.proguitar);
+    document.getElementById("info-probass").innerHTML = createDifficulty(song.difficulty?.probass);
+    document.getElementById("info-keys").innerHTML = createDifficulty(song.difficulty?.keys);
+    document.getElementById("info-prokeys").innerHTML = createDifficulty(song.difficulty?.prokeys);
+
+    const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ""}.png`;
+    const vocalsIcon = document.getElementById("info-vocals-icon");
+    if (vocalsIcon) vocalsIcon.src = vocalsImg;
+
+    const vocalsBars = document.getElementById("info-vocals-bars");
+    if (vocalsBars) vocalsBars.innerHTML = createDifficulty(song.difficulty?.vocals);
+
+    const bandBars = document.getElementById("info-band-bars");
+    if (bandBars) bandBars.innerHTML = createDifficulty(song.difficulty?.band);
+
+    const downloadLink = document.getElementById("info-download");
+    if (downloadLink) {
+        const href = (song.file || "#").trim();
+        const hasLink = /^(https?:\/\/|\/|\.\/|\.\.\/)/i.test(href) && !/^link\s*here$/i.test(href);
+        downloadLink.href = hasLink ? href : "#";
+        downloadLink.classList.toggle("is-disabled", !hasLink);
+        downloadLink.setAttribute("aria-disabled", String(!hasLink));
+        if (hasLink) downloadLink.setAttribute("download", "");
+        else downloadLink.removeAttribute("download");
+    }
+
+    overlay.classList.add("open");
+}
+
+function closeSongInfo() {
+    const overlay = document.getElementById("song-info-overlay");
+    if (overlay) overlay.classList.remove("open");
+}
+
+function setupControls() {
+    const overlay = document.getElementById("song-info-overlay");
+    if (overlay) {
+        overlay.addEventListener("click", (e) => {
+            if (e.target === overlay) closeSongInfo();
+        });
+    }
+
+    const closeBtn = document.getElementById("close-info");
+    if (closeBtn) closeBtn.addEventListener("click", closeSongInfo);
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeSongInfo();
+    });
+
+    const searchInput = document.getElementById("search");
+    if (searchInput) searchInput.addEventListener("input", searchSongs);
+
+    document.querySelectorAll(".sort-buttons button[data-sort]").forEach((btn) => {
+        btn.addEventListener("click", () => sortSongs(btn.dataset.sort));
+    });
+
+    document.querySelectorAll(".tabs .tab[data-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab, btn));
+    });
+
+    const randomBtn = document.getElementById("randomSong");
+    if (randomBtn) {
+        randomBtn.addEventListener("click", () => {
+            const visible = getFilteredSongs();
+            if (visible.length === 0) return;
+
+            const random = visible[Math.floor(Math.random() * visible.length)];
+            const card = random._cardEl;
+            if (!card) return;
+
+            if (lastRandomCard && lastRandomCard !== card) {
+                lastRandomCard.style.boxShadow = "";
+            }
+            lastRandomCard = card;
+
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+            card.style.boxShadow = "0 0 25px #0aa3ff";
+            const dropdown = card.querySelector(".difficulty-dropdown");
+            if (dropdown) dropdown.classList.add("open");
+        });
+    }
+}
+
+function getFilteredSongs() {
+    const input = (document.getElementById("search")?.value || "").toLowerCase();
+    if (!input) return songs;
+    return songs.filter((song) =>
+        song.title.toLowerCase().includes(input) ||
+        song.artist.toLowerCase().includes(input)
     );
 }
 
 function searchSongs() {
-    const filtered = getVisibleSongs();
+    const filtered = getFilteredSongs();
     displaySongs(filtered);
     updateSongCount(filtered.length);
 }
 
 function sortSongs(type) {
     songs.sort((a, b) => {
-        const av = (a[type] || "").toLowerCase();
-        const bv = (b[type] || "").toLowerCase();
-        return av.localeCompare(bv) * sortDirection;
+        const A = (a[type] || "").toLowerCase();
+        const B = (b[type] || "").toLowerCase();
+        if (A < B) return -1 * sortDirection;
+        if (A > B) return 1 * sortDirection;
+        return 0;
     });
     sortDirection *= -1;
     searchSongs();
 }
 
-function updateSongCount(count) {
-    const el = document.getElementById("song-count");
-    if (!el) return;
-    const label = SOURCE_NAMES[currentTab] || "All Sources";
-    el.textContent = `${count} song${count === 1 ? "" : "s"} (${label})`;
+async function switchTab(tab, button) {
+    document.querySelectorAll(".tabs .tab").forEach((btn) => btn.classList.remove("active"));
+    if (button) button.classList.add("active");
+    await loadSongs(tab);
 }
-
-function clearRandomHighlight() {
-    if (lastRandomCard) {
-        lastRandomCard.style.boxShadow = "";
-        lastRandomCard = null;
-    }
-}
-
-function pickRandomSong() {
-    const visible = getVisibleSongs();
-    if (!visible.length) return;
-
-    clearRandomHighlight();
-    const pick = visible[Math.floor(Math.random() * visible.length)];
-    openSongInfo(pick);
-
-    if (pick._cardEl) {
-        pick._cardEl.style.boxShadow = "0 0 0 3px #e83382";
-        lastRandomCard = pick._cardEl;
-        pick._cardEl.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-}
-
-function displaySongs(list) {
-    const container = document.getElementById("songs") || document.getElementById("song-list");
-    if (!container) return;
-
-    container.innerHTML = "";
-    lastRandomCard = null;
-
-    for (const song of list) {
-        const card = document.createElement("div");
-        card.className = "song-card";
-
-        const genreClass = normalizeGenreClass(song.genre);
-        const coverSrc = song.cover ? escapeHtml(song.cover) : "";
-        const coverHtml = coverSrc
-            ? `<img class="cover" src="${coverSrc}" alt="${escapeHtml(song.title)}" loading="lazy">`
-            : `<div class="cover cover-placeholder"></div>`;
-
-        card.innerHTML = `
-            ${coverHtml}
-            <div class="meta">
-                <div class="title">${escapeHtml(song.title)}</div>
-                <div class="artist">${escapeHtml(song.artist)}</div>
-                <div class="tags">
-                    <span class="source-tag">${escapeHtml(SOURCE_NAMES[song.source] || song.source)}</span>
-                    ${song.genre ? `<span class="genre-tag ${escapeHtml(genreClass)}">${escapeHtml(song.genre)}</span>` : ""}
-                </div>
-            </div>
-        `;
-
-        const img = card.querySelector("img.cover");
-        if (img) {
-            img.addEventListener("error", () => {
-                img.style.display = "none";
-            });
-        }
-
-        card.addEventListener("click", () => openSongInfo(song));
-        song._cardEl = card;
-        container.appendChild(card);
-    }
-}
-
-function openSongInfo(song) {
-    const modal = document.getElementById("info-modal");
-    if (!modal) return;
-
-    const setText = (id, val) => {
-        const el = document.getElementById(id);
-        if (el) el.textContent = val || "";
-    };
-
-    setText("info-title", song.title);
-    setText("info-artist", song.artist);
-    setText("info-album", song.album);
-    setText("info-genre", song.genre);
-    setText("info-year", song.year);
-    setText("info-source", SOURCE_NAMES[song.source] || song.source);
-    setText("info-file", song.file);
-
-    // Intentionally left raw/unmodified per your request
-    const charterEl = document.getElementById("info-charter");
-    if (charterEl) {
-        charterEl.innerHTML = song.charter || "";
-    }
-
-    const coverEl = document.getElementById("info-cover");
-    if (coverEl) {
-        coverEl.src = song.cover || "";
-        coverEl.style.display = song.cover ? "" : "none";
-    }
-
-    modal.classList.add("open");
-    modal.style.display = "block";
-}
-
-function closeSongInfo() {
-    const modal = document.getElementById("info-modal");
-    if (!modal) return;
-    modal.classList.remove("open");
-    modal.style.display = "none";
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll(".tabs [data-tab]").forEach((btn) => {
-        btn.addEventListener("click", () => loadTab(btn.dataset.tab));
-    });
-
-    const searchInput = document.getElementById("search");
-    if (searchInput) {
-        searchInput.addEventListener("input", searchSongs);
-    }
-
-    const randomBtn = document.getElementById("random-song");
-    if (randomBtn) {
-        randomBtn.addEventListener("click", pickRandomSong);
-    }
-
-    document.querySelectorAll("[data-sort]").forEach((btn) => {
-        btn.addEventListener("click", () => sortSongs(btn.dataset.sort));
-    });
-
-    const closeBtn = document.getElementById("close-info");
-    if (closeBtn) {
-        closeBtn.addEventListener("click", closeSongInfo);
-    }
-
-    const initialTab = document.querySelector(".tabs [data-tab].active")?.dataset.tab || "all";
-    loadTab(initialTab);
-});
