@@ -512,7 +512,20 @@ function updateInboxBadge(count) {
 }
 
 function formatUpdateTitle(filename) {
-    return filename.replace(/\.txt$/i, "").replace(/_/g, " ").replace(/-/g, " ");
+    const clean = filename.replace(/\.txt$/i, "");
+    const match = clean.match(/^(\d{4}-\d{2}-\d{2})[-_\s]+(.+)$/);
+
+    if (match) {
+        const dateStr = formatReleaseDate(match[1]);
+        const titleStr = match[2]
+            .replace(/[-_]+/g, " ")
+            .replace(/\b\w/g, (c) => c.toUpperCase());
+        return `${dateStr} — ${titleStr}`;
+    }
+
+    return clean
+        .replace(/[-_]+/g, " ")
+        .replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
 async function checkInboxUpdates() {
