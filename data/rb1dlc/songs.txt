@@ -2060,7 +2060,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hitch a Ride
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2089,7 +2089,7 @@ Diff_Real_Keys = -1
 [song]
 Name = More Than a Feeling
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2118,7 +2118,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Peace of Mind
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2147,7 +2147,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rock and Roll Band
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2176,7 +2176,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Smokin'
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2205,7 +2205,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Something About You
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
