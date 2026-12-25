@@ -16,6 +16,8 @@ Playlist = Rock Band
 Playlist_Track = 1
 Master = True
 Icon = rb1
+Harm = 1
+Download = MISSING
 
 Diff_Band = 0
 Diff_Guitar = 1
@@ -45,6 +47,8 @@ Playlist = Rock Band
 Playlist_Track = 2
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1H-bKz3WKqgO0x5bPsjiYdXRifAutZzxv
 
 Diff_Band = 0
 Diff_Guitar = 0
@@ -74,6 +78,8 @@ Playlist = Rock Band
 Playlist_Track = 3
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1_-w2pAGVAwRUNKYoAga7XlQx2a9FIBja
 
 Diff_Band = 0
 Diff_Guitar = 1
@@ -103,6 +109,8 @@ Playlist = Rock Band
 Playlist_Track = 4
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1-UEyaEapggD0RRQx43uT-ZEJc8tS_cq0
 
 Diff_Band = 0
 Diff_Guitar = 0
@@ -132,6 +140,8 @@ Playlist = Rock Band
 Playlist_Track = 5
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1PHvoZrIveq4t9FsilRlYYngjMwr-KuNE
 
 Diff_Band = 0
 Diff_Guitar = 0
@@ -161,6 +171,8 @@ Playlist = Rock Band
 Playlist_Track = 6
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1xo3KuoMGPKYy7-TEUXZLoChjbp8mHsb9
 
 Diff_Band = 0
 Diff_Guitar = 1
@@ -190,6 +202,8 @@ Playlist = Rock Band
 Playlist_Track = 7
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1eVnvsg9DdjKcMV8MKWIa_GOmtXuqhp4V
 
 Diff_Band = 0
 Diff_Guitar = 2
@@ -219,6 +233,8 @@ Playlist = Rock Band
 Playlist_Track = 8
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=19xHKzH319qtOl7gl2XoXE12cDnpJOVRe
 
 Diff_Band = 0
 Diff_Guitar = 1
@@ -248,6 +264,8 @@ Playlist = Rock Band
 Playlist_Track = 9
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1k789VcGJltvIT6K8XuQEr4TPlE-uOIj-
 
 Diff_Band = 0
 Diff_Guitar = 0
@@ -277,6 +295,8 @@ Playlist = Rock Band
 Playlist_Track = 10
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1xdkEZNPnualcfL6zkcl3HIpx_gcir4Ki
 
 Diff_Band = 1
 Diff_Guitar = 0
@@ -306,6 +326,8 @@ Playlist = Rock Band
 Playlist_Track = 11
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=18eXCsSPUjZHk31fFrALqeTh3UlGq_9Dz
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -335,6 +357,8 @@ Playlist = Rock Band
 Playlist_Track = 12
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1HRWHHnRZaM_RBudu-DFBYrlXnHACzn5h
 
 Diff_Band = 1
 Diff_Guitar = 3
@@ -364,6 +388,8 @@ Playlist = Rock Band
 Playlist_Track = 13
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1nfxdXPpsIHxy8iNdwhNwtoXpKlz4Lyem
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -393,6 +419,8 @@ Playlist = Rock Band
 Playlist_Track = 14
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1EvJaZ5-eAefv_ak6KC0m83lERKEI5qEY
 
 Diff_Band = 1
 Diff_Guitar = 0
@@ -422,6 +450,8 @@ Playlist = Rock Band
 Playlist_Track = 15
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=19NvbbS_Ga1UCBDB2lgApMzsZInTfmW0Z
 
 Diff_Band = 1
 Diff_Guitar = 2
@@ -451,6 +481,8 @@ Playlist = Rock Band
 Playlist_Track = 16
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1irENK0b1HE66AS0M5VYurQn-m2k_5gJw
 
 Diff_Band = 1
 Diff_Guitar = 2
@@ -480,6 +512,8 @@ Playlist = Rock Band
 Playlist_Track = 17
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=19j5IRexy9AuugqxjuTSMNn9ditN63c2p
 
 Diff_Band = 1
 Diff_Guitar = 0
@@ -509,6 +543,8 @@ Playlist = Rock Band
 Playlist_Track = 18
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1Q8t18II-zyIrx6ldfuv2vdlFNLKfg8lu
 
 Diff_Band = 1
 Diff_Guitar = 2
@@ -538,6 +574,8 @@ Playlist = Rock Band
 Playlist_Track = 19
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1am1p1AYY_rhDS1swxTe47eY-JUjwFJA4
 
 Diff_Band = 1
 Diff_Guitar = 3
@@ -567,6 +605,8 @@ Playlist = Rock Band
 Playlist_Track = 20
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1K3bCj39T_ykoQOVkGw_5bBmDWx5S2P15
 
 Diff_Band = 1
 Diff_Guitar = 2
@@ -596,6 +636,8 @@ Playlist = Rock Band
 Playlist_Track = 21
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1kn5ljTR4BnXstDfpGQmmjlplvplH9WVe
 
 Diff_Band = 2
 Diff_Guitar = 4
@@ -625,6 +667,8 @@ Playlist = Rock Band
 Playlist_Track = 22
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=11mkVeNs2pafjYAhRyssCXrP7-xhy__a3
 
 Diff_Band = 2
 Diff_Guitar = 1
@@ -654,6 +698,8 @@ Playlist = Rock Band
 Playlist_Track = 23
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1S_RoTVik599N7pnvhx6_X9DFn0ka8IVL
 
 Diff_Band = 2
 Diff_Guitar = 2
@@ -683,6 +729,8 @@ Playlist = Rock Band
 Playlist_Track = 24
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1kA8Q76M38iOdnlz-wF9sGIFlXFmbXQ1v
 
 Diff_Band = 2
 Diff_Guitar = 3
@@ -712,6 +760,8 @@ Playlist = Rock Band
 Playlist_Track = 25
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1Aokf-rQbI0WSxxVvPdpxNs73SCWbh-O3
 
 Diff_Band = 2
 Diff_Guitar = 1
@@ -741,6 +791,8 @@ Playlist = Rock Band
 Playlist_Track = 26
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1s92-YiETxeKfqB88OfE2iogmVJ-gcrE8
 
 Diff_Band = 2
 Diff_Guitar = 3
@@ -770,6 +822,8 @@ Playlist = Rock Band
 Playlist_Track = 27
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=18IfKezQJDqgdtq7PZjYurWkychqvghR7
 
 Diff_Band = 2
 Diff_Guitar = 1
@@ -799,6 +853,8 @@ Playlist = Rock Band
 Playlist_Track = 28
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=19DWTZmYqfJM1b78SROMzQ55Lbd_c7qdT
 
 Diff_Band = 2
 Diff_Guitar = 3
@@ -828,6 +884,8 @@ Playlist = Rock Band
 Playlist_Track = 29
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1-hhu91Yy_ti3k5SMPkU1-UIowKIWN3WG
 
 Diff_Band = 2
 Diff_Guitar = 3
@@ -857,6 +915,8 @@ Playlist = Rock Band
 Playlist_Track = 30
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1DbpRVpEAcCVbhK1THeC_YDeS6O7SYfvT
 
 Diff_Band = 3
 Diff_Guitar = 4
@@ -886,6 +946,8 @@ Playlist = Rock Band
 Playlist_Track = 31
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1Sl8hKW-TEx4bv62ZUbEUx6M2ErLr8PB2
 
 Diff_Band = 3
 Diff_Guitar = 4
@@ -915,6 +977,8 @@ Playlist = Rock Band
 Playlist_Track = 32
 Master = False
 Icon = rb1
+Harm = 1
+Download = MISSING
 
 Diff_Band = 3
 Diff_Guitar = 5
@@ -944,6 +1008,8 @@ Playlist = Rock Band
 Playlist_Track = 33
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1ghir3ycBg9OZmphtAqKkRpQzjQ31VjhA
 
 Diff_Band = 3
 Diff_Guitar = 3
@@ -973,6 +1039,8 @@ Playlist = Rock Band
 Playlist_Track = 34
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1DQvEAJvpe9IBN9pCjEyhOo3owxSYcV8n
 
 Diff_Band = 3
 Diff_Guitar = 6
@@ -1002,6 +1070,8 @@ Playlist = Rock Band
 Playlist_Track = 35
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1xiUkuy030f3fLB_hnguLtoxD4xuAc0G0
 
 Diff_Band = 3
 Diff_Guitar = 4
@@ -1031,6 +1101,8 @@ Playlist = Rock Band
 Playlist_Track = 36
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1bWd7oPNq3neTWVirpP0MxE4LtfKrLnXC
 
 Diff_Band = 3
 Diff_Guitar = 4
@@ -1060,6 +1132,8 @@ Playlist = Rock Band
 Playlist_Track = 37
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1h1cfD7Mx66yIFSPi584obhBcuXtPswRr
 
 Diff_Band = 3
 Diff_Guitar = 5
@@ -1089,6 +1163,8 @@ Playlist = Rock Band
 Playlist_Track = 38
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=18oDb4WL9YU8B1PYdnmevy5eFc9bTmmLr
 
 Diff_Band = 4
 Diff_Guitar = 5
@@ -1118,6 +1194,8 @@ Playlist = Rock Band
 Playlist_Track = 39
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1kDqlyGmr0e_grRvIQD7gjkNGcwhTi4iB
 
 Diff_Band = 4
 Diff_Guitar = 2
@@ -1147,6 +1225,8 @@ Playlist = Rock Band
 Playlist_Track = 40
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1Cms5Ka9nT4ycnZMEX0BvW-eSX9xAuEm2
 
 Diff_Band = 4
 Diff_Guitar = 3
@@ -1176,6 +1256,8 @@ Playlist = Rock Band
 Playlist_Track = 41
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1QuHvK_0pbMPGKiMS_M06iAEwVZmWJZEt
 
 Diff_Band = 4
 Diff_Guitar = 3
@@ -1205,6 +1287,8 @@ Playlist = Rock Band
 Playlist_Track = 42
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1dNCA4vk642DyYRF7IBjvKSQ-AvhGMaRf
 
 Diff_Band = 4
 Diff_Guitar = 3
@@ -1234,6 +1318,8 @@ Playlist = Rock Band
 Playlist_Track = 43
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1VljPM4UnESG57xHgnDHmnF016fAWQmxg
 
 Diff_Band = 4
 Diff_Guitar = 3
@@ -1263,6 +1349,8 @@ Playlist = Rock Band
 Playlist_Track = 44
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=17fKOdIFegyFwRwgXaDBBwsdxB6qK0EIl
 
 Diff_Band = 4
 Diff_Guitar = 3
@@ -1292,6 +1380,8 @@ Playlist = Rock Band
 Playlist_Track = 45
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1AH3CubWmcbLKZ7d6k645uIMm79yPxsRN
 
 Diff_Band = 4
 Diff_Guitar = 2
@@ -1321,6 +1411,8 @@ Playlist = Rock Band
 Playlist_Track = 46
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1iI2J5ZgiDNu4SYeLVeTQ_G2Fjm4jMrhh
 
 Diff_Band = 4
 Diff_Guitar = 4
@@ -1350,6 +1442,8 @@ Playlist = Rock Band
 Playlist_Track = 47
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1HPEmSDO-eaCi1G765LcTa3z0xD8hO4UP
 
 Diff_Band = 4
 Diff_Guitar = 2
@@ -1379,6 +1473,8 @@ Playlist = Rock Band
 Playlist_Track = 48
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1tPE5lQOZCD_SI4PjSvsl-nyu3l8mFVfA
 
 Diff_Band = 4
 Diff_Guitar = 5
@@ -1408,6 +1504,8 @@ Playlist = Rock Band
 Playlist_Track = 49
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1J5kipESfqGXh0GedMhvmOYfuvZVl8_Y5
 
 Diff_Band = 5
 Diff_Guitar = 4
@@ -1437,6 +1535,8 @@ Playlist = Rock Band
 Playlist_Track = 50
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1tJlKr6EXYoC-lHxw8JHLknBNDZQ_CDgl
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -1466,6 +1566,8 @@ Playlist = Rock Band
 Playlist_Track = 51
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1p2v-y1R9_R8XQh9SutAnSKDtgtnoxGso
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -1495,6 +1597,8 @@ Playlist = Rock Band
 Playlist_Track = 52
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1BRcv70_roHSfwcaes9ru3hOl8H5lInaQ
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -1524,6 +1628,8 @@ Playlist = Rock Band
 Playlist_Track = 53
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1XSkINM3B4RupHhVOhRGdYlbMDoe9iTmD
 
 Diff_Band = 5
 Diff_Guitar = 6
@@ -1553,6 +1659,8 @@ Playlist = Rock Band
 Playlist_Track = 54
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=11EYSeX2wQXXNe_v9zcbl4NGnxEJztcLN
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -1582,6 +1690,8 @@ Playlist = Rock Band
 Playlist_Track = 55
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1JRWMBuK483u5KeP0UCD_AtmaCYG3pqvm
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -1611,6 +1721,8 @@ Playlist = Rock Band
 Playlist_Track = 56
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1dY1WzOIp7cCo2Z8DgSd_VZ-NFnoJEjiW
 
 Diff_Band = 6
 Diff_Guitar = 5
@@ -1640,6 +1752,8 @@ Playlist = Rock Band
 Playlist_Track = 57
 Master = True
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1SzxYtyrhUjOLGyAZoTLudZla7ixXVEwj
 
 Diff_Band = 6
 Diff_Guitar = 4
@@ -1669,6 +1783,8 @@ Playlist = Rock Band
 Playlist_Track = 58
 Master = False
 Icon = rb1
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1vNoUWYhf4eYwZMHzAGFdJy29f7EuDscW
 
 Diff_Band = 6
 Diff_Guitar = 6
@@ -1679,4 +1795,3 @@ Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
 Diff_Real_Keys = -1
----
