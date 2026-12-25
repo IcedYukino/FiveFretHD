@@ -114,6 +114,10 @@ body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/b
 .inbox-list li.unread{color:#fff;font-weight:bold;border-left-color:#0aa3ff;background:rgba(10,163,255,0.08);}
 .inbox-list li.inbox-empty{cursor:default;color:#777;text-align:center;}
 .inbox-list li.inbox-empty:hover{background:none;color:#777;}
+.inbox-list li{display:flex;flex-direction:column;gap:2px;}
+.inbox-list li .inbox-item-title{display:block;font-size:14px;}
+.inbox-list li .inbox-item-date{display:block;font-size:11px;color:#888;font-weight:normal;}
+.inbox-list li.active .inbox-item-date{color:#9ecbe8;}
 .inbox-viewer{flex:1;padding:24px 28px;overflow-y:auto;}
 #inbox-msg-title{margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid #2a2a2a;font-size:22px;color:#fff;}
 #inbox-msg-body{white-space:pre-wrap;font-family:Arial,sans-serif;font-size:15px;line-height:1.6;color:#ddd;margin:0;}
