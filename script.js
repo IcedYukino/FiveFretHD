@@ -2,6 +2,12 @@ let allSongsCache = null;
 let songs = [];
 let sortDirection = 1;
 
+const GITHUB_USER = "IcedYukino";
+const GITHUB_REPO = "FiveFretHD";
+const UPDATES_FOLDER = "updates";
+const INBOX_STORAGE_KEY = "ffhd_seen_updates";
+let inboxFiles = [];
+
 const DATA_SUBFOLDERS = [
     "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
     "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
@@ -87,6 +93,7 @@ function applyCoverFallback(imgEl) {
 window.addEventListener("DOMContentLoaded", async () => {
     setupControls();
     await loadSongs("all");
+    checkInboxUpdates();
 });
 
 function formatReleaseDate(date) {
@@ -418,6 +425,16 @@ function setupControls() {
             if (dropdown) dropdown.classList.add("open");
         });
     }
+
+    const markAllBtn = document.getElementById("mark-all-read");
+    if (markAllBtn) {
+        markAllBtn.addEventListener("click", () => {
+            const allNames = inboxFiles.map((f) => f.name);
+            localStorage.setItem(INBOX_STORAGE_KEY, JSON.stringify(allNames));
+            updateInboxBadge(0);
+            renderInboxList(allNames);
+        });
+    }
 }
 
 function searchSongs() {
@@ -445,5 +462,132 @@ function sortSongs(type) {
 async function switchTab(tab, button) {
     document.querySelectorAll(".tabs .tab").forEach((btn) => btn.classList.remove("active"));
     if (button) button.classList.add("active");
+
+    const grid = document.getElementById("song-grid");
+    const inboxView = document.getElementById("inbox-view");
+    const counter = document.getElementById("song-count");
+
+    if (tab === "inbox") {
+        if (grid) grid.classList.add("hidden");
+        if (inboxView) inboxView.classList.remove("hidden");
+        if (counter) counter.innerText = `${inboxFiles.length} updates`;
+        await checkInboxUpdates();
+        return;
+    }
+
+    if (inboxView) inboxView.classList.add("hidden");
+    if (grid) grid.classList.remove("hidden");
     await loadSongs(tab);
+}
+
+/* ---------- Inbox / GitHub Updates ---------- */
+
+function getSeenUpdates() {
+    try {
+        return JSON.parse(localStorage.getItem(INBOX_STORAGE_KEY) || "[]");
+    } catch {
+        return [];
+    }
+}
+
+function markUpdateSeen(filename) {
+    const seen = getSeenUpdates();
+    if (!seen.includes(filename)) {
+        seen.push(filename);
+        localStorage.setItem(INBOX_STORAGE_KEY, JSON.stringify(seen));
+    }
+    const unreadCount = inboxFiles.filter((f) => !seen.includes(f.name)).length;
+    updateInboxBadge(unreadCount);
+}
+
+function updateInboxBadge(count) {
+    const badge = document.getElementById("inbox-badge");
+    if (!badge) return;
+    if (count > 0) {
+        badge.innerText = count > 99 ? "99+" : count;
+        badge.classList.remove("hidden");
+    } else {
+        badge.classList.add("hidden");
+    }
+}
+
+function formatUpdateTitle(filename) {
+    return filename.replace(/\.txt$/i, "").replace(/_/g, " ").replace(/-/g, " ");
+}
+
+async function checkInboxUpdates() {
+    const apiUrl = `https://api.github.com/repos/${GITHUB_USER}/${GITHUB_REPO}/contents/${UPDATES_FOLDER}`;
+    try {
+        const res = await fetch(apiUrl);
+        if (!res.ok) {
+            renderInboxEmpty("No updates folder found yet.");
+            return;
+        }
+        const files = await res.json();
+        if (!Array.isArray(files)) return;
+
+        inboxFiles = files
+            .filter((file) => file.type === "file" && file.name.toLowerCase().endsWith(".txt"))
+            .sort((a, b) => b.name.localeCompare(a.name));
+
+        const seen = getSeenUpdates();
+        const unreadCount = inboxFiles.filter((f) => !seen.includes(f.name)).length;
+        updateInboxBadge(unreadCount);
+        renderInboxList(seen);
+
+        const inboxTab = document.getElementById("inbox-tab");
+        const counter = document.getElementById("song-count");
+        if (inboxTab && inboxTab.classList.contains("active") && counter) {
+            counter.innerText = `${inboxFiles.length} updates`;
+        }
+    } catch (err) {
+        console.warn("Error checking Inbox updates:", err);
+    }
+}
+
+function renderInboxEmpty(message) {
+    const list = document.getElementById("inbox-list");
+    if (list) list.innerHTML = `<li class="inbox-empty">${message}</li>`;
+}
+
+function renderInboxList(seen) {
+    const list = document.getElementById("inbox-list");
+    if (!list) return;
+
+    if (inboxFiles.length === 0) {
+        renderInboxEmpty("No updates yet.");
+        return;
+    }
+
+    list.innerHTML = "";
+    inboxFiles.forEach((file) => {
+        const li = document.createElement("li");
+        li.innerText = formatUpdateTitle(file.name);
+        if (!seen.includes(file.name)) li.classList.add("unread");
+
+        li.addEventListener("click", () => {
+            document.querySelectorAll("#inbox-list li").forEach((el) => el.classList.remove("active"));
+            li.classList.add("active");
+            li.classList.remove("unread");
+            loadInboxMessage(file);
+        });
+
+        list.appendChild(li);
+    });
+}
+
+async function loadInboxMessage(file) {
+    const titleEl = document.getElementById("inbox-msg-title");
+    const bodyEl = document.getElementById("inbox-msg-body");
+    if (titleEl) titleEl.innerText = formatUpdateTitle(file.name);
+    if (bodyEl) bodyEl.innerText = "Loading...";
+
+    try {
+        const res = await fetch(file.download_url);
+        const text = await res.text();
+        if (bodyEl) bodyEl.innerText = text;
+        markUpdateSeen(file.name);
+    } catch (err) {
+        if (bodyEl) bodyEl.innerText = "Error loading update.";
+    }
 }
