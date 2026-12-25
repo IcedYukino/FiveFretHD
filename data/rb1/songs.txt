@@ -17,7 +17,7 @@ Playlist_Track = 1
 Master = True
 Icon = rb1
 Harm = 1
-Download = MISSING
+Download = https://drive.google.com/uc?export=download&id=1Y4yxmcYbVNyX_0-RgXp4fDZ-wCN4lOIc
 
 Diff_Band = 0
 Diff_Guitar = 1
@@ -978,7 +978,7 @@ Playlist_Track = 32
 Master = False
 Icon = rb1
 Harm = 1
-Download = MISSING
+Download = https://drive.google.com/uc?export=download&id=1zzaq9McpXm7_AXMehjJrZpw_FNv7Xt20
 
 Diff_Band = 3
 Diff_Guitar = 5
