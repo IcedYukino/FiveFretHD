@@ -1,6 +1,7 @@
 let allSongsCache = null;
 let songs = [];
 let sortDirection = 1;
+let lastSortType = null;
 
 const GITHUB_USER = "IcedYukino";
 const GITHUB_REPO = "FiveFretHD";
@@ -211,6 +212,7 @@ async function loadSongs(tab, forceRefresh = false) {
         }
 
         sortDirection = 1;
+        lastSortType = null;
         songs.sort((a, b) => a.title.localeCompare(b.title));
         displaySongs(songs);
         updateSongCount(songs.length);
@@ -456,6 +458,11 @@ function getDecadeValue(song) {
 }
 
 function sortSongs(type) {
+    if (lastSortType !== type) {
+        sortDirection = 1;
+        lastSortType = type;
+    }
+
     songs.sort((a, b) => {
         let cmp = 0;
 
@@ -648,3 +655,4 @@ async function loadInboxMessage(file) {
         if (bodyEl) bodyEl.innerText = "Error loading update.";
     }
 }
+```[cite: 10]
