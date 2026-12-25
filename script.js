@@ -7,6 +7,7 @@ const GITHUB_REPO = "FiveFretHD";
 const UPDATES_FOLDER = "updates";
 const INBOX_STORAGE_KEY = "ffhd_seen_updates";
 let inboxFiles = [];
+let activeInboxFilename = null;
 
 const DATA_SUBFOLDERS = [
     "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
@@ -511,21 +512,28 @@ function updateInboxBadge(count) {
     }
 }
 
-function formatUpdateTitle(filename) {
+function parseUpdateFilename(filename) {
     const clean = filename.replace(/\.txt$/i, "");
     const match = clean.match(/^(\d{4}-\d{2}-\d{2})[-_\s]+(.+)$/);
 
     if (match) {
-        const dateStr = formatReleaseDate(match[1]);
-        const titleStr = match[2]
-            .replace(/[-_]+/g, " ")
-            .replace(/\b\w/g, (c) => c.toUpperCase());
-        return `${dateStr} — ${titleStr}`;
+        return {
+            date: formatReleaseDate(match[1]),
+            title: match[2]
+                .replace(/[-_]+/g, " ")
+                .replace(/\b\w/g, (c) => c.toUpperCase())
+        };
     }
 
-    return clean
-        .replace(/[-_]+/g, " ")
-        .replace(/\b\w/g, (c) => c.toUpperCase());
+    return {
+        date: "",
+        title: clean.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
+    };
+}
+
+function formatUpdateTitle(filename) {
+    const parsed = parseUpdateFilename(filename);
+    return parsed.date ? `${parsed.title} — ${parsed.date}` : parsed.title;
 }
 
 async function checkInboxUpdates() {
@@ -574,11 +582,25 @@ function renderInboxList(seen) {
 
     list.innerHTML = "";
     inboxFiles.forEach((file) => {
+        const { title, date } = parseUpdateFilename(file.name);
         const li = document.createElement("li");
-        li.innerText = formatUpdateTitle(file.name);
+        if (file.name === activeInboxFilename) li.classList.add("active");
         if (!seen.includes(file.name)) li.classList.add("unread");
 
+        const titleSpan = document.createElement("span");
+        titleSpan.className = "inbox-item-title";
+        titleSpan.innerText = title;
+        li.appendChild(titleSpan);
+
+        if (date) {
+            const dateSpan = document.createElement("span");
+            dateSpan.className = "inbox-item-date";
+            dateSpan.innerText = date;
+            li.appendChild(dateSpan);
+        }
+
         li.addEventListener("click", () => {
+            activeInboxFilename = file.name;
             document.querySelectorAll("#inbox-list li").forEach((el) => el.classList.remove("active"));
             li.classList.add("active");
             li.classList.remove("unread");
