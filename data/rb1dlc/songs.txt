@@ -81,8 +81,8 @@ Diff_Bass =
 Diff_Drums =
 Diff_Vocals =
 Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
+Diff_Real_Guitar = 4
+Diff_Real_Bass = 2
 Diff_Real_Keys = -1
 ---
 [song]
@@ -110,8 +110,8 @@ Diff_Bass =
 Diff_Drums =
 Diff_Vocals =
 Diff_Keys = -1
-Diff_Real_Guitar = -1
-Diff_Real_Bass = -1
+Diff_Real_Guitar = 5
+Diff_Real_Bass = 6
 Diff_Real_Keys = -1
 ---
 [song]
