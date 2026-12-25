@@ -448,14 +448,36 @@ function searchSongs() {
     updateSongCount(filtered.length);
 }
 
+function getDecadeValue(song) {
+    const match = String(song.year || "").match(/\d{4}/);
+    if (!match) return -1;
+    const year = parseInt(match[0], 10);
+    return Math.floor(year / 10) * 10;
+}
+
 function sortSongs(type) {
     songs.sort((a, b) => {
-        const A = (a[type] || "").toLowerCase();
-        const B = (b[type] || "").toLowerCase();
-        if (A < B) return -1 * sortDirection;
-        if (A > B) return 1 * sortDirection;
-        return 0;
+        let cmp = 0;
+
+        if (type === "decade") {
+            const decA = getDecadeValue(a);
+            const decB = getDecadeValue(b);
+            if (decA !== decB) {
+                cmp = decA - decB;
+            } else {
+                cmp = (a.title || "").localeCompare(b.title || "", undefined, { sensitivity: "base" });
+            }
+        } else {
+            const A = (a[type] || "").toLowerCase();
+            const B = (b[type] || "").toLowerCase();
+            if (A < B) cmp = -1;
+            else if (A > B) cmp = 1;
+            else cmp = (a.title || "").localeCompare(b.title || "", undefined, { sensitivity: "base" });
+        }
+
+        return cmp * sortDirection;
     });
+
     displaySongs(songs);
     sortDirection *= -1;
 }
