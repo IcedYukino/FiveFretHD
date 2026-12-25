@@ -41,6 +41,7 @@
 <button class="tab" type="button" data-tab="rb4dlc"><img src="assets/rb4dlc.png" alt="Rock Band 4 DLC"></button>
 <button class="tab" type="button" data-tab="rbr"><img src="assets/rbr.png" alt="Rock Band Rivals"></button>
 <button class="tab" type="button" data-tab="fnfestival"><img src="assets/fnfestival.png" alt="Fortnite Festival"></button>
+<button id="updateTab" class="tab update-tab" type="button" aria-label="Updates">Update<span class="update-bang">!</span></button>
 </div>
 </div>
 <div class="header-right">
@@ -88,6 +89,679 @@
 </div>
 </div>
 </div>
+<div id="update-overlay" class="song-info-overlay" aria-hidden="true">
+<div class="update-modal" role="dialog" aria-modal="true" aria-labelledby="update-title">
+<button id="close-update" class="close-info" type="button" aria-label="Close updates">✕</button>
+<h2 id="update-title" class="update-title">Update!</h2>
+<div id="update-status" class="update-status"></div>
+<pre id="update-body" class="update-body">Loading update notes...</pre>
+</div>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
+```[cite: 1]
+
+### `styles.css`
+
+```css
+body{font-family:Arial,sans-serif;color:#ffffff;background:#212121 url('assets/background.png') no-repeat center center fixed;background-size:cover;margin:0;text-align:center;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:20px 40px;}
+.header-left{display:flex;align-items:center;gap:15px;}
+.subtitle{margin:0;font-size:13px;color:#bbb;}
+.header-center{display:flex;align-items:center;gap:12px;flex:1;justify-content:center;}
+.header-right{font-size:14px;color:#ddd;}
+.logo{height:60px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(255,255,255,0.25));}
+#search{padding:12px 16px;width:340px;border:none;border-radius:6px;background:#1c1c1c;color:white;font-size:14px;}
+.header button{background:#222;border:none;color:white;padding:10px 18px;cursor:pointer;border-radius:6px;font-weight:bold;transition:.2s;}
+.header button:hover{background:#333;}
+.tabs{display:flex;gap:10px;}
+.tab{background:#222;border:none;color:white;padding:4px;cursor:pointer;border-radius:6px;font-weight:bold;transition:.2s;display:flex;align-items:center;justify-content:center;}
+.tab:hover{background:#333;}
+.tab.active{background:#0aa3ff;}
+.header .tabs .tab{padding:4px;}
+.tabs .tab img{height:28px;width:auto;display:block;}
+.header .tabs .update-tab{padding:6px 12px;font-size:13px;gap:5px;white-space:nowrap;}
+.update-bang{color:#facc15;font-weight:900;font-size:15px;line-height:1;text-shadow:0 0 8px rgba(250,204,21,0.65);display:none;}
+.update-tab.has-update .update-bang{display:inline-block;}
+.update-modal{background:#1a1a1a;border-radius:14px;width:640px;max-width:92%;max-height:80vh;padding:24px 28px;position:relative;text-align:left;display:flex;flex-direction:column;gap:12px;box-shadow:0 0 40px rgba(0,0,0,0.85);}
+.update-title{margin:0;font-size:24px;}
+.update-status{font-size:12px;color:#facc15;min-height:16px;}
+.update-body{margin:0;padding:14px 16px;background:#141414;border:1px solid #2e2e2e;border-radius:8px;color:#e5e5e5;font-family:Consolas,Monaco,monospace;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-y:auto;}
+#song-count{margin-left:auto;color:white;}
+.song-grid{display:grid;grid-template-columns:repeat(auto-fill,200px);justify-content:center;gap:25px;padding:40px;}
+.song{background:#1a1a1a;padding:15px;border-radius:10px;transition:transform .25s ease,box-shadow .25s ease;cursor:pointer;display:flex;flex-direction:column;align-items:center;position:relative;overflow:hidden;contain:layout style paint;}
+.song:hover{transform:scale(1.05);box-shadow:0 0 15px #0aa3ff;}
+.song-download{color:white;text-decoration:none;font-weight:bold;}
+.song-download:visited{color:white;}
+.song-download:hover{color:#0aa3ff;}
+.cover-container{position:relative;width:100%;overflow:hidden;border-radius:6px;}
+.cover-container img{width:100%;display:block;border-radius:6px;}
+.cover-tag{position:absolute;bottom:12px;right:-48px;width:140px;height:24px;background:#e5e5e5;color:#111;font-size:11px;font-weight:bold;letter-spacing:2px;display:flex;align-items:center;justify-content:center;transform:rotate(-45deg);box-shadow:0 3px 8px rgba(0,0,0,.6);pointer-events:none;}
+.song.gh:hover,.song.gh2:hover,.song.ghwor:hover,.song.ghwordlc:hover{box-shadow:0 0 18px #ff8c00;}
+.song.rb1dlc:hover{box-shadow:0 0 18px #2b8fff;}
+.song.fnf:hover{box-shadow:0 0 18px #ff2bf3;}
+.song h3{margin:10px 0 5px;font-size:16px;}
+.song p{color:#aaa;font-size:14px;margin:2px 0;}
+.genre-row{display:grid;grid-template-columns:20px auto auto;align-items:center;justify-content:center;gap:8px;margin-top:6px;}
+.source-icon{width:18px;height:18px;object-fit:contain;justify-self:end;opacity:.95;}
+.source-row{display:flex;align-items:center;gap:8px;}
+.source-row .source-icon{width:20px;height:20px;}
+.harmonix-charter{color:#0078ff;font-weight:600;}
+.song-rating{font-weight:bold;font-size:13px;}
+.song-rating.NR{color:#999;}
+.song-rating.FF{color:#22c55e;}
+.song-rating.SR{color:#facc15;}
+.song-rating.M{color:#e74c3c;}
+.genre-tag{display:inline-block;padding:3px 8px;border-radius:6px;font-size:12px;font-weight:600;color:white;}
+.genre-tag.rock{background:#e74c3c;}
+.genre-tag.metal{background:#9b59b6;}
+.genre-tag.alternative{background:#1abc9c;}
+.genre-tag.indierock{background:#3498db;}
+.genre-tag.classicrock{background:#e67e22;}
+.genre-tag.punk{background:#f1c40f;}
+.genre-tag.newwave{background:#2ecc71;}
+.genre-tag.grunge{background:#34495e;}
+.genre-tag.emo{background:#ff66cc;}
+.genre-tag.country{background:#d4ac0d;}
+.genre-tag.blues{background:#2980b9;}
+.genre-tag.jrock{background:#ff3366;}
+.genre-tag.prog{background:#8e44ad;}
+.genre-tag.glam{background:#ff1493;}
+.genre-tag.reggae-ska{background:#27ae60;}
+.genre-tag.hiphoprap{background:#2c3e50;}
+.genre-tag.r&bsoulfunk{background:#16a085;}
+.genre-tag.poprock{background:#ff7675;}
+.genre-tag.popdanceelectronic{background:#00cec9;}
+.genre-tag.southernrock{background:#d35400;}
+.genre-tag.numetal{background:#6c5ce7;}
+.genre-tag.classical{background:#7f8c8d;}
+.genre-tag.novelty{background:#f39c12;}
+.genre-tag.other{background:#95a5a6;}
+.difficulty-dropdown{max-height:0;overflow:hidden;transition:max-height .25s ease;margin-top:10px;border-top:1px solid #333;padding-top:10px;}
+.difficulty-dropdown.open{max-height:1000px;}
+.instrument{display:grid;grid-template-columns:34px 1fr;align-items:center;gap:12px;margin-bottom:10px;}
+.instrument-icon{width:26px;height:26px;object-fit:contain;display:block;opacity:.95;}
+.diff-row{display:flex;gap:4px;align-items:center;}
+.diff{width:18px;height:10px;background:#333;border-radius:2px;}
+.diff.filled{background:#ddd;}
+.diff.red{background:#ff2d2d !important;box-shadow:0 0 6px #ff2d2d;}
+.no-part{font-size:11px;color:#777;font-weight:bold;letter-spacing:1px;}
+.song-info-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s;z-index:9999;backdrop-filter:blur(6px);}
+.song-info-overlay.open{opacity:1;pointer-events:auto;}
+.song-info-modal{background:#1a1a1a;border-radius:14px;width:1060px;max-width:95%;padding:24px 28px;display:grid;grid-template-columns:290px 1fr 240px;gap:28px;align-items:center;box-shadow:0 0 40px rgba(0,0,0,.8);position:relative;transform:translateY(60px) scale(.95);opacity:0;transition:all .35s ease;}
+.song-info-overlay.open .song-info-modal{transform:translateY(0) scale(1);opacity:1;}
+.song-info-cover{width:290px;border-radius:12px;box-shadow:0 0 25px rgba(0,0,0,.6),0 0 40px rgba(255,255,255,.05);}
+.info-middle{text-align:left;display:flex;flex-direction:column;gap:6px;margin-left:4px;}
+.info-title{font-size:32px;font-weight:bold;line-height:1.1;}
+.info-artist{font-size:21px;color:#ddd;}
+.info-meta{display:flex;gap:10px;color:#aaa;font-size:14px;}
+.song-info-modal .difficulty-grid{margin-top:10px;display:grid;grid-template-columns:auto auto;gap:6px 14px;justify-content:start;}
+.song-info-modal .diff-box{background:#222;padding:6px 10px;border-radius:8px;display:flex;align-items:center;gap:10px;width:160px;min-height:36px;box-sizing:border-box;}
+.song-info-modal .diff-icon{width:24px;height:24px;object-fit:contain;}
+.song-info-modal .diff-row{gap:4px;}
+.song-info-modal .diff{width:18px;height:9px;border-radius:2px;}
+.song-info-modal .info-download-box{justify-content:center;text-decoration:none;color:#ffffff;background:#0aa3ff;font-size:12px;font-weight:bold;letter-spacing:.5px;cursor:pointer;transition:.2s;}
+.song-info-modal .info-download-box:hover{filter:brightness(1.1);}
+.song-info-modal .info-download-box.is-disabled{opacity:.4;pointer-events:none;background:#222;color:#888;}
+.info-right{display:flex;flex-direction:column;gap:8px;text-align:left;}
+.info-section{background:#222;padding:8px 12px;border-radius:8px;font-size:14px;}
+.info-label{font-size:11px;color:#aaa;letter-spacing:1px;margin-bottom:4px;}
+.info-value{font-weight:bold;}
+.close-info{position:absolute;top:12px;right:16px;background:none;border:none;color:white;font-size:22px;cursor:pointer;}
+.song::before{content:"";position:absolute;inset:0;z-index:0;background:#000000;border-radius:10px;}
+.song::after{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,0.35);border-radius:10px;pointer-events:none;}
+.song > *{position:relative;z-index:2;}
+footer{margin-top:40px;color:#666;padding:20px;}
+```[cite: 3]
+
+### `script.js`
+
+```javascript
+let allSongsCache = null;
+let songs = [];
+let sortDirection = 1;
+
+const DATA_SUBFOLDERS = [
+    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
+    "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
+    "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
+];
+
+const SONGS_TXT_FILENAME = "songs.txt";
+const ALBUM_ART_DIR = "./assets/album";
+const FALLBACK_COVER_URL = "./assets/album/null.png";
+
+const UPDATE_TXT_PATH = "./data/update.txt";
+const UPDATE_STORAGE_KEY = "ffhd_seen_update_hash";
+let currentUpdateHash = "";
+let currentUpdateText = "";
+
+const SOURCE_NAMES = {
+    "rb1": "Rock Band",
+    "rb1dlc": "Rock Band DLC",
+    "rb2": "Rock Band 2",
+    "rb2dlc": "Rock Band 2 DLC",
+    "acdc": "AC/DC LIVE: Rock Band",
+    "rbn1": "Rock Band Network 1.0",
+    "tbrb": "The Beatles: Rock Band",
+    "tbrbdlc": "The Beatles: Rock Band DLC",
+    "lrb": "LEGO Rock Band",
+    "rb3": "Rock Band 3",
+    "rb3dlc": "Rock Band 3 DLC",
+    "rbn2": "Rock Band Network 2.0",
+    "rbb": "Rock Band Blitz",
+    "rb4": "Rock Band 4",
+    "rb4dlc": "Rock Band 4 DLC",
+    "rbr": "Rock Band Rivals",
+    "fnfestival": "Fortnite Festival",
+    "stagetour": "Stage Tour"
+};
+
+const RATING_NAMES = {
+    "NR": "Not Rated",
+    "FF": "Family Friendly",
+    "SR": "Supervision Recommended",
+    "M": "Mature"
+};
+
+const MONTHS = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December"
+];
+
+function sanitizeArtworkPart(value) {
+    return (value || "")
+        .replace(/[\\/*?"<>|]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+}
+
+function resolveCoverUrl(entry, artist = "", album = "", title = "") {
+    const rawCover = (entry.cover || entry.artwork || "").trim();
+    if (rawCover) return rawCover;
+
+    const cleanArtist = sanitizeArtworkPart(artist);
+    const cleanAlbum = sanitizeArtworkPart(album);
+    const cleanTitle = sanitizeArtworkPart(title);
+
+    if (cleanArtist && cleanAlbum) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanAlbum}`)}.png`;
+    }
+    if (cleanArtist && cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanTitle}`)}.png`;
+    }
+    if (cleanTitle) {
+        return `${ALBUM_ART_DIR}/${encodeURIComponent(cleanTitle)}.png`;
+    }
+    return FALLBACK_COVER_URL;
+}
+
+function applyCoverFallback(imgEl) {
+    if (!imgEl) return;
+    imgEl.onerror = () => {
+        if (imgEl.dataset.fallbackApplied) return;
+        imgEl.dataset.fallbackApplied = "true";
+        imgEl.src = FALLBACK_COVER_URL;
+    };
+    if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
+        delete imgEl.dataset.fallbackApplied;
+    }
+}
+
+function hashUpdateText(text) {
+    let hash = 2166136261;
+    for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+    }
+    return (hash >>> 0).toString(16);
+}
+
+async function checkUpdateNotice() {
+    const tabBtn = document.getElementById("updateTab");
+    const bodyEl = document.getElementById("update-body");
+    const statusEl = document.getElementById("update-status");
+    if (!tabBtn) return;
+
+    try {
+        const res = await fetch(`${UPDATE_TXT_PATH}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) {
+            tabBtn.classList.remove("has-update");
+            if (bodyEl) bodyEl.textContent = "No update notes found.";
+            if (statusEl) statusEl.textContent = "";
+            return;
+        }
+
+        const rawText = (await res.text()).replace(/\r\n/g, "\n").trim();
+        currentUpdateText = rawText;
+
+        const isEmptyOrDisabled = !rawText || /^(none|no_update|off)$/i.test(rawText);
+        if (isEmptyOrDisabled) {
+            currentUpdateHash = "";
+            tabBtn.classList.remove("has-update");
+            if (bodyEl) bodyEl.textContent = "No new updates right now.";
+            if (statusEl) statusEl.textContent = "";
+            return;
+        }
+
+        currentUpdateHash = hashUpdateText(rawText);
+        const seenHash = localStorage.getItem(UPDATE_STORAGE_KEY);
+        const hasNewUpdate = seenHash !== currentUpdateHash;
+
+        tabBtn.classList.toggle("has-update", hasNewUpdate);
+        if (bodyEl) bodyEl.textContent = rawText;
+        if (statusEl) statusEl.textContent = hasNewUpdate ? "NEW UPDATE AVAILABLE" : "";
+    } catch (err) {
+        console.warn("Error checking data/update.txt", err);
+        tabBtn.classList.remove("has-update");
+    }
+}
+
+function openUpdateModal() {
+    const overlay = document.getElementById("update-overlay");
+    const bodyEl = document.getElementById("update-body");
+    const statusEl = document.getElementById("update-status");
+    const tabBtn = document.getElementById("updateTab");
+    if (!overlay) return;
+
+    if (bodyEl) {
+        bodyEl.textContent = currentUpdateText || "No update notes available.";
+    }
+
+    if (currentUpdateHash) {
+        localStorage.setItem(UPDATE_STORAGE_KEY, currentUpdateHash);
+        if (statusEl) statusEl.textContent = "Marked as read";
+    }
+    if (tabBtn) tabBtn.classList.remove("has-update");
+
+    overlay.classList.add("open");
+    overlay.setAttribute("aria-hidden", "false");
+}
+
+function closeUpdateModal() {
+    const overlay = document.getElementById("update-overlay");
+    if (!overlay) return;
+    overlay.classList.remove("open");
+    overlay.setAttribute("aria-hidden", "true");
+}
+
+window.addEventListener("DOMContentLoaded", async () => {
+    setupControls();
+    await Promise.all([loadSongs("all"), checkUpdateNotice()]);
+});
+
+function formatReleaseDate(date) {
+    if (!date) return "";
+    const parts = date.split(date.includes("/") ? "/" : "-");
+    if (parts.length !== 3) return date;
+
+    const year = parts[0];
+    const month = MONTHS[parseInt(parts[1], 10) - 1];
+    const dayNum = parseInt(parts[2], 10);
+    if (!month) return date;
+
+    let suffix = "th";
+    if (dayNum % 10 === 1 && dayNum !== 11) suffix = "st";
+    else if (dayNum % 10 === 2 && dayNum !== 12) suffix = "nd";
+    else if (dayNum % 10 === 3 && dayNum !== 13) suffix = "rd";
+
+    return `${month} ${dayNum}${suffix}, ${year}`;
+}
+
+function parseSongEntries(text) {
+    return text
+        .split(/^\s*(?:---|===)\s*$/m)
+        .map(parseIni)
+        .filter((entry) => Object.keys(entry).length > 0);
+}
+
+function parseOptionalInt(val) {
+    if (val === undefined || val === null || val === "") return undefined;
+    const n = parseInt(val, 10);
+    return Number.isNaN(n) ? undefined : n;
+}
+
+function mapRatingCode(rawRating) {
+    if (rawRating == "1" || rawRating === 1) return "FF";
+    if (rawRating == "2" || rawRating === 2) return "SR";
+    if (rawRating == "3" || rawRating === 3) return "M";
+    return "NR";
+}
+
+async function fetchAllSongs(forceRefresh = false) {
+    if (allSongsCache && !forceRefresh) return allSongsCache;
+
+    const results = await Promise.allSettled(
+        DATA_SUBFOLDERS.map(async (subfolder) => {
+            const res = await fetch(`./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`);
+            if (!res.ok) return [];
+
+            const entries = parseSongEntries(await res.text());
+            const parsed = [];
+
+            for (const entry of entries) {
+                const title = entry.name || entry.title;
+                if (!title) continue;
+
+                const artist = entry.artist || "Unknown Artist";
+                const album = entry.album || "";
+
+                parsed.push({
+                    title,
+                    artist,
+                    album,
+                    year: entry.year || "",
+                    release: entry.date_released || entry.release || "",
+                    genre: entry.genre || "",
+                    charter: entry.charter || entry.frets || "",
+                    rating: mapRatingCode(entry.rating),
+                    category: entry.icon || entry.category || subfolder,
+                    master: entry.master !== "False",
+                    file: entry.download || entry.file || "#",
+                    harm: parseInt(entry.harm, 10) || 1,
+                    cover: resolveCoverUrl(entry, artist, album, title),
+                    difficulty: {
+                        guitar: parseOptionalInt(entry.diff_guitar),
+                        bass: parseOptionalInt(entry.diff_bass),
+                        drums: parseOptionalInt(entry.diff_drums),
+                        proguitar: parseOptionalInt(entry.diff_real_guitar ?? entry.diff_guitar_real),
+                        probass: parseOptionalInt(entry.diff_real_bass ?? entry.diff_bass_real),
+                        keys: parseOptionalInt(entry.diff_keys),
+                        prokeys: parseOptionalInt(entry.diff_real_keys ?? entry.diff_keys_real),
+                        vocals: parseOptionalInt(entry.diff_vocals),
+                        band: parseOptionalInt(entry.diff_band)
+                    }
+                });
+            }
+
+            return parsed;
+        })
+    );
+
+    allSongsCache = results
+        .filter((r) => r.status === "fulfilled")
+        .flatMap((r) => r.value);
+
+    return allSongsCache;
+}
+
+function updateSongCount(count) {
+    const counter = document.getElementById("song-count");
+    if (counter) counter.innerText = `${count} songs`;
+}
+
+async function loadSongs(tab, forceRefresh = false) {
+    try {
+        const loadedSongs = await fetchAllSongs(forceRefresh);
+
+        if (tab === "all") {
+            songs = [...loadedSongs];
+        } else {
+            const target = tab.toLowerCase();
+            songs = loadedSongs.filter(
+                (song) => song.category && song.category.toLowerCase() === target
+            );
+        }
+
+        sortDirection = 1;
+        songs.sort((a, b) => a.title.localeCompare(b.title));
+        displaySongs(songs);
+        updateSongCount(songs.length);
+    } catch (err) {
+        console.warn("Error loading songs from text files", err);
+    }
+}
+
+function parseIni(text) {
+    const result = {};
+    const lines = text.split(/\r?\n/);
+    for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+        if (!line || line.startsWith(";") || line.startsWith("#") || (line.startsWith("[") && line.endsWith("]"))) {
+            continue;
+        }
+        const eqIndex = line.indexOf("=");
+        if (eqIndex !== -1) {
+            const key = line.substring(0, eqIndex).trim().toLowerCase();
+            const value = line.substring(eqIndex + 1).trim();
+            if (value !== "") result[key] = value;
+        }
+    }
+    return result;
+}
+
+function displaySongs(songList) {
+    const grid = document.getElementById("song-grid");
+    if (!grid) return;
+
+    const fragment = document.createDocumentFragment();
+
+    songList.forEach((song) => {
+        const card = document.createElement("div");
+        card.className = `song ${song.category || ""}`;
+
+        const rating = song.rating || "NR";
+        const coverTag = song.master === false ? `<div class="cover-tag">COVER</div>` : "";
+        const file = song.file || "#";
+        const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ""}.png`;
+        const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
+
+        card.innerHTML = `
+<div class="cover-container">
+<img class="song-cover" src="${song.cover}" alt="${song.title} album cover" loading="lazy" decoding="async">
+${coverTag}
+</div>
+<h3><a class="song-download" href="${file}" download>${song.title}</a></h3>
+<p>${song.artist}</p>
+<div class="genre-row">
+${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${song.category}" loading="lazy" decoding="async">` : ""}
+<span class="genre-tag ${genreClass}">${song.genre || ""}</span>
+<span class="song-rating ${rating}">${rating}</span>
+</div>
+<div class="difficulty-dropdown">
+<div class="instrument"><img class="instrument-icon" src="./assets/guitar.png" alt="Guitar" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.guitar)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/proguitar.png" alt="Pro Guitar" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.proguitar)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/bass.png" alt="Bass" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.bass)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/probass.png" alt="Pro Bass" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.probass)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/drums.png" alt="Drums" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.drums)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/keys.png" alt="Keys" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.keys)}</div>
+<div class="instrument"><img class="instrument-icon" src="./assets/prokeys.png" alt="Pro Keys" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.prokeys)}</div>
+<div class="instrument"><img class="instrument-icon" src="${vocalsImg}" alt="Vocals" loading="lazy" decoding="async">${createDifficulty(song.difficulty?.vocals)}</div>
+<div class="more-info-row"><button class="more-info-btn" type="button">More Info</button></div>
+</div>
+`;
+
+        applyCoverFallback(card.querySelector(".song-cover"));
+
+        const downloadLink = card.querySelector(".song-download");
+        downloadLink.addEventListener("click", (e) => e.stopPropagation());
+
+        const dropdown = card.querySelector(".difficulty-dropdown");
+        card.addEventListener("click", () => dropdown.classList.toggle("open"));
+
+        const infoBtn = card.querySelector(".more-info-btn");
+        infoBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            openSongInfo(song);
+        });
+
+        song._cardEl = card;
+        fragment.appendChild(card);
+    });
+
+    grid.replaceChildren(fragment);
+}
+
+function createDifficulty(level) {
+    if (level === undefined || level === null || level === -1) {
+        return `<div class="no-part">NO PART</div>`;
+    }
+
+    let bars = "";
+    for (let i = 1; i <= 5; i++) {
+        if (level === 6) bars += `<div class="diff red"></div>`;
+        else if (i <= level) bars += `<div class="diff filled"></div>`;
+        else bars += `<div class="diff"></div>`;
+    }
+    return `<div class="diff-row">${bars}</div>`;
+}
+
+function openSongInfo(song) {
+    const overlay = document.getElementById("song-info-overlay");
+    if (!overlay) return;
+    const rating = song.rating || "NR";
+
+    const infoCover = document.getElementById("info-cover");
+    if (infoCover) {
+        delete infoCover.dataset.fallbackApplied;
+        applyCoverFallback(infoCover);
+        infoCover.src = song.cover;
+        infoCover.alt = `${song.title} album cover`;
+    }
+
+    document.getElementById("info-title").innerText = song.title || "";
+    document.getElementById("info-artist").innerText = song.artist || "";
+    document.getElementById("info-album").innerText = song.album || "";
+    document.getElementById("info-year").innerText = song.year || "";
+    document.getElementById("info-release").innerText = formatReleaseDate(song.release);
+
+    const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
+    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${song.genre || ""}</span>`;
+
+    const sourceName = SOURCE_NAMES[song.category] || song.category || "";
+    document.getElementById("info-source").innerHTML = `
+<span class="source-row">
+  ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${sourceName}">` : ""}
+  <span>${sourceName}</span>
+</span>`;
+
+    const ratingText = RATING_NAMES[rating] || rating;
+    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${ratingText}</span>`;
+
+    document.getElementById("info-charter").innerHTML = song.charter
+        ? song.charter
+        : `<span style="color:#0aa3ff">Harmonix</span>`;
+
+    document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
+    document.getElementById("info-bass").innerHTML = createDifficulty(song.difficulty?.bass);
+    document.getElementById("info-drums").innerHTML = createDifficulty(song.difficulty?.drums);
+    document.getElementById("info-proguitar").innerHTML = createDifficulty(song.difficulty?.proguitar);
+    document.getElementById("info-probass").innerHTML = createDifficulty(song.difficulty?.probass);
+    document.getElementById("info-keys").innerHTML = createDifficulty(song.difficulty?.keys);
+    document.getElementById("info-prokeys").innerHTML = createDifficulty(song.difficulty?.prokeys);
+
+    const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ""}.png`;
+    const vocalsIcon = document.getElementById("info-vocals-icon");
+    if (vocalsIcon) vocalsIcon.src = vocalsImg;
+
+    const vocalsBars = document.getElementById("info-vocals-bars");
+    if (vocalsBars) vocalsBars.innerHTML = createDifficulty(song.difficulty?.vocals);
+
+    const bandBars = document.getElementById("info-band-bars");
+    if (bandBars) bandBars.innerHTML = createDifficulty(song.difficulty?.band);
+
+    const downloadLink = document.getElementById("info-download");
+    if (downloadLink) {
+        const href = (song.file || "#").trim();
+        const hasLink = /^(https?:\/\/|\/|\.\/|\.\.\/)/i.test(href) && !/^link\s*here$/i.test(href);
+        downloadLink.href = hasLink ? href : "#";
+        downloadLink.classList.toggle("is-disabled", !hasLink);
+        downloadLink.setAttribute("aria-disabled", String(!hasLink));
+        if (hasLink) downloadLink.setAttribute("download", "");
+        else downloadLink.removeAttribute("download");
+    }
+
+    overlay.classList.add("open");
+}
+
+function closeSongInfo() {
+    const overlay = document.getElementById("song-info-overlay");
+    if (overlay) overlay.classList.remove("open");
+}
+
+function setupControls() {
+    const overlay = document.getElementById("song-info-overlay");
+    if (overlay) {
+        overlay.addEventListener("click", (e) => {
+            if (e.target === overlay) closeSongInfo();
+        });
+    }
+
+    const closeBtn = document.getElementById("close-info");
+    if (closeBtn) closeBtn.addEventListener("click", closeSongInfo);
+
+    const updateTab = document.getElementById("updateTab");
+    if (updateTab) updateTab.addEventListener("click", openUpdateModal);
+
+    const updateOverlay = document.getElementById("update-overlay");
+    if (updateOverlay) {
+        updateOverlay.addEventListener("click", (e) => {
+            if (e.target === updateOverlay) closeUpdateModal();
+        });
+    }
+
+    const closeUpdateBtn = document.getElementById("close-update");
+    if (closeUpdateBtn) closeUpdateBtn.addEventListener("click", closeUpdateModal);
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+            closeSongInfo();
+            closeUpdateModal();
+        }
+    });
+
+    const searchInput = document.getElementById("search");
+    if (searchInput) searchInput.addEventListener("input", searchSongs);
+
+    document.querySelectorAll(".sort-buttons button[data-sort]").forEach((btn) => {
+        btn.addEventListener("click", () => sortSongs(btn.dataset.sort));
+    });
+
+    document.querySelectorAll(".tabs .tab[data-tab]").forEach((btn) => {
+        btn.addEventListener("click", () => switchTab(btn.dataset.tab, btn));
+    });
+
+    const randomBtn = document.getElementById("randomSong");
+    if (randomBtn) {
+        randomBtn.addEventListener("click", () => {
+            if (songs.length === 0) return;
+            const random = songs[Math.floor(Math.random() * songs.length)];
+            const card = random._cardEl;
+            if (!card) return;
+
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+            card.style.boxShadow = "0 0 25px #0aa3ff";
+            const dropdown = card.querySelector(".difficulty-dropdown");
+            if (dropdown) dropdown.classList.add("open");
+        });
+    }
+}
+
+function searchSongs() {
+    const input = document.getElementById("search").value.toLowerCase();
+    const filtered = songs.filter((song) =>
+        song.title.toLowerCase().includes(input) ||
+        song.artist.toLowerCase().includes(input)
+    );
+    displaySongs(filtered);
+    updateSongCount(filtered.length);
+}
+
+function sortSongs(type) {
+    songs.sort((a, b) => {
+        const A = (a[type] || "").toLowerCase();
+        const B = (b[type] || "").toLowerCase();
+        if (A < B) return -1 * sortDirection;
+        if (A > B) return 1 * sortDirection;
+        return 0;
+    });
+    displaySongs(songs);
+    sortDirection *= -1;
+}
+
+async function switchTab(tab, button) {
+    document.querySelectorAll(".tabs .tab").forEach((btn) => btn.classList.remove("active"));
+    if (button) button.classList.add("active");
+    await loadSongs(tab);
+}
