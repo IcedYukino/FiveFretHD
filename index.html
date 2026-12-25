@@ -41,6 +41,10 @@
 <button class="tab" type="button" data-tab="rb4dlc"><img src="assets/rb4dlc.png" alt="Rock Band 4 DLC"></button>
 <button class="tab" type="button" data-tab="rbr"><img src="assets/rbr.png" alt="Rock Band Rivals"></button>
 <button class="tab" type="button" data-tab="fnfestival"><img src="assets/fnfestival.png" alt="Fortnite Festival"></button>
+<button class="tab inbox-tab" type="button" data-tab="inbox" id="inbox-tab">
+  Inbox
+  <span id="inbox-badge" class="notification-badge hidden"></span>
+</button>
 </div>
 </div>
 <div class="header-right">
@@ -49,6 +53,21 @@
 </header>
 <main>
 <div id="song-grid" class="song-grid"></div>
+<div id="inbox-view" class="inbox-container hidden">
+  <div class="inbox-sidebar">
+    <div class="inbox-sidebar-header">
+      <h3>Updates</h3>
+      <button id="mark-all-read" type="button">Mark all read</button>
+    </div>
+    <ul id="inbox-list" class="inbox-list">
+      <li class="inbox-empty">Loading updates...</li>
+    </ul>
+  </div>
+  <div class="inbox-viewer">
+    <h2 id="inbox-msg-title">Select an update</h2>
+    <pre id="inbox-msg-body">Choose a post from the left to read.</pre>
+  </div>
+</div>
 </main>
 <footer>
 <p>This project is not affiliated with Harmonix.</p>
