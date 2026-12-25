@@ -1,0 +1,21 @@
+Hello!
+
+As you can see, there's a LOT of changes to our site! I'd like to give a bit of an explanation of what we've got going on here.
+
+--- Who are you? ---
+Nice to meet you, I'm Yuki! I'm a HUGE rhythm game nerd who's always had a love and passion for the Guitar Hero and Rock Band series. I was an author for Custom Creators Collective way back before it turned into C3Universe and now Rhythmverse.
+
+--- So why does FiveFretHD exist? ---
+I figured the community could use a more streamlined repository. There are a lot of places to download conversions of songs with varying quality, and I wanted a clean, organized place where everybody could grab them without worrying about the quality. Everything here has been re-ripped by myself, including all Rock Band 4 and onward content.
+
+--- What other plans do you have? ---
+I'd love to get score saving working one day! I think it would be a cool place to keep track of them, and I don't see any reason not to have it!
+
+--- What's the current focus? ---
+Well... getting the songs listed and uploaded! I'm currently the only person working on this site, so things will be rather slow. The conversion process is actually the fastest part. What takes so long is verifying the metadata for the songs.
+
+Anyways, thank you so much for checking out my website! If you have any questions or would be interested in helping, please contact me on Discord: icedyukino
+
+'Til next time!
+
+~Yuki
