@@ -1480,7 +1480,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Truth Hits Everybody
 Artist = The Police
-Album =
+Album = Outlandos d'Amour
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2437,7 +2437,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Message in a Bottle
 Artist = The Police
-Album =
+Album = Reggatta de Blanc
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
