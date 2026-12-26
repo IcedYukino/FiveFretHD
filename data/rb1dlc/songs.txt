@@ -1971,7 +1971,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Blinded by Fear
+Name = Blinded By Fear
 Artist = At the Gates
 Album = Slaughter of the Soul
 Year = 1995
