@@ -799,6 +799,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 28
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=19ucPkan2xi3vVWhEC0hskmE4YL4dvywY
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -828,6 +829,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 29
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=1c1ZHI6zErCWYGfYO_wbd9OfdHlSDHnRN
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -1988,6 +1990,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 69
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=10iCbvYEFVyIBh2vXdOK5Mg-XyfH_8-DL
 
 Diff_Band = 5
 Diff_Guitar = 5 
@@ -2829,6 +2832,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 98
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=1k09tpLs714c03pULr8Wn7hoXD6R3EIIm
 
 Diff_Band = 3
 Diff_Guitar = 2 
@@ -5410,6 +5414,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 187
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=1f5Uj064AYVeq3A0HwsYamwV0vAJFK30q
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -5903,6 +5908,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 204
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=1Lo5WyyMr30uSnUeJSqzu4IwA-IemhDKe
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -5932,6 +5938,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 205
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=1RhZI5UgsMM4LJDLIv6UxeL8sF7BFpuDN
 
 Diff_Band = 5
 Diff_Guitar = 5
@@ -5961,6 +5968,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 206
 Tags = -1
 Icon = rb1dlc
+Download = https://drive.google.com/uc?export=download&id=12e6rL4CCBQQrj2JGz4D8sIMgjkYheanF
 
 Diff_Band = 5
 Diff_Guitar = 5
