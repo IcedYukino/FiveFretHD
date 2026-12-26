@@ -5959,7 +5959,7 @@ Date_Released = 2008-9-9
 Rating = 1
 Playlist = Rock Band DLC
 Playlist_Track = 206
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 5
