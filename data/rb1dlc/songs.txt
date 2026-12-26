@@ -1,0 +1,6003 @@
+[song]
+Name = Fortunate Son 
+Artist = Creedence Clearwater Revival
+Album = Willy and the Poor Boys
+Year = 1969
+Genre = Southern Rock
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length = 142710
+Preview_Start_Time = 21699
+Preview_End_Time = 50700
+Track = 6
+Album_Track = 6
+Date_Released = 2007-11-20
+Rating = 1
+Playlist = Rock Band DLC
+Playlist_Track = 1
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 1
+Diff_Guitar = 2
+Diff_Bass = 1
+Diff_Drums = 1
+Diff_Vocals = 1
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Juke Box Hero (Cover Version)
+Artist = Foreigner
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 2
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Sharona (Cover Version)
+Artist = The Knack
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 3
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = ...And Justice for All
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 4
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Blackened
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 5
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ride the Lightning
+Artist = Metallica
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 6
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Can't Stand Losing You
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 7
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Roxanne
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 8
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Synchronicity II
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 9
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = 3's & 7's
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 10
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little Sister
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 11
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sick, Sick, Sick
+Artist = Queens of the Stone Age
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 12
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cherry Bomb (Cover Version)
+Artist = The Runaways
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 13
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bang a Gong (Cover Version)
+Artist = T. Rex
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 14
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Joker & the Thief
+Artist = Wolfmother
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 15
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Heroes (Cover Version)
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 16
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Moonage Daydream
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 17
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Queen Bitch (Cover Version)
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 18
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = N.I.B. (Cover Version)
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 19
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sweet Leaf (Cover Version)
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 20
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = War Pigs (Cover Version)
+Artist = Black Sabbath
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 21
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ever Fallen in Love (Cover Version)
+Artist = Buzzcocks
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 22
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Fought the Law
+Artist = The Clash
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 23
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rockaway Beach
+Artist = Ramones
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 24
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Brass in Pocket (Cover Version)
+Artist = The Pretenders
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 25
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Iron Lung
+Artist = Radiohead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 26
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Buddy Holly
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 27
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Attack
+Artist = 30 Seconds to Mars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 28
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Kill
+Artist = 30 Seconds to Mars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 29
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dirty Little Secret
+Artist = All-American Rejects
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 30
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Move Along
+Artist = All-American Rejects
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 31
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Song with a Mission (Cover Version)
+Artist = The Sounds
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 32
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hard to Handle (Cover Version)
+Artist = The Black Crowes
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 33
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Gimme Three Steps
+Artist = Lynyrd Skynyrd
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 34
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Limelight (Cover Version)
+Artist = Rush
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 35
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Die, All Right!
+Artist = The Hives
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 36
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Number of the Beast (Cover Version)
+Artist = Iron Maiden
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 37
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Interstate Love Song
+Artist = Stone Temple Pilots
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 38
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = All the Small Things
+Artist = Blink-182
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 39
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Last Train to Clarksville (Cover Version)
+Artist = The Monkees
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 40
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Action (Cover Version)
+Artist = Sweet
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 41
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Look Back in Anger
+Artist = Oasis
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 42
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Live Forever
+Artist = Oasis
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 43
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Wonderwall
+Artist = Oasis
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 44
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ten Speed (Of God's Blood and Burial) (Cover Version)
+Artist = Coheed and Cambria
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 45
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Working Man (Cover Version)
+Artist = Rush
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 46
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Siva
+Artist = Smashing Pumpkins
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 47
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Roam
+Artist = The B-52's
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 48
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = We Care a Lot
+Artist = Faith No More
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 49
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Calling Dr. Love
+Artist = Kiss
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 50
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Complete Control
+Artist = The Clash
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 51
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Truth Hits Everybody
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 52
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Teenage Lobotomy
+Artist = Ramones
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 53
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Why Do You Love Me
+Artist = Garbage
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 54
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sex Type Thing
+Artist = Stone Temple Pilots
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 55
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = El Scorcho
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 56
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Collector
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 57
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = March of the Pigs
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 58
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Perfect Drug
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 59
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Casey Jones
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 60
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = China Cat Sunflower
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 61
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Franklin's Tower
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 62
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Need a Miracle
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 63
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sugar Magnolia
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 64
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Truckin
+Artist = Grateful Dead
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 65
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shockwave
+Artist = Black Tide
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 66
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Crushcrushcrush
+Artist = Paramore
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 67
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Beethoven's C***
+Artist = Serj Tankian
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 68
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Blinded by Fear
+Artist = At the Gates
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 69
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Thrasher
+Artist = Evile
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 70
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = D.O.A.
+Artist = The Haunted
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 71
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hitch a Ride
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 72
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = More Than a Feeling
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 73
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Peace of Mind
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 74
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rock and Roll Band
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 75
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Smokin
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 76
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Something About You
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 77
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Still Alive
+Artist = GLaDOS
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 78
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rock Rebellion
+Artist = Bang Camaro
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 79
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shake
+Artist = Count Zero
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 80
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sprode
+Artist = Freezepop
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 81
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Call Me
+Artist = Blondie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 82
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Simple Man
+Artist = Lynyrd Skynyrd
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 83
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Saints of Los Angeles
+Artist = Mötley Crüe
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 84
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Message in a Bottle
+Artist = The Police
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 85
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = (Take These) Chains
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 86
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bloodstone
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 87
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Devil's Child
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 88
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fever
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 89
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Hellion/ Electric Eye
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 90
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pain and Pleasure
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 91
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Riding on the Wind
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 92
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Screaming for Vengeance
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 93
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You've Got Another Thing Comin
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 94
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Red Tandy
+Artist = The Mother Hips
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 95
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Time-Sick Son of a Grizzly Bear
+Artist = The Mother Hips
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 96
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Zero
+Artist = Smashing Pumpkins
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 97
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = It Hurts
+Artist = Angels & Airwaves
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 98
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = This Ain't a Scene, It's an Arms Race
+Artist = Fall Out Boy
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 99
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Date with the Night
+Artist = Yeah Yeah Yeahs
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 100
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hanging on the Telephone
+Artist = Blondie
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 101
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Train in Vain (Stand by Me)
+Artist = The Clash
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 102
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Kool Thing
+Artist = Sonic Youth
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 103
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Beetlebum (Cover Version)
+Artist = Blur
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 104
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Countdown to Insanity
+Artist = H-Blockx
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 105
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Perfekte Welle
+Artist = Juli
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 106
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hysteria
+Artist = Muse
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 107
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rock 'n' Roll Star
+Artist = Oasis
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 108
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = New Wave
+Artist = Pleymo
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 109
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Monsoon
+Artist = Tokio Hotel
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 110
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hier Kommt Alex
+Artist = Toten Hosen Die Toten Hosen
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 111
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Manu Chao
+Artist = Wampas Les Wampas
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 112
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = All Mixed Up
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 113
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bye Bye Love
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 114
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Cha Stop
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 115
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Good Times Roll
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 116
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I'm in Touch with Your World
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 117
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Just What I Needed
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 118
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Moving in Stereo
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 119
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Best Friend's Girl
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 120
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You're All I've Got Tonight
+Artist = The Cars
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 121
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Indestructible
+Artist = Disturbed
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 122
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Inside the Fire
+Artist = Disturbed
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 123
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Perfect Insanity
+Artist = Disturbed
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 124
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cheeseburger in Paradise (Rock Band Re-Record)
+Artist = Jimmy Buffett
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 125
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Margaritaville (Rock Band Re-Record)
+Artist = Jimmy Buffett
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 126
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Volcano (Rock Band Re-Record)
+Artist = Jimmy Buffett
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 127
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Moving to Seattle
+Artist = The Material
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 128
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girls Who Play Guitars
+Artist = Maxïmo Park
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 129
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A Clean Shot
+Artist = The Myriad
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 130
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bullets & Guns
+Artist = Them Terribles
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 131
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Afterlife
+Artist = Avenged Sevenfold
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 132
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Critical Acclaim
+Artist = Avenged Sevenfold
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 133
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rock n' Roll Dream
+Artist = Crooked X
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 134
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hammerhead
+Artist = The Offspring
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 135
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Crackity Jones
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 136
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dead
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 137
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Debaser
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 138
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Gouge Away
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 139
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Here Comes Your Man
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 140
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hey
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 141
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Bleed
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 142
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = La La Love You
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 143
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Monkey Gone to Heaven
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 144
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Mr. Grieves
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 145
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = No. 13 Baby
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 146
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Silver
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 147
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tame
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 148
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = There Goes My Gun
+Artist = Pixies
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 149
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dreamin
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 150
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Greatest Man That Ever Lived
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 151
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Troublemaker
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 152
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Down at the Whisky
+Artist = Mötley Crüe
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 153
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Time Is Running Out
+Artist = Papa Roach
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 154
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Who's Going Home with You Tonight?
+Artist = Trapt
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 155
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Promised Land
+Artist = Vesuvius
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 156
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Snow ((Hey Oh))
+Artist = Red Hot Chili Peppers
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 157
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tell Me Baby
+Artist = Red Hot Chili Peppers
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 158
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Closer to the Heart
+Artist = Rush
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 159
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Working Man (Vault Edition)
+Artist = Rush
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 160
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Amazing Journey
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 161
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Baba O'Riley
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 162
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Behind Blue Eyes
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 163
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Eminence Front
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 164
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Going Mobile
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 165
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Leaving Here
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 166
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Generation ( Live at Leeds )
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 167
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Real Good Looking Boy
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 168
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sea and Sand
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 169
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Summertime Blues ( Live at Leeds )
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 170
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Who Are You
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 171
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Young Man Blues ( Live at Leeds )
+Artist = The Who
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 172
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Burn
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 173
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Capital G
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 174
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Last
+Artist = Nine Inch Nails
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 175
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Devour
+Artist = Shinedown
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 176
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Junkies for Fame
+Artist = Shinedown
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 177
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = They Say
+Artist = Scars on Broadway
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 178
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = This Is It
+Artist = Staind
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 179
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Electric Crown
+Artist = Testament
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 180
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Yomp
+Artist = Thenewno2
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 181
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rescue Me
+Artist = Buckcherry
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 182
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Face Down in the Dirt
+Artist = Mötley Crüe
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 183
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Life Is Beautiful
+Artist = Sixx:A.M.
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 184
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = B.Y.O.B.
+Artist = System of a Down
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 185
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Toxicity
+Artist = System of a Down
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 186
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Runnin' Wild
+Artist = Airbourne
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 187
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Clouds Over California
+Artist = DevilDriver
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 188
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Constant Motion
+Artist = Dream Theater
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 189
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Curse
+Artist = Killswitch Engage
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 190
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Aesthetics of Hate
+Artist = Machine Head
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 191
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sleepwalker
+Artist = Megadeth
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 192
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girl U Want (Rock Band Re-Record)
+Artist = Devo
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 193
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Through Being Cool (Rock Band Re-Record)
+Artist = Devo
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 194
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girls on Film
+Artist = Duran Duran
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 195
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rio
+Artist = Duran Duran
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 196
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Get Your Rock On
+Artist = The Janitors
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 197
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = All Over Again
+Artist = Locksley
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 198
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Make Me Wait
+Artist = Locksley
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 199
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = She Does
+Artist = Locksley
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 200
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shhh....
+Artist = The Darkest of the Hillside Thickets
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 201
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Skullcrusher Mountain
+Artist = Jonathan Coulton
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 202
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Livin' at the Corner of Dude & Catastrophe
+Artist = MC Frontalot feat. Brad Sucks
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 203
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Chiron
+Artist = All That Remains
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 204
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = This Calling
+Artist = All That Remains
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 205
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Two Weeks
+Artist = All That Remains
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 206
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Charlene (I'm Right Behind You)
+Artist = Stephen and the Colberts
+Album =
+Year =
+Genre =
+Charter = <color=#0078ff>Harmonix</color>
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Rock Band DLC
+Playlist_Track = 207
+Tags = Cover
+Icon = rb1dlc
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass = 
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
