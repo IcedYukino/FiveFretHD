@@ -1,5 +1,5 @@
 [song]
-Name = Fortunate Son 
+Name = Fortunate Son
 Artist = Creedence Clearwater Revival
 Album = Willy and the Poor Boys
 Year = 1969
