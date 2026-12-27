@@ -14,7 +14,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 1
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Y4yxmcYbVNyX_0-RgXp4fDZ-wCN4lOIc
@@ -45,7 +45,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 2
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1H-bKz3WKqgO0x5bPsjiYdXRifAutZzxv
@@ -76,7 +76,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 3
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1_-w2pAGVAwRUNKYoAga7XlQx2a9FIBja
@@ -107,7 +107,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 4
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1-UEyaEapggD0RRQx43uT-ZEJc8tS_cq0
@@ -138,7 +138,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 5
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1PHvoZrIveq4t9FsilRlYYngjMwr-KuNE
@@ -169,7 +169,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 6
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1xo3KuoMGPKYy7-TEUXZLoChjbp8mHsb9
@@ -200,7 +200,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 7
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1eVnvsg9DdjKcMV8MKWIa_GOmtXuqhp4V
@@ -231,7 +231,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 8
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=19xHKzH319qtOl7gl2XoXE12cDnpJOVRe
@@ -262,7 +262,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 9
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1k789VcGJltvIT6K8XuQEr4TPlE-uOIj-
@@ -293,7 +293,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 10
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1xdkEZNPnualcfL6zkcl3HIpx_gcir4Ki
@@ -324,7 +324,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 11
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=18eXCsSPUjZHk31fFrALqeTh3UlGq_9Dz
@@ -355,7 +355,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 12
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1HRWHHnRZaM_RBudu-DFBYrlXnHACzn5h
@@ -386,7 +386,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 13
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1nfxdXPpsIHxy8iNdwhNwtoXpKlz4Lyem
@@ -417,7 +417,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 14
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1EvJaZ5-eAefv_ak6KC0m83lERKEI5qEY
@@ -448,7 +448,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 15
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=19NvbbS_Ga1UCBDB2lgApMzsZInTfmW0Z
@@ -479,7 +479,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 16
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1irENK0b1HE66AS0M5VYurQn-m2k_5gJw
@@ -510,7 +510,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 17
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=19j5IRexy9AuugqxjuTSMNn9ditN63c2p
@@ -541,7 +541,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 18
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Q8t18II-zyIrx6ldfuv2vdlFNLKfg8lu
@@ -572,7 +572,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 19
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1am1p1AYY_rhDS1swxTe47eY-JUjwFJA4
@@ -603,7 +603,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 20
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1K3bCj39T_ykoQOVkGw_5bBmDWx5S2P15
@@ -634,7 +634,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 21
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1kn5ljTR4BnXstDfpGQmmjlplvplH9WVe
@@ -665,7 +665,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 22
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=11mkVeNs2pafjYAhRyssCXrP7-xhy__a3
@@ -696,7 +696,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 23
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1S_RoTVik599N7pnvhx6_X9DFn0ka8IVL
@@ -727,7 +727,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 24
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1kA8Q76M38iOdnlz-wF9sGIFlXFmbXQ1v
@@ -758,7 +758,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 25
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Aokf-rQbI0WSxxVvPdpxNs73SCWbh-O3
@@ -789,7 +789,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 26
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1s92-YiETxeKfqB88OfE2iogmVJ-gcrE8
@@ -820,7 +820,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 27
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=18IfKezQJDqgdtq7PZjYurWkychqvghR7
@@ -851,7 +851,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 28
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=19DWTZmYqfJM1b78SROMzQ55Lbd_c7qdT
@@ -882,7 +882,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 29
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1-hhu91Yy_ti3k5SMPkU1-UIowKIWN3WG
@@ -913,7 +913,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 30
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1DbpRVpEAcCVbhK1THeC_YDeS6O7SYfvT
@@ -944,7 +944,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 31
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Sl8hKW-TEx4bv62ZUbEUx6M2ErLr8PB2
@@ -975,7 +975,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 32
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1zzaq9McpXm7_AXMehjJrZpw_FNv7Xt20
@@ -1006,7 +1006,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 33
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1ghir3ycBg9OZmphtAqKkRpQzjQ31VjhA
@@ -1037,7 +1037,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 34
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1DQvEAJvpe9IBN9pCjEyhOo3owxSYcV8n
@@ -1068,7 +1068,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 35
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1xiUkuy030f3fLB_hnguLtoxD4xuAc0G0
@@ -1099,7 +1099,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 36
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1bWd7oPNq3neTWVirpP0MxE4LtfKrLnXC
@@ -1130,7 +1130,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 37
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1h1cfD7Mx66yIFSPi584obhBcuXtPswRr
@@ -1161,7 +1161,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 38
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=18oDb4WL9YU8B1PYdnmevy5eFc9bTmmLr
@@ -1192,7 +1192,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 39
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1kDqlyGmr0e_grRvIQD7gjkNGcwhTi4iB
@@ -1223,7 +1223,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 40
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Cms5Ka9nT4ycnZMEX0BvW-eSX9xAuEm2
@@ -1254,7 +1254,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 41
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1QuHvK_0pbMPGKiMS_M06iAEwVZmWJZEt
@@ -1285,7 +1285,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 42
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1dNCA4vk642DyYRF7IBjvKSQ-AvhGMaRf
@@ -1316,7 +1316,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 43
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1VljPM4UnESG57xHgnDHmnF016fAWQmxg
@@ -1347,7 +1347,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 44
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=17fKOdIFegyFwRwgXaDBBwsdxB6qK0EIl
@@ -1378,7 +1378,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 45
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1AH3CubWmcbLKZ7d6k645uIMm79yPxsRN
@@ -1409,7 +1409,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 46
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1iI2J5ZgiDNu4SYeLVeTQ_G2Fjm4jMrhh
@@ -1440,7 +1440,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 47
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1HPEmSDO-eaCi1G765LcTa3z0xD8hO4UP
@@ -1471,7 +1471,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 48
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1tPE5lQOZCD_SI4PjSvsl-nyu3l8mFVfA
@@ -1502,7 +1502,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 49
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1J5kipESfqGXh0GedMhvmOYfuvZVl8_Y5
@@ -1533,7 +1533,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 50
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1tJlKr6EXYoC-lHxw8JHLknBNDZQ_CDgl
@@ -1564,7 +1564,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 51
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1p2v-y1R9_R8XQh9SutAnSKDtgtnoxGso
@@ -1595,7 +1595,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 52
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1BRcv70_roHSfwcaes9ru3hOl8H5lInaQ
@@ -1626,7 +1626,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 53
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1XSkINM3B4RupHhVOhRGdYlbMDoe9iTmD
@@ -1657,7 +1657,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 54
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=11EYSeX2wQXXNe_v9zcbl4NGnxEJztcLN
@@ -1688,7 +1688,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 55
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1JRWMBuK483u5KeP0UCD_AtmaCYG3pqvm
@@ -1719,7 +1719,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 56
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1dY1WzOIp7cCo2Z8DgSd_VZ-NFnoJEjiW
@@ -1750,7 +1750,7 @@ Date_Released = 2007-11-20
 Rating = 1
 Playlist = Rock Band
 Playlist_Track = 57
-Master = True
+Tags = -1
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1SzxYtyrhUjOLGyAZoTLudZla7ixXVEwj
@@ -1781,7 +1781,7 @@ Date_Released = 2007-11-20
 Rating = 2
 Playlist = Rock Band
 Playlist_Track = 58
-Master = False
+Tags = Cover
 Icon = rb1
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1vNoUWYhf4eYwZMHzAGFdJy29f7EuDscW
