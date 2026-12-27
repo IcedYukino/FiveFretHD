@@ -16,6 +16,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 1
 Tags = Cover
 Icon = rb1dlc
+Harm = 1
 
 Diff_Band = 1
 Diff_Guitar = 2
@@ -538,6 +539,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 19
 Tags = Cover
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1NGs3Up3qieGEGFfgqDjVs76vhqgCZc1e
 
 Diff_Band = 2
 Diff_Guitar = 2
@@ -567,6 +570,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 20
 Tags = Cover
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1mNKxiv02uyuPRMFhN-YEu3Uc6fK1HHjV
 
 Diff_Band = 3
 Diff_Guitar = 3
@@ -596,6 +601,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 21
 Tags = Cover
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1qi2AP-SSo-kO6tktGoXOQOR_CiyTRR0U
 
 Diff_Band = 2
 Diff_Guitar = 3
@@ -799,6 +806,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 28
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=19ucPkan2xi3vVWhEC0hskmE4YL4dvywY
 
 Diff_Band = 1
@@ -829,6 +837,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 29
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1c1ZHI6zErCWYGfYO_wbd9OfdHlSDHnRN
 
 Diff_Band = 1
@@ -859,6 +868,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 30
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=14Y9hTzxrvRL--Mz7uAuHQQrd4W4BApcR
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -888,6 +899,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 31
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1kOdToT0Llnoutzeav5ULjeuJKjoXM_ca
 
 Diff_Band = 3
 Diff_Guitar = 1 
@@ -1120,6 +1133,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 39
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1tTRpC14fArj0wB3gqRqVpr3jPqoP2Fb4
 
 Diff_Band = 1
 Diff_Guitar = 1
@@ -1903,6 +1918,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 66
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1660rw_Kl5-9mo7qSC1LHjXhICQXE-7ww
 
 Diff_Band = 3
 Diff_Guitar = 5 
@@ -1990,6 +2007,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 69
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=10iCbvYEFVyIBh2vXdOK5Mg-XyfH_8-DL
 
 Diff_Band = 5
@@ -2281,6 +2299,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 79
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1bX4c_BcHJ9QY1HIfpq9vMKZzN37ImzzI
 
 Diff_Band = 3
 Diff_Guitar = 6
@@ -2832,6 +2852,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 98
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1k09tpLs714c03pULr8Wn7hoXD6R3EIIm
 
 Diff_Band = 3
@@ -3819,6 +3840,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 132
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1dgPXXguGnPeCmONaqwl3bYIuhuMVIeGC
 
 Diff_Band = 3
 Diff_Guitar = 4
@@ -3848,6 +3871,8 @@ Playlist = Rock Band DLC
 Playlist_Track = 133
 Tags = -1
 Icon = rb1dlc
+Harm = 1
+Download = https://drive.google.com/uc?export=download&id=1X57ynXDXIDszZ-M8Upp5M8hqFRrb02se
 
 Diff_Band = 3
 Diff_Guitar = 3 
@@ -5414,6 +5439,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 187
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1f5Uj064AYVeq3A0HwsYamwV0vAJFK30q
 
 Diff_Band = 1
@@ -5908,6 +5934,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 204
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1Lo5WyyMr30uSnUeJSqzu4IwA-IemhDKe
 
 Diff_Band = 5
@@ -5938,6 +5965,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 205
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1RhZI5UgsMM4LJDLIv6UxeL8sF7BFpuDN
 
 Diff_Band = 5
@@ -5968,6 +5996,7 @@ Playlist = Rock Band DLC
 Playlist_Track = 206
 Tags = -1
 Icon = rb1dlc
+Harm = 1
 Download = https://drive.google.com/uc?export=download&id=12e6rL4CCBQQrj2JGz4D8sIMgjkYheanF
 
 Diff_Band = 5
