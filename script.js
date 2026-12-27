@@ -61,7 +61,7 @@ function sanitizeArtworkPart(value) {
 }
 
 function resolveCoverUrl(entry, artist = "", album = "", title = "") {
-    const rawCover = (entry.cover_art || entry.artwork || "").trim();
+    const rawCover = (entry.cover || entry.artwork || "").trim();
     if (rawCover) return rawCover;
 
     const cleanArtist = sanitizeArtworkPart(artist);
@@ -173,10 +173,10 @@ async function fetchAllSongs(forceRefresh = false) {
                     rating: mapRatingCode(entry.rating),
                     category: entry.icon || entry.category || subfolder,
                     master: entry.master !== "False",
-                    cover: hasCoverTag(entry.tags),
+                    isCover: hasCoverTag(entry.tags),
                     file: entry.download || entry.file || "#",
                     harm: parseInt(entry.harm, 10) || 1,
-                    artwork: resolveCoverUrl(entry, artist, album, title),
+                    cover: resolveCoverUrl(entry, artist, album, title),
                     difficulty: {
                         guitar: parseOptionalInt(entry.diff_guitar),
                         bass: parseOptionalInt(entry.diff_bass),
@@ -259,14 +259,14 @@ function displaySongs(songList) {
         card.className = `song ${song.category || ""}`;
 
         const rating = song.rating || "NR";
-        const coverTag = song.cover ? `<div class="cover-tag">COVER</div>` : "";
+        const coverTag = song.isCover ? `<div class="cover-tag">COVER</div>` : "";
         const file = song.file || "#";
         const vocalsImg = `./assets/vocals${song.harm && song.harm > 1 ? song.harm : ""}.png`;
         const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
 
         card.innerHTML = `
 <div class="cover-container">
-<img class="song-cover" src="${song.artwork}" alt="${song.title} album cover" loading="lazy" decoding="async">
+<img class="song-cover" src="${song.cover}" alt="${song.title} album cover" loading="lazy" decoding="async">
 ${coverTag}
 </div>
 <h3><a class="song-download" href="${file}" download>${song.title}</a></h3>
@@ -333,7 +333,7 @@ function openSongInfo(song) {
     if (infoCover) {
         delete infoCover.dataset.fallbackApplied;
         applyCoverFallback(infoCover);
-        infoCover.src = song.artwork;
+        infoCover.src = song.cover;
         infoCover.alt = `${song.title} album cover`;
     }
 
@@ -664,4 +664,4 @@ async function loadInboxMessage(file) {
         if (bodyEl) bodyEl.innerText = "Error loading update.";
     }
 }
-```[cite: 5]
+```[cite: 6]
