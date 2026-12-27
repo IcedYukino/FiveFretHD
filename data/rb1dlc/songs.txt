@@ -579,7 +579,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = War Pigs (Cover Version)
+Name = War Pigs
 Artist = Black Sabbath
 Album = Paranoid
 Year = 1970
