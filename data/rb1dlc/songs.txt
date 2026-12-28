@@ -1031,7 +1031,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Die, All Right!
 Artist = The Hives
-Album =
+Album = Veni Vidi Vicious
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1089,7 +1089,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Interstate Love Song
 Artist = Stone Temple Pilots
-Album =
+Album = Purple
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1584,7 +1584,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sex Type Thing
 Artist = Stone Temple Pilots
-Album =
+Album = Core
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5366,7 +5366,7 @@ Diff_Real_Keys = -1
 [song]
 Name = B.Y.O.B.
 Artist = System of a Down
-Album =
+Album = Mezmerize
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5484,7 +5484,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Constant Motion
 Artist = Dream Theater
-Album =
+Album = Systematic Chaos
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
