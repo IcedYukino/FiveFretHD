@@ -4815,7 +4815,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Leaving Here
 Artist = The Who
-Album = My Generation (Deluxe Edition)
+Album = My Generation
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
