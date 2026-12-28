@@ -617,7 +617,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ever Fallen in Love
 Artist = Buzzcocks
-Album =
+Album = Love Bites
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2315,7 +2315,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Shake
 Artist = Count Zero
-Album =
+Album = Never Be Yourself
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2373,7 +2373,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Call Me
 Artist = Blondie
-Album =
+Album = American Gigolo
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2926,7 +2926,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hanging on the Telephone
 Artist = Blondie
-Album =
+Album = Parallel Lines
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3013,7 +3013,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Beetlebum
 Artist = Blur
-Album =
+Album = Blur
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5279,7 +5279,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rescue Me
 Artist = Buckcherry
-Album =
+Album = Black Butterfly
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
