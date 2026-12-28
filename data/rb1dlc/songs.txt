@@ -2373,7 +2373,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Call Me
 Artist = Blondie
-Album = American Gigolo
+Album = American Gigolo (Original Motion Picture Soundtrack)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
