@@ -7628,7 +7628,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Better
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7657,7 +7657,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Catcher in the Rye
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7686,7 +7686,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Chinese Democracy
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7715,7 +7715,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I.R.S.
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7744,7 +7744,7 @@ Diff_Real_Keys = -1
 [song]
 Name = If the World
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7773,7 +7773,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Madagascar
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7802,7 +7802,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Prostitute
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7831,7 +7831,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Riad N' the Bedouins
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7860,7 +7860,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Scraped
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7889,7 +7889,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sorry
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7918,7 +7918,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Street of Dreams
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7947,7 +7947,7 @@ Diff_Real_Keys = -1
 [song]
 Name = There Was a Time
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -7976,7 +7976,7 @@ Diff_Real_Keys = -1
 [song]
 Name = This I Love
 Artist = Guns N' Roses
-Album =
+Album = Chinese Democracy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
