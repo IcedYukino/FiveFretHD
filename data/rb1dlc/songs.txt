@@ -263,7 +263,7 @@ Diff_Real_Keys = -1
 [song]
 Name = 3's & 7's
 Artist = Queens of the Stone Age
-Album =
+Album = Era Vulgaris
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -292,7 +292,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Little Sister
 Artist = Queens of the Stone Age
-Album =
+Album = Lullabies to Paralyze
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -321,7 +321,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sick, Sick, Sick
 Artist = Queens of the Stone Age
-Album =
+Album = Era Vulgaris
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1963,7 +1963,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Beethoven's C***
 Artist = Serj Tankian
-Album =
+Album = Elect the Dead
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3767,7 +3767,7 @@ Diff_Real_Keys = -1
 [song]
 Name = A Clean Shot
 Artist = The Myriad
-Album =
+Album = With Arrows, With Poise
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5542,7 +5542,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Aesthetics of Hate
 Artist = Machine Head
-Album =
+Album = The Blackening
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
