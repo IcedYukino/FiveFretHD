@@ -29,7 +29,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Juke Box Hero (Cover Version)
+Name = Juke Box Hero
 Artist = Foreigner
 Album = 4
 Year =
@@ -58,7 +58,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = My Sharona (Cover Version)
+Name = My Sharona
 Artist = The Knack
 Album = Get the Knack
 Year =
@@ -102,7 +102,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 4
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -131,7 +131,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 5
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -160,7 +160,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 6
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -189,7 +189,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 7
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -218,7 +218,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 8
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -247,7 +247,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 9
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -276,7 +276,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 10
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -305,7 +305,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 11
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -334,7 +334,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 12
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -348,7 +348,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Cherry Bomb (Cover Version)
+Name = Cherry Bomb
 Artist = The Runaways
 Album =
 Year =
@@ -377,7 +377,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Bang a Gong (Cover Version)
+Name = Bang a Gong
 Artist = T. Rex
 Album =
 Year =
@@ -421,7 +421,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 15
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -435,7 +435,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Heroes (Cover Version)
+Name = Heroes
 Artist = David Bowie
 Album =
 Year =
@@ -479,7 +479,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 17
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -493,7 +493,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Queen Bitch (Cover Version)
+Name = Queen Bitch
 Artist = David Bowie
 Album =
 Year =
@@ -537,7 +537,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 19
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1NGs3Up3qieGEGFfgqDjVs76vhqgCZc1e
@@ -568,7 +568,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 20
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1mNKxiv02uyuPRMFhN-YEu3Uc6fK1HHjV
@@ -599,7 +599,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 21
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1qi2AP-SSo-kO6tktGoXOQOR_CiyTRR0U
@@ -615,7 +615,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Ever Fallen in Love (Cover Version)
+Name = Ever Fallen in Love
 Artist = Buzzcocks
 Album =
 Year =
@@ -659,7 +659,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 23
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -688,7 +688,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 24
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -702,7 +702,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Brass in Pocket (Cover Version)
+Name = Brass in Pocket
 Artist = The Pretenders
 Album =
 Year =
@@ -746,7 +746,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 26
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -775,7 +775,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 27
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -913,7 +913,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Song with a Mission (Cover Version)
+Name = Song with a Mission
 Artist = The Sounds
 Album =
 Year =
@@ -942,7 +942,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Hard to Handle (Cover Version)
+Name = Hard to Handle
 Artist = The Black Crowes
 Album =
 Year =
@@ -986,7 +986,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 34
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1000,7 +1000,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Limelight (Cover Version)
+Name = Limelight
 Artist = Rush
 Album =
 Year =
@@ -1044,7 +1044,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 36
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1058,7 +1058,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = The Number of the Beast (Cover Version)
+Name = The Number of the Beast
 Artist = Iron Maiden
 Album =
 Year =
@@ -1102,7 +1102,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 38
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1147,7 +1147,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Last Train to Clarksville (Cover Version)
+Name = Last Train to Clarksville
 Artist = The Monkees
 Album =
 Year =
@@ -1176,9 +1176,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Action (Cover Version)
+Name = Action
 Artist = Sweet
-Album =
+Album = Give Us a Wink!
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1220,7 +1220,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 42
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1249,7 +1249,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 43
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1278,7 +1278,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 44
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1292,9 +1292,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Ten Speed (Of God's Blood and Burial) (Cover Version)
+Name = Ten Speed (Of God's Blood and Burial)
 Artist = Coheed and Cambria
-Album =
+Album = Good Apollo I'm Burning Star IV Volume One: From Fear Through the Eyes of Madness
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1321,7 +1321,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Working Man (Cover Version)
+Name = Working Man
 Artist = Rush
 Album =
 Year =
@@ -1365,7 +1365,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 47
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1394,7 +1394,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 48
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1423,7 +1423,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 49
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1452,7 +1452,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 50
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1481,7 +1481,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 51
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1510,7 +1510,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 52
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1539,7 +1539,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 53
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1568,7 +1568,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 54
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1597,7 +1597,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 55
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1626,7 +1626,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 56
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1655,7 +1655,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 57
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1684,7 +1684,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 58
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1713,7 +1713,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 59
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1742,7 +1742,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 60
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1771,7 +1771,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 61
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1800,7 +1800,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 62
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1829,7 +1829,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 63
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1858,7 +1858,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 64
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1887,7 +1887,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 65
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1947,7 +1947,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 67
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -1976,7 +1976,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 68
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2036,7 +2036,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 70
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2065,7 +2065,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 71
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2268,7 +2268,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 78
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2328,7 +2328,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 80
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2357,7 +2357,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 81
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2386,7 +2386,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 82
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2415,7 +2415,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 83
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2444,7 +2444,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 84
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2473,7 +2473,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 85
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2502,7 +2502,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 86
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2531,7 +2531,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 87
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2560,7 +2560,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 88
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2589,7 +2589,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 89
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2618,7 +2618,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 90
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2647,7 +2647,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 91
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2676,7 +2676,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 92
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2705,7 +2705,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 93
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2734,7 +2734,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 94
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2763,7 +2763,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 95
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2792,7 +2792,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 96
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2821,7 +2821,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 97
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2881,7 +2881,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 99
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2910,7 +2910,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 100
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2939,7 +2939,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 101
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2968,7 +2968,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 102
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -2997,7 +2997,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 103
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3011,7 +3011,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Beetlebum (Cover Version)
+Name = Beetlebum
 Artist = Blur
 Album =
 Year =
@@ -3055,7 +3055,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 105
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3084,7 +3084,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 106
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3113,7 +3113,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 107
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3142,7 +3142,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 108
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3171,7 +3171,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 109
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3200,7 +3200,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 110
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3229,7 +3229,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 111
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3258,7 +3258,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 112
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3287,7 +3287,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 113
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3316,7 +3316,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 114
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3345,7 +3345,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 115
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3374,7 +3374,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 116
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3403,7 +3403,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 117
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3432,7 +3432,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 118
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3461,7 +3461,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 119
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3490,7 +3490,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 120
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3519,7 +3519,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 121
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3548,7 +3548,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 122
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3577,7 +3577,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 123
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3606,7 +3606,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 124
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3635,7 +3635,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 125
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3664,7 +3664,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 126
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3693,7 +3693,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 127
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3722,7 +3722,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 128
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3751,7 +3751,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 129
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3780,7 +3780,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 130
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3809,7 +3809,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 131
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3900,7 +3900,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 134
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3929,7 +3929,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 135
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3958,7 +3958,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 136
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -3987,7 +3987,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 137
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4016,7 +4016,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 138
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4045,7 +4045,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 139
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4074,7 +4074,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 140
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4103,7 +4103,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 141
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4132,7 +4132,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 142
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4161,7 +4161,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 143
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4190,7 +4190,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 144
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4219,7 +4219,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 145
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4248,7 +4248,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 146
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4277,7 +4277,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 147
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4306,7 +4306,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 148
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4335,7 +4335,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 149
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4364,7 +4364,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 150
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4393,7 +4393,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 151
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4422,7 +4422,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 152
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4451,7 +4451,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 153
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4480,7 +4480,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 154
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4509,7 +4509,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 155
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4538,7 +4538,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 156
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4567,7 +4567,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 157
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4596,7 +4596,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 158
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4625,7 +4625,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 159
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4654,7 +4654,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 160
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4683,7 +4683,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 161
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4712,7 +4712,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 162
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4741,7 +4741,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 163
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4770,7 +4770,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 164
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4799,7 +4799,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 165
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4828,7 +4828,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 166
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4857,7 +4857,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 167
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4886,7 +4886,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 168
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4915,7 +4915,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 169
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4944,7 +4944,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 170
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -4973,7 +4973,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 171
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5002,7 +5002,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 172
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5031,7 +5031,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 173
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5060,7 +5060,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 174
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5089,7 +5089,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 175
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5118,7 +5118,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 176
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5147,7 +5147,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 177
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5176,7 +5176,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 178
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5205,7 +5205,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 179
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5234,7 +5234,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 180
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5263,7 +5263,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 181
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5292,7 +5292,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 182
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5321,7 +5321,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 183
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5350,7 +5350,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 184
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5379,7 +5379,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 185
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5408,7 +5408,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 186
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5468,7 +5468,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 188
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5497,7 +5497,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 189
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5526,7 +5526,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 190
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5555,7 +5555,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 191
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5584,7 +5584,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 192
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5613,7 +5613,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 193
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5642,7 +5642,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 194
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5671,7 +5671,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 195
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5700,7 +5700,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 196
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5729,7 +5729,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 197
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5758,7 +5758,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 198
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5787,7 +5787,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 199
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5816,7 +5816,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 200
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5845,7 +5845,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 201
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5874,7 +5874,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 202
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -5903,7 +5903,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 203
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
@@ -6025,7 +6025,7 @@ Date_Released =
 Rating =
 Playlist = Rock Band DLC
 Playlist_Track = 207
-Tags = Cover
+Tags = -1
 Icon = rb1dlc
 
 Diff_Band = 
