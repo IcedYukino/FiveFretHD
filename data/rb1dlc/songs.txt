@@ -1961,7 +1961,7 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Beethoven's C***
+Name = Beethoven's Cunt
 Artist = Serj Tankian
 Album = Elect the Dead
 Year =
