@@ -4670,7 +4670,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Amazing Journey
 Artist = The Who
-Album =
+Album = Tommy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4699,7 +4699,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Baba O'Riley
 Artist = The Who
-Album =
+Album = Who's Next
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4728,7 +4728,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Behind Blue Eyes
 Artist = The Who
-Album =
+Album = Who's Next
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4757,7 +4757,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Eminence Front
 Artist = The Who
-Album =
+Album = It's Hard
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4786,7 +4786,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Going Mobile
 Artist = The Who
-Album =
+Album = Who's Next
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4815,7 +4815,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Leaving Here
 Artist = The Who
-Album =
+Album = My Generation (Deluxe Edition)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4842,9 +4842,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = My Generation ( Live at Leeds )
+Name = My Generation (Live)
 Artist = The Who
-Album =
+Album = Live at Leeds
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4873,7 +4873,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Real Good Looking Boy
 Artist = The Who
-Album =
+Album = Then and Now
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4902,7 +4902,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sea and Sand
 Artist = The Who
-Album =
+Album = Quadrophenia
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4929,9 +4929,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Summertime Blues ( Live at Leeds )
+Name = Summertime Blues (Live)
 Artist = The Who
-Album =
+Album = Live at Leeds
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4960,7 +4960,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Who Are You
 Artist = The Who
-Album =
+Album = Who Are You
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4987,9 +4987,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Young Man Blues ( Live at Leeds )
+Name = Young Man Blues (Live)
 Artist = The Who
-Album =
+Album = Live at Leeds
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
