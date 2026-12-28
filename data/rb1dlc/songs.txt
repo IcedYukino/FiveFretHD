@@ -2460,7 +2460,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Message in a Bottle
 Artist = The Police
-Album =
+Album = Reggatta de Blanc
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2489,7 +2489,7 @@ Diff_Real_Keys = -1
 [song]
 Name = (Take These) Chains
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2518,7 +2518,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bloodstone
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2547,7 +2547,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Devil's Child
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2576,7 +2576,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Fever
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2605,7 +2605,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Hellion/ Electric Eye
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2634,7 +2634,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Pain and Pleasure
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2663,7 +2663,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Riding on the Wind
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2692,7 +2692,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Screaming for Vengeance
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2719,9 +2719,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = You've Got Another Thing Comin
+Name = You've Got Another Thing Comin'
 Artist = Judas Priest
-Album =
+Album = Screaming for Vengeance
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3274,7 +3274,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All Mixed Up
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3303,7 +3303,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bye Bye Love
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3332,7 +3332,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Don't Cha Stop
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3361,7 +3361,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Good Times Roll
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3390,7 +3390,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I'm in Touch with Your World
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3419,7 +3419,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Just What I Needed
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3448,7 +3448,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Moving in Stereo
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3477,7 +3477,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Best Friend's Girl
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3506,7 +3506,7 @@ Diff_Real_Keys = -1
 [song]
 Name = You're All I've Got Tonight
 Artist = The Cars
-Album =
+Album = The Cars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3945,7 +3945,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Crackity Jones
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3974,7 +3974,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Dead
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4003,7 +4003,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Debaser
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4032,7 +4032,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Gouge Away
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4061,7 +4061,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Here Comes Your Man
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4090,7 +4090,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hey
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4119,7 +4119,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Bleed
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4148,7 +4148,7 @@ Diff_Real_Keys = -1
 [song]
 Name = La La Love You
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4177,7 +4177,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Monkey Gone to Heaven
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4206,7 +4206,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Mr. Grieves
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4235,7 +4235,7 @@ Diff_Real_Keys = -1
 [song]
 Name = No. 13 Baby
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4264,7 +4264,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Silver
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4293,7 +4293,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Tame
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4322,7 +4322,7 @@ Diff_Real_Keys = -1
 [song]
 Name = There Goes My Gun
 Artist = Pixies
-Album =
+Album = Doolittle
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
