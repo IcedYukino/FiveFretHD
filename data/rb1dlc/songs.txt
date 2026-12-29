@@ -3622,7 +3622,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cheeseburger in Paradise (Rock Band Re-Record)
 Artist = Jimmy Buffett
-Album =
+Album = Son of a Son of a Sailor
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3651,7 +3651,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Margaritaville (Rock Band Re-Record)
 Artist = Jimmy Buffett
-Album =
+Album = Changes in Latitudes, Changes in Attitudes
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3680,7 +3680,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Volcano (Rock Band Re-Record)
 Artist = Jimmy Buffett
-Album =
+Album = Volcano
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
