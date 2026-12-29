@@ -350,7 +350,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cherry Bomb
 Artist = The Runaways
-Album =
+Album = The Runaways
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -379,7 +379,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bang a Gong
 Artist = T. Rex
-Album =
+Album = Electric Warrior
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -408,7 +408,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Joker & the Thief
 Artist = Wolfmother
-Album =
+Album = Wolfmother
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -437,7 +437,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Heroes
 Artist = David Bowie
-Album =
+Album = "Heroes"
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -466,7 +466,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Moonage Daydream
 Artist = David Bowie
-Album =
+Album = The Rise and Fall of Ziggy Stardust and the Spiders from Mars
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -495,7 +495,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Queen Bitch
 Artist = David Bowie
-Album =
+Album = Hunky Dory
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -537,7 +537,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 19
-Tags = -1
+Tags = Cover
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1NGs3Up3qieGEGFfgqDjVs76vhqgCZc1e
@@ -568,7 +568,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 20
-Tags = -1
+Tags = Cover
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1mNKxiv02uyuPRMFhN-YEu3Uc6fK1HHjV
@@ -599,7 +599,7 @@ Date_Released = 2007-12-4
 Rating = 2
 Playlist = Rock Band DLC
 Playlist_Track = 21
-Tags = -1
+Tags = Cover
 Icon = rb1dlc
 Harm = 1
 Download = https://drive.google.com/uc?export=download&id=1qi2AP-SSo-kO6tktGoXOQOR_CiyTRR0U
@@ -646,7 +646,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Fought the Law
 Artist = The Clash
-Album =
+Album = The Clash
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -675,7 +675,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rockaway Beach
 Artist = Ramones
-Album =
+Album = Rocket to Russia
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -704,7 +704,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Brass in Pocket
 Artist = The Pretenders
-Album =
+Album = Pretenders
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -733,7 +733,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Iron Lung
 Artist = Radiohead
-Album =
+Album = The Bends
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -762,7 +762,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Buddy Holly
 Artist = Weezer
-Album =
+Album = Weezer (The Blue Album)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -915,7 +915,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Song with a Mission
 Artist = The Sounds
-Album =
+Album = Dying to Say This to You
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -944,7 +944,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hard to Handle
 Artist = The Black Crowes
-Album =
+Album = Shake Your Money Maker
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -973,7 +973,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Gimme Three Steps
 Artist = Lynyrd Skynyrd
-Album =
+Album = (Pronounced 'Lĕh-'nérd 'Skin-'nérd)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1002,7 +1002,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Limelight
 Artist = Rush
-Album =
+Album = Moving Pictures
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1060,7 +1060,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Number of the Beast
 Artist = Iron Maiden
-Album =
+Album = The Number of the Beast
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1149,7 +1149,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Last Train to Clarksville
 Artist = The Monkees
-Album =
+Album = The Monkees
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
