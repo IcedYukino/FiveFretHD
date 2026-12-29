@@ -3535,7 +3535,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Indestructible
 Artist = Disturbed
-Album =
+Album = Indestructible
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3564,7 +3564,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Inside the Fire
 Artist = Disturbed
-Album =
+Album = Indestructible
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3593,7 +3593,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Perfect Insanity
 Artist = Disturbed
-Album =
+Album = Indestructible
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5513,7 +5513,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Curse
 Artist = Killswitch Engage
-Album =
+Album = As Daylight Dies
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
