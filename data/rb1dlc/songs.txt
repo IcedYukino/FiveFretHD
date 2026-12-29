@@ -1934,7 +1934,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Crushcrushcrush
 Artist = Paramore
-Album =
+Album = Riot!
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
