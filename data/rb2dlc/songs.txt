@@ -59,7 +59,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bad Omen
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -88,7 +88,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Conjuring
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -117,7 +117,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Devil's Island
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -146,7 +146,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Good Mourning/Black Friday
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -175,7 +175,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Ain't Superstitious
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -204,7 +204,7 @@ Diff_Real_Keys = -1
 [song]
 Name = My Last Words
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -233,7 +233,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Wake Up Dead
 Artist = Megadeth
-Album =
+Album = Peace Sells... But Who's Buying?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -726,7 +726,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Blood Sugar Sex Magik
 Artist = Red Hot Chili Peppers
-Album =
+Album = Blood Sugar Sex Magik
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
