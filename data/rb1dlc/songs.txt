@@ -1729,7 +1729,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Casey Jones
 Artist = Grateful Dead
-Album =
+Album = Workingman's Dead
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1758,7 +1758,7 @@ Diff_Real_Keys = -1
 [song]
 Name = China Cat Sunflower
 Artist = Grateful Dead
-Album =
+Album = Aoxomoxoa
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1787,7 +1787,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Franklin's Tower
 Artist = Grateful Dead
-Album =
+Album = Blues for Allah
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1816,7 +1816,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Need a Miracle
 Artist = Grateful Dead
-Album =
+Album = Shakedown Street
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1845,7 +1845,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sugar Magnolia
 Artist = Grateful Dead
-Album =
+Album = American Beauty
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1872,9 +1872,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Truckin
+Name = Truckin'
 Artist = Grateful Dead
-Album =
+Album = American Beauty
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3100,7 +3100,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hysteria
 Artist = Muse
-Album =
+Album = Absolution
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3215,8 +3215,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Hier Kommt Alex
-Artist = Toten Hosen Die Toten Hosen
-Album =
+Artist = Die Toten Hosen
+Album = Ein kleines bisschen Horrorschau
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4438,7 +4438,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Down at the Whisky
 Artist = Mötley Crüe
-Album =
+Album = Saints of Los Angeles
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5221,7 +5221,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Electric Crown
 Artist = Testament
-Album =
+Album = The Ritual
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
