@@ -2052,7 +2052,7 @@ Diff_Real_Keys = -1
 [song]
 Name = D.O.A.
 Artist = The Haunted
-Album =
+Album = One Kill Wonder
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3042,7 +3042,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Countdown to Insanity
 Artist = H-Blockx
-Album =
+Album = Open Letter to a Friend
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4612,7 +4612,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Closer to the Heart
 Artist = Rush
-Album =
+Album = A Farewell to Kings
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5105,7 +5105,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Devour
 Artist = Shinedown
-Album =
+Album = The Sound of Madness
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5134,7 +5134,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Junkies for Fame
 Artist = Shinedown
-Album =
+Album = The Sound of Madness
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5308,7 +5308,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Face Down in the Dirt
 Artist = Mötley Crüe
-Album =
+Album = Saints of Los Angeles
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
