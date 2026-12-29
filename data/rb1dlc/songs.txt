@@ -1468,7 +1468,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Complete Control
 Artist = The Clash
-Album =
+Album = The Clash
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1642,7 +1642,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Collector
 Artist = Nine Inch Nails
-Album =
+Album = With Teeth
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1671,7 +1671,7 @@ Diff_Real_Keys = -1
 [song]
 Name = March of the Pigs
 Artist = Nine Inch Nails
-Album =
+Album = The Downward Spiral
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1700,7 +1700,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Perfect Drug
 Artist = Nine Inch Nails
-Album =
+Album = Lost Highway (Original Motion Picture Soundtrack)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2897,7 +2897,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Date with the Night
 Artist = Yeah Yeah Yeahs
-Album =
+Album = Fever to Tell
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2955,7 +2955,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Train in Vain (Stand by Me)
 Artist = The Clash
-Album =
+Album = London Calling
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3796,7 +3796,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Bullets & Guns
 Artist = Them Terribles
-Album =
+Album = Rock, Paper, Terribles
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5018,7 +5018,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Burn
 Artist = Nine Inch Nails
-Album =
+Album = Natural Born Killers (Original Motion Picture Soundtrack)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5047,7 +5047,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Capital G
 Artist = Nine Inch Nails
-Album =
+Album = Year Zero
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5076,7 +5076,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Last
 Artist = Nine Inch Nails
-Album =
+Album = Broken
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5745,7 +5745,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All Over Again
 Artist = Locksley
-Album =
+Album = Don't Make Me Wait
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
