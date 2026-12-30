@@ -2750,7 +2750,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Red Tandy
 Artist = The Mother Hips
-Album =
+Album = Red Tandy
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3187,7 +3187,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Monsoon
 Artist = Tokio Hotel
-Album =
+Album = Scream
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3244,8 +3244,8 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Manu Chao
-Artist = Wampas Les Wampas
-Album =
+Artist = Les Wampas
+Album = Never Trust a Guy Who After Having Been a Punk, Is Now Playing Electro
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4496,7 +4496,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Who's Going Home with You Tonight?
 Artist = Trapt
-Album =
+Album = Only Through the Pain
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4525,7 +4525,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Promised Land
 Artist = Vesuvius
-Album =
+Album = The Rocker (Original Motion Picture Soundtrack)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5250,7 +5250,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Yomp
 Artist = Thenewno2
-Album =
+Album = You Are Here
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
