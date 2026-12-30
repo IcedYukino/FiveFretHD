@@ -3738,7 +3738,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Girls Who Play Guitars
 Artist = Maxïmo Park
-Album =
+Album = Our Earthly Pleasures
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3916,7 +3916,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hammerhead
 Artist = The Offspring
-Album =
+Album = Rise and Fall, Rage and Grace
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5658,7 +5658,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Girls on Film
 Artist = Duran Duran
-Album =
+Album = Duran Duran
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
