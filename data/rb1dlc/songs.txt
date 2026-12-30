@@ -2402,7 +2402,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Simple Man
 Artist = Lynyrd Skynyrd
-Album =
+Album = (Pronounced 'Lĕh-'nérd 'Skin-'nérd)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2431,7 +2431,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Saints of Los Angeles
 Artist = Mötley Crüe
-Album =
+Album = Saints of Los Angeles
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5803,7 +5803,7 @@ Diff_Real_Keys = -1
 [song]
 Name = She Does
 Artist = Locksley
-Album =
+Album = Don't Make Me Wait
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
