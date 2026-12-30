@@ -5249,7 +5249,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Yomp
-Artist = Thenewno2
+Artist = thenewno2
 Album = You Are Here
 Year =
 Genre =
