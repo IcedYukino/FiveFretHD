@@ -1207,7 +1207,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Don't Look Back in Anger
 Artist = Oasis
-Album =
+Album = (What's the Story) Morning Glory?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1236,7 +1236,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Live Forever
 Artist = Oasis
-Album =
+Album = Definitely Maybe
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1265,7 +1265,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Wonderwall
 Artist = Oasis
-Album =
+Album = (What's the Story) Morning Glory?
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1352,7 +1352,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Siva
 Artist = Smashing Pumpkins
-Album =
+Album = Gish
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1410,7 +1410,7 @@ Diff_Real_Keys = -1
 [song]
 Name = We Care a Lot
 Artist = Faith No More
-Album =
+Album = Introduce Yourself
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4641,7 +4641,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Working Man (Vault Edition)
 Artist = Rush
-Album =
+Album = Rush
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
