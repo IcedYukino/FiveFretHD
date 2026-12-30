@@ -5600,7 +5600,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Girl U Want (Rock Band Re-Record)
 Artist = Devo
-Album =
+Album = Freedom of Choice
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5629,7 +5629,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Through Being Cool (Rock Band Re-Record)
 Artist = Devo
-Album =
+Album = New Traditionalists
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5687,7 +5687,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rio
 Artist = Duran Duran
-Album =
+Album = Rio
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5716,7 +5716,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Get Your Rock On
 Artist = The Janitors
-Album =
+Album = The American Mall (Original Motion Picture Soundtrack)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5761,7 +5761,7 @@ Playlist_Track = 198
 Tags = -1
 Icon = rb1dlc
 
-Diff_Band = 
+Diff_Band =
 Diff_Guitar = 
 Diff_Bass = 
 Diff_Drums =
@@ -5774,7 +5774,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Don't Make Me Wait
 Artist = Locksley
-Album =
+Album = Don't Make Me Wait
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5832,7 +5832,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Shhh....
 Artist = The Darkest of the Hillside Thickets
-Album =
+Album = The Shadow Out of Tim
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5861,7 +5861,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Skullcrusher Mountain
 Artist = Jonathan Coulton
-Album =
+Album = Where Tradition Meets Tomorrow
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5888,9 +5888,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Livin' at the Corner of Dude & Catastrophe
-Artist = MC Frontalot feat. Brad Sucks
-Album =
+Name = Livin' at the Corner of Dude & Catastrophe (ft. Brad Sucks)
+Artist = MC Frontalot
+Album = Secrets from the Future
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -6012,7 +6012,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Charlene (I'm Right Behind You)
 Artist = Stephen and the Colberts
-Album =
+Album = Charlene (I'm Right Behind You) - Single
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
