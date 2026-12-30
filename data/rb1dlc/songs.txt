@@ -1613,7 +1613,7 @@ Diff_Real_Keys = -1
 [song]
 Name = El Scorcho
 Artist = Weezer
-Album =
+Album = Pinkerton
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4349,9 +4349,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Dreamin
+Name = Dreamin'
 Artist = Weezer
-Album =
+Album = Weezer (The Red Album)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4380,7 +4380,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Greatest Man That Ever Lived
 Artist = Weezer
-Album =
+Album = Weezer (The Red Album)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4409,7 +4409,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Troublemaker
 Artist = Weezer
-Album =
+Album = Weezer (The Red Album)
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
