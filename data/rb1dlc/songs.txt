@@ -1323,7 +1323,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Working Man
 Artist = Rush
-Album =
+Album = Rush
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1381,7 +1381,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Roam
 Artist = The B-52's
-Album =
+Album = Cosmic Thing
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -1553,9 +1553,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Why Do You Love Me
+Name = Why Do You Love Me?
 Artist = Garbage
-Album =
+Album = Bleed Like Me
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2255,7 +2255,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Still Alive
 Artist = GLaDOS
-Album =
+Album = Portal
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2344,7 +2344,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sprode
 Artist = Freezepop
-Album =
+Album = Hi-Five My Remix
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2868,7 +2868,7 @@ Diff_Real_Keys = -1
 [song]
 Name = This Ain't a Scene, It's an Arms Race
 Artist = Fall Out Boy
-Album =
+Album = Infinity on High
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -2984,7 +2984,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Kool Thing
 Artist = Sonic Youth
-Album =
+Album = Goo
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3071,7 +3071,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Perfekte Welle
 Artist = Juli
-Album =
+Album = Es ist Juli
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3129,7 +3129,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Rock 'n' Roll Star
 Artist = Oasis
-Album =
+Album = Definitely Maybe
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3158,7 +3158,7 @@ Diff_Real_Keys = -1
 [song]
 Name = New Wave
 Artist = Pleymo
-Album =
+Album = Episode 2: Medicine Cake
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3709,7 +3709,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Moving to Seattle
 Artist = The Material
-Album =
+Album = Tomorrow
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -3885,9 +3885,9 @@ Diff_Real_Bass = -1
 Diff_Real_Keys = -1
 ---
 [song]
-Name = Rock n' Roll Dream
+Name = Rock 'n' Roll Dream
 Artist = Crooked X
-Album =
+Album = Crooked X
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -4467,7 +4467,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Time Is Running Out
 Artist = Papa Roach
-Album =
+Album = The Paramour Sessions
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5163,7 +5163,7 @@ Diff_Real_Keys = -1
 [song]
 Name = They Say
 Artist = Scars on Broadway
-Album =
+Album = Scars on Broadway
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5192,7 +5192,7 @@ Diff_Real_Keys = -1
 [song]
 Name = This Is It
 Artist = Staind
-Album =
+Album = The Illusion of Progress
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
@@ -5337,7 +5337,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Life Is Beautiful
 Artist = Sixx:A.M.
-Album =
+Album = The Heroin Diaries
 Year =
 Genre =
 Charter = <color=#0078ff>Harmonix</color>
