@@ -117,7 +117,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Back in the Game
 Artist = Airbourne
-Album =
+Album = Black Dog Barking
 Year =
 Genre =
 Charter = 
@@ -2611,7 +2611,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Ghost Walking
 Artist = Lamb of God
-Album =
+Album = Resolution
 Year =
 Genre =
 Charter = 
@@ -3423,7 +3423,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Take a Walk
 Artist = Passion Pit
-Album =
+Album = Gossamer
 Year =
 Genre =
 Charter = 
@@ -5250,7 +5250,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Strife
 Artist = Trivium
-Album =
+Album = Vengeance Falls
 Year =
 Genre =
 Charter = 
