@@ -65,7 +65,7 @@ function sanitizeArtworkPart(value, { stripSpecial = false, asciiOnly = false } 
     let out = String(value || "").normalize("NFC");
 
     if (asciiOnly) {
-        out = stripDiacritics(out).replace(/[^\x20-\x7E]/g, "");
+        out = stripDiacritics(out).replace(/[^\x20\x7E]/g, "");
     }
 
     if (stripSpecial) {
