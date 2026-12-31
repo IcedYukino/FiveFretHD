@@ -717,4 +717,3 @@ async function loadInboxMessage(file) {
         if (bodyEl) bodyEl.innerText = "Error loading update.";
     }
 }
-```[cite: 6]
