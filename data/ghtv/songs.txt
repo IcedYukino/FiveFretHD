@@ -1,0 +1,5800 @@
+[song]
+Name = Also Am I
+Artist = 36 Crazyfists
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 1
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Right Back at It Again
+Artist = A Day to Remember
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 2
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girl's Not Grey
+Artist = AFI
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 3
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Black Me Out
+Artist = Against Me!
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 4
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Back in the Game
+Artist = Airbourne
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 5
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Stone
+Artist = Alice in Chains
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 6
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Left Hand Free
+Artist = Alt-J
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 7
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Addicted to Pain
+Artist = Alter Bridge
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 8
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cry of Achilles
+Artist = Alter Bridge
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 9
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Best Day of My Life
+Artist = American Authors
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 10
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Know I'm No Good
+Artist = Amy Winehouse
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 11
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A Heartbreak
+Artist = Angus & Julia Stone
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 12
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Got the Time
+Artist = Anthrax
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 13
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Gravedigger
+Artist = Architects
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 14
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Final Episode (Let's Change the Channel)
+Artist = Asking Alexandria
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 15
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cochise
+Artist = Audioslave
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 16
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Asleep at the Wheel
+Artist = Band of Skulls
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 17
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Have a Problem
+Artist = Beartooth
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 18
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sounds Like Balloons
+Artist = Biffy Clyro
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 19
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = That Fire
+Artist = Black Tide
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 20
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fallen Angels
+Artist = Black Veil Brides
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 21
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = In the End
+Artist = Black Veil Brides
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 22
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rollercoaster
+Artist = Bleachers
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 23
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = All the Small Things
+Artist = Blink-182
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 24
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sometimes
+Artist = Blitz Kids
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 25
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hanging on the Telephone
+Artist = Blondie
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 26
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Thunder on the Mountain
+Artist = Bob Dylan
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 27
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = More Than a Feeling
+Artist = Boston
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 28
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Leave It Alone
+Artist = Broken Bells
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 29
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Lazy Song
+Artist = Bruno Mars
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 30
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Temper Temper
+Artist = Bullet for My Valentine
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 31
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Feel So Close
+Artist = Calvin Harris
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 32
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Before He Cheats
+Artist = Carrie Underwood
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 33
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Kathleen
+Artist = Catfish and the Bottlemen
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 34
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Famous
+Artist = Charli XCX
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 35
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Be Cruel
+Artist = Cheap Trick
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 36
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Clincher
+Artist = Chevelle
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 37
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Dark Sunglasses
+Artist = Chrissie Hynde
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 38
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Louder Than Ever
+Artist = Cold War Kids
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 39
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Pedestrian at Best
+Artist = Courtney Barnett
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 40
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rise Up (ft. Tom Morello)
+Artist = Cypress Hill
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 41
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Can't Be My Girl
+Artist = Darwin Deez
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 42
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Valentine's Day
+Artist = David Bowie
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 43
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Weatherman
+Artist = Dead Sara
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 44
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Brainfreeze
+Artist = Decade
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 45
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Diamond Eyes
+Artist = Deftones
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 46
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Down with the Sickness
+Artist = Disturbed
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 47
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = You Wanna Know
+Artist = Don Broco
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 48
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Looking Glass
+Artist = Dream Theater
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 49
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rimbaud Eyes
+Artist = Dum Dum Girls
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 50
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cool Kids
+Artist = Echosmith
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 51
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sing
+Artist = Ed Sheeran
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 52
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Grounds for Divorce
+Artist = Elbow
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 53
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Epic
+Artist = Faith No More
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 54
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Songs Know What You Did in the Dark (Light Em Up)
+Artist = Fall Out Boy
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 55
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Handlebars
+Artist = Flobots
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 56
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = New Horizons
+Artist = Flyleaf
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 57
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Coming of Age
+Artist = Foster the People
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 58
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Stacy's Mom
+Artist = Fountains of Wayne
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 59
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = It Must Really Suck to Be Four Year Strong Right Now
+Artist = Four Year Strong
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 60
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Why Am I the One
+Artist = Fun
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 61
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Finale
+Artist = Funeral Party
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 62
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Owe You a Thang
+Artist = Gary Clark, Jr.
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 63
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = No Shows
+Artist = Gerard Way
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 64
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girls & Boys
+Artist = Good Charlotte
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 65
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = American Idiot
+Artist = Green Day
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 66
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Oh Love
+Artist = Green Day
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 67
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Struggle
+Artist = Grizfolk
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 68
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shark Attack
+Artist = Grouplove
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 69
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Wire
+Artist = Haim
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 70
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Can't Let Go
+Artist = Heaven's Basement
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 71
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Chasing the Sun
+Artist = Hilary Duff
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 72
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Use Me
+Artist = Hinder
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 73
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Like You So Much Better When You're Naked
+Artist = Ida Maria
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 74
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lust for Life
+Artist = Iggy Pop
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 75
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Deliver Us
+Artist = In Flames
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 76
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Drive
+Artist = Incubus
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 77
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Coconut Dracula
+Artist = Islander
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 78
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lazaretto
+Artist = Jack White
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 79
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = What Doesn't Kill You
+Artist = Jake Bugg
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 80
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hold Back the River
+Artist = James Bay
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 81
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = California (Cast Iron Soul)
+Artist = Jamestown Revival
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 82
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Are You Gonna Be My Girl
+Artist = Jet
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 83
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Always with Me, Always with You
+Artist = Joe Satriani
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 84
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Breaking the Law
+Artist = Judas Priest
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 85
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Give Up
+Artist = Kevin Rudolf
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 86
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = In Due Time
+Artist = Killswitch Engage
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 87
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sex on Fire
+Artist = Kings of Leon
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 88
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Come with Me Now
+Artist = Kongos
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 89
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Freak on a Leash
+Artist = Korn
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 90
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Ghost Walking
+Artist = Lamb of God
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 91
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Are You Gonna Go My Way
+Artist = Lenny Kravitz
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 92
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = My Own Worst Enemy
+Artist = Lit
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 93
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cult of Personality
+Artist = Living Colour
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 94
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Love Rears Its Ugly Head
+Artist = Living Colour
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 95
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Blue, The Green
+Artist = Lonely the Brave
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 96
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Shake It Little Tina
+Artist = Low Cut Connie
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 97
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = That's My Kind of Night
+Artist = Luke Bryan
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 98
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Disposable Teens
+Artist = Marilyn Manson
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 99
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Move Shake Hide
+Artist = Marmozets
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 100
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = High Road
+Artist = Mastodon
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 101
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hangar 18
+Artist = Megadeth
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 102
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Time to Pretend
+Artist = MGMT
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 103
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Float On
+Artist = Modest Mouse
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 104
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Only Son of the Widow from Nain
+Artist = Mudhoney
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 105
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Na Na Na (Na Na Na Na Na Na Na Na Na)
+Artist = My Chemical Romance
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 106
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Everybody Talks
+Artist = Neon Trees
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 107
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Harlem
+Artist = New Politics
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 108
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Edge of a Revolution
+Artist = Nickelback
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 109
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Vultures and Sharks
+Artist = Oceans Ate Alaska
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 110
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little Talks
+Artist = Of Monsters and Men
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 111
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Live While We're Young
+Artist = One Direction
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 112
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Counting Stars
+Artist = OneRepublic
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 113
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = According to You
+Artist = Orianthi
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 114
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Girls/Girls/Boys
+Artist = Panic! at the Disco
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 115
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cowboys from Hell
+Artist = Pantera
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 116
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Still Into You
+Artist = Paramore
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 117
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Let Her Go
+Artist = Passenger
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 118
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Take a Walk
+Artist = Passion Pit
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 119
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hit Me with Your Best Shot (Live)
+Artist = Pat Benatar
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 120
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sirens
+Artist = Pearl Jam
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 121
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Try
+Artist = Pink
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 122
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Forever
+Artist = Puppy
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 123
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Want It All
+Artist = Queen
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 124
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Eyes of a Stranger
+Artist = Queensrÿche
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 125
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The One I Love
+Artist = R.E.M.
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 126
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bulls on Parade
+Artist = Rage Against the Machine
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 127
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Guerrilla Radio
+Artist = Rage Against the Machine
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 128
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Round and Round
+Artist = Ratt
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 129
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = It's Real
+Artist = Real Estate
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 130
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Higher Ground
+Artist = Red Hot Chili Peppers
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 131
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hell Yeah
+Artist = Rev Theory
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 132
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Satellite
+Artist = Rise Against
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 133
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Come On Over
+Artist = Royal Blood
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 134
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Limelight
+Artist = Rush
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 135
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nearly Lost You
+Artist = Screaming Trees
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 136
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Wanna Dance (But I Don't Know How)
+Artist = Skaters
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 137
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Feed the Mantaray
+Artist = Slaves
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 138
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bitter Rivals
+Artist = Sleigh Bells
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 139
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Before I Forget
+Artist = Slipknot
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 140
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Misery
+Artist = Soul Asylum
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 141
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Black Rain
+Artist = Soundgarden
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 142
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Spoonman
+Artist = Soundgarden
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 143
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Friday Night, Don't Ever Let It End
+Artist = Spector
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 144
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = City
+Artist = Spring King
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 145
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Elevated
+Artist = State Champs
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 146
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cold Shot
+Artist = Stevie Ray Vaughan and Double Trouble
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 147
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = In Too Deep
+Artist = Sum 41
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 148
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Medicine
+Artist = Sunset Sons
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 149
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Remember
+Artist = Sunset Sons
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 150
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Demon Dance
+Artist = Surfer Blood
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 151
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Chop Suey!
+Artist = System of a Down
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 152
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Hunger Strike
+Artist = Temple of the Dog
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 153
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tribute
+Artist = Tenacious D
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 154
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Modern Day Cowboy
+Artist = Tesla
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 155
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Another is Waiting
+Artist = The Avett Brothers
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 156
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Don't Let Me Be Lonely
+Artist = The Band Perry
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 157
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Gold on the Ceiling
+Artist = The Black Keys
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 158
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Tighten Up
+Artist = The Black Keys
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 159
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Fought the Law
+Artist = The Clash
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 160
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Little Games
+Artist = The Colourist
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 161
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Bohemian Like You
+Artist = The Dandy Warhols
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 162
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Love Don't Die
+Artist = The Fray
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 163
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Handwritten
+Artist = The Gaslight Anthem
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 164
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Rollin' and Tumblin'
+Artist = The Gaslight Anthem
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 165
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Whirring
+Artist = The Joy Formidable
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 166
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Coming of Age
+Artist = The Karma Killers
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 167
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = We Are Done
+Artist = The Madden Brothers
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 168
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = San Francisco
+Artist = The Mowgli's
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 169
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Kids Aren't Alright
+Artist = The Offspring
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 170
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Who Needs You
+Artist = The Orwells
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 171
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Better Than It Ever Could Be
+Artist = The Preatures
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 172
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Going to Hell
+Artist = The Pretty Reckless
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 173
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Heaven
+Artist = The Psychedelic Furs
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 174
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Rifle's Spiral
+Artist = The Shins
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 175
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Under Cover of Darkness
+Artist = The Strokes
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 176
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Somebody to You (ft. Demi Lovato)
+Artist = The Vamps
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 177
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Metal Zone
+Artist = The Vines
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 178
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Under the Pressure
+Artist = The War on Drugs
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 179
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Fell in Love with a Girl
+Artist = The White Stripes
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 180
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Ocean
+Artist = Tonight Alive
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 181
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Strife
+Artist = Trivium
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 182
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nine Lives
+Artist = Turbowolf
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 183
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Lazerray
+Artist = TV on the Radio
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 184
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = A-Punk
+Artist = Vampire Weekend
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 185
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sweet Remain
+Artist = Vista Chino
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 186
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Red Hands
+Artist = Walk off the Earth
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 187
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Cherry Pie
+Artist = Warrant
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 188
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Sometimes She Cries
+Artist = Warrant
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 189
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Demon to Lean On
+Artist = Wavves
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 190
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Nobody Move, Nobody Get Hurt
+Artist = We Are Scientists
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 191
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = The Best Thing (That Never Happened)
+Artist = We Are the In Crowd
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 192
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Buddy Holly
+Artist = Weezer
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 193
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = At Night in Dreams
+Artist = White Denim
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 194
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Thunder Kiss '65
+Artist = White Zombie
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 195
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = Moaning Lisa Smile
+Artist = Wolf Alice
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 196
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = American You
+Artist = Yelawolf
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 197
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = King of the World
+Artist = Young Rising Sons
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 198
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Want You to Know (ft. Selena Gomez)
+Artist = Zedd
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 199
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
+[song]
+Name = I Gotsta Get Paid
+Artist = ZZ Top
+Album =
+Year =
+Genre =
+Charter = 
+Song_Length =
+Preview_Start_Time =
+Preview_End_Time =
+Track =
+Album_Track =
+Date_Released =
+Rating =
+Playlist = Guitar Hero TV
+Playlist_Track = 200
+Tags = -1
+Icon = ghtv
+
+Diff_Band = 
+Diff_Guitar = 
+Diff_Bass =
+Diff_Drums =
+Diff_Vocals =
+Diff_Keys = -1
+Diff_Real_Guitar = -1
+Diff_Real_Bass = -1
+Diff_Real_Keys = -1
+---
