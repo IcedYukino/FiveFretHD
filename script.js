@@ -53,74 +53,21 @@ const MONTHS = [
     "July", "August", "September", "October", "November", "December"
 ];
 
-function escapeHtml(value) {
-    return String(value ?? "")
-        .replace(/&/g, "&")
-        .replace(/</g, "<")
-        .replace(/>/g, ">")
-        .replace(/"/g, """)
-        .replace(/'/g, "'");
-}
-
-function formatCharterHtml(rawCharter) {
-    const text = String(rawCharter || "").trim();
-    if (!text) return `<span style="color:#0aa3ff">Harmonix</span>`;
-
-    const colorTagRegex = /<\/?color(?:\s*=\s*["']?([^"'>\s]+)["']?)?>/gi;
-    let result = "";
-    let lastIndex = 0;
-    const openColors = [];
-
-    for (const match of text.matchAll(colorTagRegex)) {
-        const index = match.index ?? 0;
-        result += escapeHtml(text.slice(lastIndex, index));
-
-        const fullTag = match[0];
-        const isClosing = fullTag.startsWith("</");
-
-        if (!isClosing) {
-            const rawColor = (match[1] || "").trim();
-            const safeColor = /^(#[0-9a-f]{3,8}|[a-z]+)$/i.test(rawColor) ? rawColor : "#0aa3ff";
-            openColors.push(safeColor);
-            result += `<span style="color:${safeColor}">`;
-        } else if (openColors.length > 0) {
-            openColors.pop();
-            result += "</span>";
-        }
-
-        lastIndex = index + fullTag.length;
-    }
-
-    result += escapeHtml(text.slice(lastIndex));
-    while (openColors.length > 0) {
-        openColors.pop();
-        result += "</span>";
-    }
-
-    return result;
-}
-
 function stripDiacritics(value) {
     return String(value || "")
         .normalize("NFD")
         .replace(/[\u0300-\u036f]/g, "");
 }
 
-function sanitizeArtworkPart(value, { stripPunctuation = false, asciiOnly = false } = {}) {
+function sanitizeArtworkPart(value, { stripSpecial = false, asciiOnly = false } = {}) {
     let out = String(value || "").normalize("NFC");
 
     if (asciiOnly) {
         out = stripDiacritics(out).replace(/[^\x20-\x7E]/g, "");
     }
 
-    // Windows-forbidden chars (including ':') + control chars
-    out = out.replace(/[\\/:*?"<>|\u0000-\u001F]/g, "");
-
-    if (stripPunctuation) {
-        out = out
-            .replace(/[’‘`]/g, "'")
-            .replace(/[“”]/g, '"')
-            .replace(/['"(),.!?&]/g, "");
+    if (stripSpecial) {
+        out = out.replace(/[\\/*?"<>|:]/g, "");
     }
 
     return out.replace(/\s+/g, " ").trim();
@@ -135,9 +82,9 @@ function buildCoverCandidates(artist = "", album = "", title = "") {
     ];
 
     const modes = [
-        { stripPunctuation: false, asciiOnly: false },
-        { stripPunctuation: true, asciiOnly: false },
-        { stripPunctuation: true, asciiOnly: true }
+        { stripSpecial: false, asciiOnly: false },
+        { stripSpecial: true, asciiOnly: false },
+        { stripSpecial: true, asciiOnly: true }
     ];
 
     for (const [rawArtist, rawPart] of combos) {
@@ -299,15 +246,11 @@ async function fetchAllSongs(forceRefresh = false) {
         })
     );
 
-    const loaded = results
+    allSongsCache = results
         .filter((r) => r.status === "fulfilled")
         .flatMap((r) => r.value);
 
-    if (loaded.length > 0 || forceRefresh) {
-        allSongsCache = loaded;
-    }
-
-    return loaded;
+    return allSongsCache;
 }
 
 function updateSongCount(count) {
@@ -334,8 +277,7 @@ async function loadSongs(tab, forceRefresh = false) {
         displaySongs(songs);
         updateSongCount(songs.length);
     } catch (err) {
-        console.error("Error loading songs from text files", err);
-        updateSongCount(0);
+        console.warn("Error loading songs from text files", err);
     }
 }
 
@@ -375,14 +317,14 @@ function displaySongs(songList) {
 
         card.innerHTML = `
 <div class="cover-container">
-<img class="song-cover" src="${song.cover}" alt="${escapeHtml(song.title)} album cover" loading="lazy" decoding="async">
+<img class="song-cover" src="${song.cover}" alt="${song.title} album cover" loading="lazy" decoding="async">
 ${coverTag}
 </div>
-<h3><a class="song-download" href="${escapeHtml(file)}" download>${escapeHtml(song.title)}</a></h3>
-<p>${escapeHtml(song.artist)}</p>
+<h3><a class="song-download" href="${file}" download>${song.title}</a></h3>
+<p>${song.artist}</p>
 <div class="genre-row">
-${song.category ? `<img class="source-icon" src="./assets/${encodeURIComponent(song.category)}.png" alt="${escapeHtml(song.category)}" loading="lazy" decoding="async">` : ""}
-<span class="genre-tag ${genreClass}">${escapeHtml(song.genre || "")}</span>
+${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${song.category}" loading="lazy" decoding="async">` : ""}
+<span class="genre-tag ${genreClass}">${song.genre || ""}</span>
 <span class="song-rating ${rating}">${rating}</span>
 </div>
 <div class="difficulty-dropdown">
@@ -452,22 +394,24 @@ function openSongInfo(song) {
     document.getElementById("info-release").innerText = formatReleaseDate(song.release);
 
     const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
-    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${escapeHtml(song.genre || "")}</span>`;
+    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${song.genre || ""}</span>`;
 
     const infoSource = document.getElementById("info-source");
     if (infoSource) {
         const sourceName = SOURCE_NAMES[song.category] || song.category || "";
         infoSource.innerHTML = `
 <span class="source-row">
-  ${song.category ? `<img class="source-icon" src="./assets/${encodeURIComponent(song.category)}.png" alt="${escapeHtml(sourceName)}">` : ""}
-  <span>${escapeHtml(sourceName)}</span>
+  ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${sourceName}">` : ""}
+  <span>${sourceName}</span>
 </span>`;
     }
 
     const ratingText = RATING_NAMES[rating] || rating;
-    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${escapeHtml(ratingText)}</span>`;
+    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${ratingText}</span>`;
 
-    document.getElementById("info-charter").innerHTML = formatCharterHtml(song.charter);
+    document.getElementById("info-charter").innerHTML = song.charter
+        ? song.charter
+        : `<span style="color:#0aa3ff">Harmonix</span>`;
 
     document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
     document.getElementById("info-bass").innerHTML = createDifficulty(song.difficulty?.bass);
@@ -773,3 +717,4 @@ async function loadInboxMessage(file) {
         if (bodyEl) bodyEl.innerText = "Error loading update.";
     }
 }
+```[cite: 6]
