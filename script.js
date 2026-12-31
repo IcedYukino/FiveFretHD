@@ -164,13 +164,10 @@ function resolveCoverUrl(entry, artist = "", album = "", title = "", candidates 
 function applyCoverFallback(imgEl, candidates = []) {
     if (!imgEl) return;
 
-    if (Array.isArray(candidates) && candidates.length > 0) {
-        imgEl.dataset.coverCandidates = JSON.stringify(candidates);
-        imgEl.dataset.coverIndex = "0";
-    } else if (!imgEl.dataset.coverCandidates) {
-        imgEl.dataset.coverCandidates = "[]";
-        imgEl.dataset.coverIndex = "0";
-    }
+    const list = Array.isArray(candidates) ? candidates : [];
+    imgEl.dataset.coverCandidates = JSON.stringify(list);
+    imgEl.dataset.coverIndex = "0";
+    delete imgEl.dataset.fallbackApplied;
 
     imgEl.onerror = () => {
         let queue = [];
@@ -181,7 +178,7 @@ function applyCoverFallback(imgEl, candidates = []) {
         }
 
         let idx = parseInt(imgEl.dataset.coverIndex || "0", 10) + 1;
-        while (idx < queue.length && queue[idx] === imgEl.currentSrc) {
+        while (idx < queue.length && (!queue[idx] || imgEl.src.endsWith(queue[idx].replace(/^\.\//, "")))) {
             idx++;
         }
 
@@ -195,10 +192,6 @@ function applyCoverFallback(imgEl, candidates = []) {
         imgEl.dataset.fallbackApplied = "true";
         imgEl.src = FALLBACK_COVER_URL;
     };
-
-    if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
-        delete imgEl.dataset.fallbackApplied;
-    }
 }
 
 window.addEventListener("DOMContentLoaded", async () => {
@@ -306,11 +299,15 @@ async function fetchAllSongs(forceRefresh = false) {
         })
     );
 
-    allSongsCache = results
+    const loaded = results
         .filter((r) => r.status === "fulfilled")
         .flatMap((r) => r.value);
 
-    return allSongsCache;
+    if (loaded.length > 0 || forceRefresh) {
+        allSongsCache = loaded;
+    }
+
+    return loaded;
 }
 
 function updateSongCount(count) {
@@ -337,7 +334,8 @@ async function loadSongs(tab, forceRefresh = false) {
         displaySongs(songs);
         updateSongCount(songs.length);
     } catch (err) {
-        console.warn("Error loading songs from text files", err);
+        console.error("Error loading songs from text files", err);
+        updateSongCount(0);
     }
 }
 
@@ -442,7 +440,6 @@ function openSongInfo(song) {
 
     const infoCover = document.getElementById("info-cover");
     if (infoCover) {
-        delete infoCover.dataset.fallbackApplied;
         applyCoverFallback(infoCover, song.coverCandidates);
         infoCover.src = song.cover;
         infoCover.alt = `${song.title} album cover`;
@@ -760,4 +757,16 @@ function renderInboxList(seen) {
 
 async function loadInboxMessage(file) {
     const titleEl = document.getElementById("inbox-msg-title");
-    const bodyEl = document.getElementById("inbox-msg
+    const bodyEl = document.getElementById("inbox-msg-body");
+    if (titleEl) titleEl.innerText = formatUpdateTitle(file.name);
+    if (bodyEl) bodyEl.innerText = "Loading...";
+
+    try {
+        const res = await fetch(file.download_url);
+        const text = await res.text();
+        if (bodyEl) bodyEl.innerText = text;
+        markUpdateSeen(file.name);
+    } catch (err) {
+        if (bodyEl) bodyEl.innerText = "Error loading update.";
+    }
+}
