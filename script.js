@@ -178,7 +178,7 @@ function applyCoverFallback(imgEl, candidates = []) {
         }
 
         let idx = parseInt(imgEl.dataset.coverIndex || "0", 10) + 1;
-        while (idx < queue.length && (!queue[idx] || imgEl.src.endsWith(queue[idx].replace(/^\.\//, "")))) {
+        while (idx < queue.length && queue[idx] === imgEl.currentSrc) {
             idx++;
         }
 
@@ -249,12 +249,26 @@ function hasCoverTag(rawTags) {
 async function fetchAllSongs(forceRefresh = false) {
     if (allSongsCache && !forceRefresh) return allSongsCache;
 
+    const failures = [];
+
     const results = await Promise.allSettled(
         DATA_SUBFOLDERS.map(async (subfolder) => {
-            const res = await fetch(`./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`);
-            if (!res.ok) return [];
+            const url = `./data/${encodeURIComponent(subfolder)}/${SONGS_TXT_FILENAME}`;
+            let res;
+            try {
+                res = await fetch(url);
+            } catch (err) {
+                failures.push(`${subfolder}: ${err.message || "fetch failed"}`);
+                return [];
+            }
 
-            const entries = parseSongEntries(await res.text());
+            if (!res.ok) {
+                failures.push(`${subfolder}: HTTP ${res.status}`);
+                return [];
+            }
+
+            const rawText = (await res.text()).replace(/^\uFEFF/, "");
+            const entries = parseSongEntries(rawText);
             const parsed = [];
 
             for (const entry of entries) {
@@ -303,6 +317,8 @@ async function fetchAllSongs(forceRefresh = false) {
         .filter((r) => r.status === "fulfilled")
         .flatMap((r) => r.value);
 
+    window.__ffhdFetchFailures = failures;
+
     if (loaded.length > 0 || forceRefresh) {
         allSongsCache = loaded;
     }
@@ -316,6 +332,7 @@ function updateSongCount(count) {
 }
 
 async function loadSongs(tab, forceRefresh = false) {
+    const grid = document.getElementById("song-grid");
     try {
         const loadedSongs = await fetchAllSongs(forceRefresh);
 
@@ -333,9 +350,17 @@ async function loadSongs(tab, forceRefresh = false) {
         songs.sort((a, b) => a.title.localeCompare(b.title));
         displaySongs(songs);
         updateSongCount(songs.length);
+
+        if (songs.length === 0 && grid) {
+            const sampleFailures = (window.__ffhdFetchFailures || []).slice(0, 5).join(" | ");
+            grid.innerHTML = `<p class="empty-state">No songs loaded. ${escapeHtml(sampleFailures || "Check ./data/<subfolder>/songs.txt paths.")}</p>`;
+        }
     } catch (err) {
         console.error("Error loading songs from text files", err);
         updateSongCount(0);
+        if (grid) {
+            grid.innerHTML = `<p class="empty-state">Error loading songs: ${escapeHtml(err.message || String(err))}</p>`;
+        }
     }
 }
 
@@ -440,6 +465,7 @@ function openSongInfo(song) {
 
     const infoCover = document.getElementById("info-cover");
     if (infoCover) {
+        delete infoCover.dataset.fallbackApplied;
         applyCoverFallback(infoCover, song.coverCandidates);
         infoCover.src = song.cover;
         infoCover.alt = `${song.title} album cover`;
