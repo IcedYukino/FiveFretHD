@@ -53,40 +53,149 @@ const MONTHS = [
     "July", "August", "September", "October", "November", "December"
 ];
 
-function sanitizeArtworkPart(value) {
-    return (value || "")
-        .replace(/[\\/*?"<>|]/g, "")
-        .replace(/\s+/g, " ")
-        .trim();
+function escapeHtml(value) {
+    return String(value ?? "")
+        .replace(/&/g, "&")
+        .replace(/</g, "<")
+        .replace(/>/g, ">")
+        .replace(/"/g, """)
+        .replace(/'/g, "'");
 }
 
-function resolveCoverUrl(entry, artist = "", album = "", title = "") {
+function formatCharterHtml(rawCharter) {
+    const text = String(rawCharter || "").trim();
+    if (!text) return `<span style="color:#0aa3ff">Harmonix</span>`;
+
+    const colorTagRegex = /<\/?color(?:\s*=\s*["']?([^"'>\s]+)["']?)?>/gi;
+    let result = "";
+    let lastIndex = 0;
+    const openColors = [];
+
+    for (const match of text.matchAll(colorTagRegex)) {
+        const index = match.index ?? 0;
+        result += escapeHtml(text.slice(lastIndex, index));
+
+        const fullTag = match[0];
+        const isClosing = fullTag.startsWith("</");
+
+        if (!isClosing) {
+            const rawColor = (match[1] || "").trim();
+            const safeColor = /^(#[0-9a-f]{3,8}|[a-z]+)$/i.test(rawColor) ? rawColor : "#0aa3ff";
+            openColors.push(safeColor);
+            result += `<span style="color:${safeColor}">`;
+        } else if (openColors.length > 0) {
+            openColors.pop();
+            result += "</span>";
+        }
+
+        lastIndex = index + fullTag.length;
+    }
+
+    result += escapeHtml(text.slice(lastIndex));
+    while (openColors.length > 0) {
+        openColors.pop();
+        result += "</span>";
+    }
+
+    return result;
+}
+
+function stripDiacritics(value) {
+    return String(value || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+}
+
+function sanitizeArtworkPart(value, { stripPunctuation = false, asciiOnly = false } = {}) {
+    let out = String(value || "").normalize("NFC");
+
+    if (asciiOnly) {
+        out = stripDiacritics(out).replace(/[^\x20-\x7E]/g, "");
+    }
+
+    // Windows-forbidden chars (including ':') + control chars
+    out = out.replace(/[\\/:*?"<>|\u0000-\u001F]/g, "");
+
+    if (stripPunctuation) {
+        out = out
+            .replace(/[’‘`]/g, "'")
+            .replace(/[“”]/g, '"')
+            .replace(/['"(),.!?&]/g, "");
+    }
+
+    return out.replace(/\s+/g, " ").trim();
+}
+
+function buildCoverCandidates(artist = "", album = "", title = "") {
+    const candidates = [];
+    const combos = [
+        [artist, album],
+        [artist, title],
+        ["", title]
+    ];
+
+    const modes = [
+        { stripPunctuation: false, asciiOnly: false },
+        { stripPunctuation: true, asciiOnly: false },
+        { stripPunctuation: true, asciiOnly: true }
+    ];
+
+    for (const [rawArtist, rawPart] of combos) {
+        for (const mode of modes) {
+            const a = sanitizeArtworkPart(rawArtist, mode);
+            const p = sanitizeArtworkPart(rawPart, mode);
+            const label = rawArtist ? (p ? `${a} - ${p}` : "") : p;
+            if (!label) continue;
+
+            const url = `${ALBUM_ART_DIR}/${encodeURIComponent(label)}.png`;
+            if (!candidates.includes(url)) candidates.push(url);
+        }
+    }
+
+    return candidates;
+}
+
+function resolveCoverUrl(entry, artist = "", album = "", title = "", candidates = []) {
     const rawCover = (entry.cover || entry.artwork || "").trim();
     if (rawCover) return rawCover;
-
-    const cleanArtist = sanitizeArtworkPart(artist);
-    const cleanAlbum = sanitizeArtworkPart(album);
-    const cleanTitle = sanitizeArtworkPart(title);
-
-    if (cleanArtist && cleanAlbum) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanAlbum}`)}.png`;
-    }
-    if (cleanArtist && cleanTitle) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(`${cleanArtist} - ${cleanTitle}`)}.png`;
-    }
-    if (cleanTitle) {
-        return `${ALBUM_ART_DIR}/${encodeURIComponent(cleanTitle)}.png`;
-    }
-    return FALLBACK_COVER_URL;
+    return candidates[0] || FALLBACK_COVER_URL;
 }
 
-function applyCoverFallback(imgEl) {
+function applyCoverFallback(imgEl, candidates = []) {
     if (!imgEl) return;
+
+    if (Array.isArray(candidates) && candidates.length > 0) {
+        imgEl.dataset.coverCandidates = JSON.stringify(candidates);
+        imgEl.dataset.coverIndex = "0";
+    } else if (!imgEl.dataset.coverCandidates) {
+        imgEl.dataset.coverCandidates = "[]";
+        imgEl.dataset.coverIndex = "0";
+    }
+
     imgEl.onerror = () => {
+        let queue = [];
+        try {
+            queue = JSON.parse(imgEl.dataset.coverCandidates || "[]");
+        } catch {
+            queue = [];
+        }
+
+        let idx = parseInt(imgEl.dataset.coverIndex || "0", 10) + 1;
+        while (idx < queue.length && queue[idx] === imgEl.currentSrc) {
+            idx++;
+        }
+
+        if (idx < queue.length) {
+            imgEl.dataset.coverIndex = String(idx);
+            imgEl.src = queue[idx];
+            return;
+        }
+
         if (imgEl.dataset.fallbackApplied) return;
         imgEl.dataset.fallbackApplied = "true";
         imgEl.src = FALLBACK_COVER_URL;
     };
+
     if (imgEl.dataset.fallbackApplied && imgEl.src !== FALLBACK_COVER_URL) {
         delete imgEl.dataset.fallbackApplied;
     }
@@ -161,6 +270,7 @@ async function fetchAllSongs(forceRefresh = false) {
 
                 const artist = entry.artist || "Unknown Artist";
                 const album = entry.album || "";
+                const coverCandidates = buildCoverCandidates(artist, album, title);
 
                 parsed.push({
                     title,
@@ -176,7 +286,8 @@ async function fetchAllSongs(forceRefresh = false) {
                     isCover: hasCoverTag(entry.tags),
                     file: entry.download || entry.file || "#",
                     harm: parseInt(entry.harm, 10) || 1,
-                    cover: resolveCoverUrl(entry, artist, album, title),
+                    cover: resolveCoverUrl(entry, artist, album, title, coverCandidates),
+                    coverCandidates,
                     difficulty: {
                         guitar: parseOptionalInt(entry.diff_guitar),
                         bass: parseOptionalInt(entry.diff_bass),
@@ -266,14 +377,14 @@ function displaySongs(songList) {
 
         card.innerHTML = `
 <div class="cover-container">
-<img class="song-cover" src="${song.cover}" alt="${song.title} album cover" loading="lazy" decoding="async">
+<img class="song-cover" src="${song.cover}" alt="${escapeHtml(song.title)} album cover" loading="lazy" decoding="async">
 ${coverTag}
 </div>
-<h3><a class="song-download" href="${file}" download>${song.title}</a></h3>
-<p>${song.artist}</p>
+<h3><a class="song-download" href="${escapeHtml(file)}" download>${escapeHtml(song.title)}</a></h3>
+<p>${escapeHtml(song.artist)}</p>
 <div class="genre-row">
-${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${song.category}" loading="lazy" decoding="async">` : ""}
-<span class="genre-tag ${genreClass}">${song.genre || ""}</span>
+${song.category ? `<img class="source-icon" src="./assets/${encodeURIComponent(song.category)}.png" alt="${escapeHtml(song.category)}" loading="lazy" decoding="async">` : ""}
+<span class="genre-tag ${genreClass}">${escapeHtml(song.genre || "")}</span>
 <span class="song-rating ${rating}">${rating}</span>
 </div>
 <div class="difficulty-dropdown">
@@ -289,7 +400,7 @@ ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" 
 </div>
 `;
 
-        applyCoverFallback(card.querySelector(".song-cover"));
+        applyCoverFallback(card.querySelector(".song-cover"), song.coverCandidates);
 
         const downloadLink = card.querySelector(".song-download");
         downloadLink.addEventListener("click", (e) => e.stopPropagation());
@@ -332,7 +443,7 @@ function openSongInfo(song) {
     const infoCover = document.getElementById("info-cover");
     if (infoCover) {
         delete infoCover.dataset.fallbackApplied;
-        applyCoverFallback(infoCover);
+        applyCoverFallback(infoCover, song.coverCandidates);
         infoCover.src = song.cover;
         infoCover.alt = `${song.title} album cover`;
     }
@@ -344,21 +455,19 @@ function openSongInfo(song) {
     document.getElementById("info-release").innerText = formatReleaseDate(song.release);
 
     const genreClass = song.genre?.toLowerCase().replace(/[^a-z]/g, "") || "";
-    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${song.genre || ""}</span>`;
+    document.getElementById("info-genre").innerHTML = `<span class="genre-tag ${genreClass}">${escapeHtml(song.genre || "")}</span>`;
 
     const sourceName = SOURCE_NAMES[song.category] || song.category || "";
     document.getElementById("info-source").innerHTML = `
 <span class="source-row">
-  ${song.category ? `<img class="source-icon" src="./assets/${song.category}.png" alt="${sourceName}">` : ""}
-  <span>${sourceName}</span>
+  ${song.category ? `<img class="source-icon" src="./assets/${encodeURIComponent(song.category)}.png" alt="${escapeHtml(sourceName)}">` : ""}
+  <span>${escapeHtml(sourceName)}</span>
 </span>`;
 
     const ratingText = RATING_NAMES[rating] || rating;
-    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${ratingText}</span>`;
+    document.getElementById("info-rating").innerHTML = `<span class="song-rating ${rating}">${escapeHtml(ratingText)}</span>`;
 
-    document.getElementById("info-charter").innerHTML = song.charter
-        ? song.charter
-        : `<span style="color:#0aa3ff">Harmonix</span>`;
+    document.getElementById("info-charter").innerHTML = formatCharterHtml(song.charter);
 
     document.getElementById("info-guitar").innerHTML = createDifficulty(song.difficulty?.guitar);
     document.getElementById("info-bass").innerHTML = createDifficulty(song.difficulty?.bass);
@@ -651,16 +760,4 @@ function renderInboxList(seen) {
 
 async function loadInboxMessage(file) {
     const titleEl = document.getElementById("inbox-msg-title");
-    const bodyEl = document.getElementById("inbox-msg-body");
-    if (titleEl) titleEl.innerText = formatUpdateTitle(file.name);
-    if (bodyEl) bodyEl.innerText = "Loading...";
-
-    try {
-        const res = await fetch(file.download_url);
-        const text = await res.text();
-        if (bodyEl) bodyEl.innerText = text;
-        markUpdateSeen(file.name);
-    } catch (err) {
-        if (bodyEl) bodyEl.innerText = "Error loading update.";
-    }
-}
+    const bodyEl = document.getElementById("inbox-msg
