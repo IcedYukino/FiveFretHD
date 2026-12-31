@@ -11,7 +11,7 @@ let inboxFiles = [];
 let activeInboxFilename = null;
 
 const DATA_SUBFOLDERS = [
-    "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
+    "ghm", "ghl", "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
     "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
     "rbn2", "rbb", "rb4", "rb4dlc", "rbr", "fnfestival", "stagetour"
 ];
@@ -21,6 +21,8 @@ const ALBUM_ART_DIR = "./assets/album";
 const FALLBACK_COVER_URL = "./assets/album/null.png";
 
 const SOURCE_NAMES = {
+    "ghm": "Guitar Hero: Metallica",
+    "ghl": "Guitar Hero Live",
     "rb1": "Rock Band",
     "rb1dlc": "Rock Band DLC",
     "rb2": "Rock Band 2",
