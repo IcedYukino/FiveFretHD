@@ -12,9 +12,10 @@ let activeInboxFilename = null;
 
 const UPDATES_ART_DIR = "./assets";
 const UPDATE_BANNERS = {
+    "2026-12-24-update posts.txt": "./assets/update-posts.png",
     "2026-12-25-merry-christmas!.txt": "./assets/christmas.png",
-    "2026-12-26-new-songs.txt": "./assets/new-songs.png",
-    "2026-12-27-new-songs.txt": "./assets/new-songs.png",
+    "2026-12-26-new songs.txt": "./assets/new-songs.png",
+    "2026-12-27-new songs.txt": "./assets/new-songs.png",
     "2027-01-01-happy-new-year!.txt": "./assets/new-year.png",
 };
 
@@ -618,9 +619,10 @@ function getUpdateBannerUrl(filename) {
     if (UPDATE_BANNERS[filename]) return UPDATE_BANNERS[filename];
 
     const lower = filename.toLowerCase();
-    if (lower.includes("new-year")) return `${UPDATES_ART_DIR}/new-year.png`;
+    if (lower.includes("new-year") || lower.includes("new year")) return `${UPDATES_ART_DIR}/new-year.png`;
     if (lower.includes("christmas")) return `${UPDATES_ART_DIR}/christmas.png`;
-    if (lower.includes("new-songs")) return `${UPDATES_ART_DIR}/new-songs.png`;
+    if (lower.includes("new-songs") || lower.includes("new songs")) return `${UPDATES_ART_DIR}/new-songs.png`;
+    if (lower.includes("update-posts") || lower.includes("update posts")) return `${UPDATES_ART_DIR}/update-posts.png`;
     return "";
 }
 
