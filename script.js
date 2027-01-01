@@ -12,9 +12,10 @@ let activeInboxFilename = null;
 
 const UPDATES_ART_DIR = "./assets";
 const UPDATE_BANNERS = {
-    "2027-1-1-happy-new-year!.txt": "./assets/new-year.png",
-    "2027-01-01-happy-new-year!.txt": "./assets/new-year.png",
     "2026-12-25-merry-christmas!.txt": "./assets/christmas.png"
+    "2026-12-26-new-songs.txt": "./assets/new-songs.png",
+    "2026-12-27-new-songs.txt": "./assets/new-songs.png",
+    "2027-01-01-happy-new-year!.txt": "./assets/new-year.png",
 };
 
 const DATA_SUBFOLDERS = [
