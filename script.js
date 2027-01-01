@@ -10,6 +10,13 @@ const INBOX_STORAGE_KEY = "ffhd_seen_updates";
 let inboxFiles = [];
 let activeInboxFilename = null;
 
+const UPDATES_ART_DIR = "./assets";
+const UPDATE_BANNERS = {
+    "2027-1-1-happy-new-year!.txt": "./assets/new-year.png",
+    "2027-01-01-happy-new-year!.txt": "./assets/new-year.png",
+    "2026-12-25-merry-christmas!.txt": "./assets/christmas.png"
+};
+
 const DATA_SUBFOLDERS = [
     "ghm", "ghl", "ghtv", "rb1", "rb1dlc", "rb2", "rb2dlc", "rbn1",
     "acdc", "tbrb", "tbrbdlc", "lrb", "rb3", "rb3dlc",
@@ -606,13 +613,24 @@ function updateInboxBadge(count) {
     }
 }
 
+function getUpdateBannerUrl(filename) {
+    if (UPDATE_BANNERS[filename]) return UPDATE_BANNERS[filename];
+
+    const lower = filename.toLowerCase();
+    if (lower.includes("new-year")) return `${UPDATES_ART_DIR}/new-year.png`;
+    if (lower.includes("christmas")) return `${UPDATES_ART_DIR}/christmas.png`;
+    if (lower.includes("new-songs")) return `${UPDATES_ART_DIR}/new-songs.png`;
+    return "";
+}
+
 function parseUpdateFilename(filename) {
     const clean = filename.replace(/\.txt$/i, "");
-    const match = clean.match(/^(\d{4}-\d{2}-\d{2})[-_\s]+(.+)$/);
+    const match = clean.match(/^(\d{4}[-/]\d{1,2}[-/]\d{1,2})[-_\s]+(.+)$/);
 
     if (match) {
+        const normalizedDate = match[1].replace(/\//g, "-");
         return {
-            date: formatReleaseDate(match[1]),
+            date: formatReleaseDate(normalizedDate),
             title: match[2]
                 .replace(/[-_]+/g, " ")
                 .replace(/\b\w/g, (c) => c.toUpperCase())
@@ -680,6 +698,12 @@ function renderInboxList(seen) {
         const li = document.createElement("li");
         if (file.name === activeInboxFilename) li.classList.add("active");
         if (!seen.includes(file.name)) li.classList.add("unread");
+
+        const bannerUrl = getUpdateBannerUrl(file.name);
+        if (bannerUrl) {
+            const safeUrl = encodeURI(bannerUrl).replace(/'/g, "%27");
+            li.style.setProperty("--update-bg", `url("${safeUrl}")`);
+        }
 
         const titleSpan = document.createElement("span");
         titleSpan.className = "inbox-item-title";
