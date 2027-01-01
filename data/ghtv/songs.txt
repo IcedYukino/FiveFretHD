@@ -349,7 +349,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Got the Time
 Artist = Anthrax
-Album =
+Album = Persistence of Time
 Year =
 Genre =
 Charter = 
@@ -668,7 +668,7 @@ Diff_Real_Keys = -1
 [song]
 Name = All the Small Things
 Artist = Blink-182
-Album =
+Album = Enema of the State
 Year =
 Genre =
 Charter = 
@@ -2263,7 +2263,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Lazaretto
 Artist = Jack White
-Album =
+Album = Lazaretto
 Year =
 Genre =
 Charter = 
@@ -4612,7 +4612,7 @@ Diff_Real_Keys = -1
 [song]
 Name = I Fought the Law
 Artist = The Clash
-Album =
+Album = The Clash
 Year =
 Genre =
 Charter = 
@@ -5598,7 +5598,7 @@ Diff_Real_Keys = -1
 [song]
 Name = At Night in Dreams
 Artist = White Denim
-Album =
+Album = Corsicana Lemonade
 Year =
 Genre =
 Charter = 
