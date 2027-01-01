@@ -12,8 +12,11 @@ let activeInboxFilename = null;
 
 const UPDATES_ART_DIR = "./assets";
 const UPDATE_BANNERS = {
+    "2026-12-24-update-posts": "./assets/updates.png",
+    "2026-12-25-merry-christmas": "./assets/updates.png",
     "2026-12-26-new songs.txt": "./assets/new-songs.png",
     "2026-12-27-new songs.txt": "./assets/new-songs.png",
+    "2027-01-01-update-posts": "./assets/updates.png",
 };
 
 const DATA_SUBFOLDERS = [
