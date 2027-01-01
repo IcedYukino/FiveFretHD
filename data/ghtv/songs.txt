@@ -552,7 +552,7 @@ Diff_Real_Keys = -1
 [song]
 Name = That Fire
 Artist = Black Tide
-Album =
+Album = Post Mortem
 Year =
 Genre =
 Charter = 
@@ -726,7 +726,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Hanging on the Telephone
 Artist = Blondie
-Album =
+Album = Parallel Lines
 Year =
 Genre =
 Charter = 
@@ -779,12 +779,12 @@ Diff_Vocals =
 Diff_Keys = -1
 Diff_Real_Guitar = -1
 Diff_Real_Bass = -1
-Diff_Real_Keys = -1
+Diff_Real_Keys = -D
 ---
 [song]
 Name = More Than a Feeling
 Artist = Boston
-Album =
+Album = Boston
 Year =
 Genre =
 Charter = 
@@ -1219,7 +1219,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Valentine's Day
 Artist = David Bowie
-Album =
+Album = The Next Day
 Year =
 Genre =
 Charter = 
@@ -1393,7 +1393,7 @@ Diff_Real_Keys = -1
 [song]
 Name = The Looking Glass
 Artist = Dream Theater
-Album =
+Album = Dream Theater
 Year =
 Genre =
 Charter = 
@@ -1538,7 +1538,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Epic
 Artist = Faith No More
-Album =
+Album = The Real Thing
 Year =
 Genre =
 Charter = 
@@ -3365,7 +3365,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Still Into You
 Artist = Paramore
-Album =
+Album = Paramore
 Year =
 Genre =
 Charter = 
@@ -4119,7 +4119,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Spoonman
 Artist = Soundgarden
-Album =
+Album = Superunknown
 Year =
 Genre =
 Charter = 
@@ -5424,7 +5424,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Cherry Pie
 Artist = Warrant
-Album =
+Album = Cherry Pie
 Year =
 Genre =
 Charter = 
@@ -5453,7 +5453,7 @@ Diff_Real_Keys = -1
 [song]
 Name = Sometimes She Cries
 Artist = Warrant
-Album =
+Album = Dirty Rotten Filthy Stinking Rich
 Year =
 Genre =
 Charter = 
