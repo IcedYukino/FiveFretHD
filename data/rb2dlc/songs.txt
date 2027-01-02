@@ -10179,7 +10179,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Back from the Dead
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -10208,7 +10208,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Rock 'n' Roll Nightmare
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -10237,7 +10237,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Saucy Jack
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -10266,7 +10266,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Warmer Than Hell
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -11977,7 +11977,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = (Funky) Sex Farm
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12006,7 +12006,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = (Listen to the) Flower People (Reggae Stylee)
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12035,7 +12035,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = America
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12064,7 +12064,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Big Bottom
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12093,7 +12093,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Cups and Cakes
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12122,7 +12122,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Gimme Some Money
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12151,7 +12151,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Heavy Duty
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12180,7 +12180,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Hell Hole
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12209,7 +12209,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Rock 'n' Roll Creation
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12238,7 +12238,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Stonehenge
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
@@ -12267,7 +12267,7 @@ Diff_Real_Keys = -1
 ---
 [song]
 Name = Tonight I'm Gonna Rock You Tonight
-Artist = Spinal Tap
+Artist = Spın̈al Tap
 Album =
 Year =
 Genre =
